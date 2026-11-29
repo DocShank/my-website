@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-11-28T09:51:32.000Z",
-  "next_episode_number": 109,
+  "updated_at": "2026-11-29T09:37:41.000Z",
+  "next_episode_number": 110,
   "next_planned_topic": {
-    "id": "child-confuses-was-and-were",
-    "title": "Why a Child Confuses Was and Were",
-    "reason": "It follows tense consistency by explaining how children coordinate past tense with singular and plural subjects in connected speech and writing."
+    "id": "child-confuses-has-and-have",
+    "title": "Why a Child Confuses Has and Have",
+    "reason": "It follows was and were by explaining how children match present-tense forms of have to singular and plural subjects in statements, questions, and perfect constructions."
   },
   "packets": [
     {
@@ -707,6 +707,13 @@
       "topic_id": "child-mixes-past-and-present-tense",
       "title": "E108: Why a Child Mixes Past and Present Tense",
       "file": "episodes/E108-child-mixes-past-and-present-tense.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 109,
+      "topic_id": "child-confuses-was-and-were",
+      "title": "E109: Why a Child Confuses Was and Were",
+      "file": "episodes/E109-child-confuses-was-and-were.json",
       "status": "ready"
     }
   ],
