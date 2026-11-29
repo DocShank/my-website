@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-11-29",
+    "episode_number": 109,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-was-and-were",
+  "topic": {
+    "id": "child-confuses-was-and-were",
+    "title": "Why a Child Confuses Was and Were",
+    "audience_question": "Why does a child say we was or she were, and how should adults teach the difference?",
+    "pubmed_query": "children was were auxiliary BE subject verb agreement developmental language disorder intervention dialect",
+    "icon_keywords": ["was-were", "subject-verb-agreement", "past-tense"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes inconsistent tense and agreement morphology, auxiliary verb errors, and difficulty correcting grammar as possible features of spoken language disorder, while requiring culturally and linguistically appropriate assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-CURRICULUM",
+      "title": "National Curriculum in England: English Programmes of Study",
+      "abstract": "The curriculum calls for consistent tense, correct subject and verb agreement with singular and plural forms, explicit grammar teaching, editing, and attention to the distinction between speech and writing.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+      "doi": null
+    },
+    {
+      "id": "PMID:37195722",
+      "title": "Sources of Misinterpretation in the Input and Their Implications for Language Intervention With English-Speaking Children",
+      "abstract": "This review discusses why children with developmental language disorder may use tense and agreement inconsistently and considers input changes followed by explicit comprehension and production work.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37195722/",
+      "doi": "10.1044/2023_AJSLP-23-00016"
+    },
+    {
+      "id": "PMID:14686084",
+      "title": "The Use of Grammatical Morphemes Reflecting Aspect and Modality by Children With Specific Language Impairment",
+      "abstract": "Children with language impairment used progressive ing forms but were relatively weak in supplying the tense auxiliaries was and were that accompany them, supporting separate attention to the auxiliary.",
+      "journal": "Journal of Child Language",
+      "year": "2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14686084/",
+      "doi": null
+    },
+    {
+      "id": "PMID:15842016",
+      "title": "Tense and Agreement in the Speech of Children With Specific Language Impairment: Patterns of Generalization Through Intervention",
+      "abstract": "Thirty-one children completed intervention targeting third-person singular s or auxiliary is, are, or was, with gains greater for targeted forms than for control forms and some generalization to other tense-agreement forms.",
+      "journal": "Journal of Speech, Language, and Hearing Research",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15842016/",
+      "doi": null
+    },
+    {
+      "id": "PMID:28796859",
+      "title": "Dialect Variation of Copula and Auxiliary Verb BE",
+      "abstract": "Research with African American English-speaking children documented meaningful variation in forms and rates of copula and auxiliary BE, including was and were, showing why dialect and heritage must inform interpretation.",
+      "journal": "Journal of Speech, Language, and Hearing Research",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28796859/",
+      "doi": "10.1044/2017_JSLHR-L-16-0120"
+    },
+    {
+      "id": "PMID:40920916",
+      "title": "Optimal Dosage Characteristics of Recasting for Developmental Language Disorder: A Scoping Review",
+      "abstract": "This scoping review describes how treatment duration, frequency, recast rate, and variability have been used in effective recast interventions for developmental language disorder.",
+      "journal": "Journal of Speech, Language, and Hearing Research",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40920916/",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E109: Why a Child Confuses Was and Were",
+    "hook": "A child tells you, We was waiting outside, then adds, My sister were cold. You understand the story, but the verb sounds mismatched. Was and were are both past tense forms of be, yet choosing between them requires the child to track who the sentence is about and whether that subject is singular or plural. The pattern can be part of grammar development, a feature of the child's dialect, or one sign within a broader language difficulty. Context decides which explanation fits.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. In the classroom form of English, use was with I, he, she, and it, and use were with you, we, and they. The unusual part is you: it takes were whether it means one person or several. Teach the subject and verb as a pair inside a meaningful sentence, contrast one person with a group, and practice both was tired and was running. Do not label dialect variation as disorder. Seek assessment when agreement errors are persistent, widespread, and accompanied by broader language or literacy concerns.",
+        "on_screen": ["I, he, she, it: was", "You, we, they: were", "Interpret dialect fairly"],
+        "icon": "was-were-summary",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "ASHA:SPOKEN-LANGUAGE", "PMID:28796859"]
+      },
+      {
+        "heading": "One verb carries two messages",
+        "narration": "Now, let us go deeper. Was and were both place the sentence in the past. They also agree with the subject. In She was ready, was links a singular subject to a past state. In They were ready, were links a plural subject to the same past state. The child must therefore coordinate tense and number at once. This is more demanding than simply remembering that both words refer to earlier time.",
+        "on_screen": ["Past tense", "Subject number", "Two decisions in one word"],
+        "icon": "tense-plus-agreement",
+        "source_ids": ["PMID:37195722", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "Why be is especially tricky",
+        "narration": "Many English verbs barely change across subjects in the past: I walked, she walked, and they walked. Be behaves differently: I was, you were, she was, and they were. These forms do not come from adding one predictable ending. A child must retrieve the right member of a small family of forms. The pronoun you adds another twist because even one listener takes were in the classroom pattern.",
+        "on_screen": ["walked stays walked", "be changes form", "one you still takes were"],
+        "icon": "irregular-be-family",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:15842016"]
+      },
+      {
+        "heading": "Was and were have two jobs",
+        "narration": "Sometimes be is the main linking verb: The dog was hungry. Sometimes it is an auxiliary that supports an ing verb: The dogs were barking. A child may produce barking correctly but omit or mismatch the small auxiliary before it. Research has found that children with language impairment can use the progressive ing form while still having difficulty with was and were. Practice both jobs rather than teaching only one sentence type.",
+        "on_screen": ["Linking: was hungry", "Auxiliary: were barking", "Practice both jobs"],
+        "icon": "copula-auxiliary",
+        "source_ids": ["PMID:14686084", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Teach the subject as a visible group",
+        "narration": "Make two columns. Put I, he, she, and it under was. Put you, we, and they under were. Then replace pronouns with real subjects: Maya was, the bicycle was, the children were, Maya and Arun were. Circle the full subject before choosing the verb. This prevents the child from matching the verb only to the nearest noun and keeps attention on who or what the whole sentence describes.",
+        "on_screen": ["Singular subject: was", "Plural subject: were", "Circle the full subject"],
+        "icon": "subject-columns",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:15842016"]
+      },
+      {
+        "heading": "Use contrast, model, and repair",
+        "narration": "Show paired pictures and say, One child was jumping. Two children were jumping. If the child says, They was jumping, respond, Yes, they were jumping, then invite a retry: They what jumping? This gives a correct model and an active retrieval opportunity. Intervention research supports directly teaching tense-agreement forms, while recast research suggests that repeated, well-planned models can help grammatical learning.",
+        "on_screen": ["One was", "Two were", "Model, cue, retry"],
+        "icon": "contrast-and-repair",
+        "source_ids": ["PMID:15842016", "PMID:40920916"]
+      },
+      {
+        "heading": "Move from drills into stories",
+        "narration": "After short contrasts, use a picture sequence or yesterday's routine. Ask the child to describe one person, then a group: Dad was cooking while the children were setting the table. Mix pronouns and noun phrases so the child learns the relationship, not a memorized chant. In writing, underline each subject and connect it with an arrow to was or were, then reread the paragraph for meaning.",
+        "on_screen": ["Sentence pairs", "Connected story", "Subject-to-verb arrows"],
+        "icon": "story-generalization",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:15842016"]
+      },
+      {
+        "heading": "Know when variation is not disorder",
+        "narration": "Some English dialects use was and were differently from the classroom convention, and those patterns can be systematic and meaningful. Multilingual learners may also be mapping a new agreement system while their other languages organize verbs differently. Assessment should compare the child with appropriate language and dialect peers and examine all languages used. Concern rises when difficulty appears beyond dialect expectations and affects many parts of understanding, speaking, reading, or writing.",
+        "on_screen": ["Dialect is systematic", "Multilingual is not disordered", "Assess the whole pattern"],
+        "icon": "dialect-aware-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:28796859"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, was and were mark both past time and agreement with the subject. Number two, teach complete subject-verb pairs, contrast one with more than one, and practice linking and auxiliary uses. Number three, consider age, persistence, dialect, every language used, and the child's wider communication before deciding that an error signals a disorder.",
+        "on_screen": ["1. Tense plus agreement", "2. Contrast complete pairs", "3. Judge the whole language system"],
+        "icon": "three-takeaways",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "ASHA:SPOKEN-LANGUAGE", "PMID:15842016", "PMID:28796859"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses has and have, how the subject controls the helping verb, and how to teach agreement across questions, statements, and longer sentences. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children confuse was and were, how past tense and subject agreement work together, how to teach both jobs of be, and when dialect-aware language assessment helps.",
+    "thumbnail_text": "WAS OR WERE?"
+  }
+}
