@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-11-30",
+    "episode_number": 110,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-has-and-have",
+  "topic": {
+    "id": "child-confuses-has-and-have",
+    "title": "Why a Child Confuses Has and Have",
+    "audience_question": "Why does a child say she have or they has, and why does has sometimes become have in a question?",
+    "pubmed_query": "children acquisition auxiliary HAVE has have present perfect developmental language disorder grammar intervention",
+    "icon_keywords": ["has-have", "subject-verb-agreement", "present-perfect"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA identifies difficulty with auxiliary verbs, grammatical morphemes, error correction, and complex sentences as possible features of spoken language disorder and emphasizes dialect-appropriate, multilingual assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-CURRICULUM",
+      "title": "National Curriculum in England: English Programmes of Study",
+      "abstract": "The curriculum includes explicit grammar teaching, subject-verb agreement, and use of the present perfect in contrast with the simple past to express time and consequences.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+      "doi": null
+    },
+    {
+      "id": "PMID:1234611",
+      "title": "On the Acquisition of Present Perfect Have in Normal Children",
+      "abstract": "In 30 children aged four to six, present-perfect have varied by task and sentence form and was not yet stable by age six, with substitutions decreasing as children became older.",
+      "journal": "Language and Speech",
+      "year": "1975",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1234611/",
+      "doi": "10.1177/002383097501800304"
+    },
+    {
+      "id": "PMID:16220636",
+      "title": "The Acquisition of Auxiliaries BE and HAVE: An Elicitation Study",
+      "abstract": "Two studies tested preschool children using auxiliary BE and HAVE in statements and questions, finding differences in error types across auxiliaries and sentence forms and high error rates in some children.",
+      "journal": "Journal of Child Language",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16220636/",
+      "doi": "10.1017/S0305000905006872"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "This review supports varied linguistic contexts, different levels of difficulty and sentence structure, auditory bombardment, and explicit instruction when targeting grammar in children with developmental language disorder.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": null
+    },
+    {
+      "id": "PMID:37195722",
+      "title": "Sources of Misinterpretation in the Input and Their Implications for Language Intervention With English-Speaking Children",
+      "abstract": "This review discusses why tense and agreement can remain inconsistent in developmental language disorder and proposes input adjustments followed by explicit comprehension and production techniques.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37195722/",
+      "doi": "10.1044/2023_AJSLP-23-00016"
+    },
+    {
+      "id": "PMID:25654306",
+      "title": "The Efficacy of Recasts in Language Intervention: A Systematic Review and Meta-Analysis",
+      "abstract": "This systematic review and meta-analysis found limited but supportive evidence that conversational recasts can benefit grammatical development in children with language impairment.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25654306/",
+      "doi": "10.1044/2015_AJSLP-14-0105"
+    }
+  ],
+  "episode": {
+    "title": "E110: Why a Child Confuses Has and Have",
+    "hook": "A child says, She have a new bag, then asks, Does she has a pencil? A few minutes later, the child says, They has finished. These errors look similar, but they come from different jobs performed by the same verb family. Has and have can show possession, or they can help build a present-perfect sentence. Questions add another layer because sometimes have stays beside the subject, and sometimes another helping verb takes control. The child is learning agreement, sentence structure, and time meaning together.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. In classroom English, use has with he, she, it, or one named person or thing. Use have with I, you, we, they, and plural subjects. The pattern works for possession, as in She has a book, and for the present perfect, as in She has finished. In a possession question with does, say, Does she have a book? because does carries the agreement. In a perfect question, say, Has she finished? Teach these sentence patterns separately, then compare them. Seek assessment when errors remain persistent and widespread alongside broader language or literacy difficulty.",
+        "on_screen": ["She has", "They have", "Does she have?"],
+        "icon": "has-have-summary",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "ASHA:SPOKEN-LANGUAGE", "PMID:16220636"]
+      },
+      {
+        "heading": "Agreement begins with the subject",
+        "narration": "Now, let us go deeper. Has and have are present-tense forms of one verb. The subject selects the form: My brother has, but my brothers have. The pronouns I and you join the have group even though I can mean one person and you can address one person. This makes the system less predictable than simply choosing has for one and have for more than one.",
+        "on_screen": ["He, she, it: has", "I, you, we, they: have", "Find the full subject"],
+        "icon": "agreement-groups",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:16220636"]
+      },
+      {
+        "heading": "The same forms perform two jobs",
+        "narration": "Has and have can act as the main verb of possession: Aria has a bicycle. They can also work as auxiliaries before a past participle: Aria has ridden the bicycle. In the second sentence, has helps connect an earlier action with the current situation. A child must identify which job is being performed while also matching the form to the subject. Present-perfect have develops gradually and can vary with the task and sentence type.",
+        "on_screen": ["Possession: has a bike", "Perfect: has ridden", "Same form, different job"],
+        "icon": "two-jobs-have",
+        "source_ids": ["PMID:1234611", "PMID:16220636", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "Why questions change the pattern",
+        "narration": "Compare Does Maya have a key? with Has Maya finished? In the first question, does is the auxiliary, so have returns to its base form. That is why Does Maya has is not the classroom pattern. In the perfect question, has itself is the auxiliary and moves before the subject. Research shows that young children's errors with HAVE can differ between statements and questions, so practicing only statements may not transfer automatically.",
+        "on_screen": ["Does Maya have?", "Has Maya finished?", "Identify the auxiliary"],
+        "icon": "question-contrast",
+        "source_ids": ["PMID:16220636", "PMID:1234611"]
+      },
+      {
+        "heading": "Teach one sentence frame at a time",
+        "narration": "Begin with short possession pairs: The child has a ball. The children have a ball. Circle the full subject, underline has or have, and change only one part at a time. Next teach perfect statements: The child has eaten. The children have eaten. Keep the participle the same so the agreement contrast remains visible. When both frames are stable, mix them and ask the child to name the job of has or have.",
+        "on_screen": ["Possession pairs", "Perfect pairs", "Change one feature"],
+        "icon": "sentence-frames",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:37541316"]
+      },
+      {
+        "heading": "Connect form with meaning",
+        "narration": "Use pictures that show a result now. One plate is empty: She has eaten the cake. Contrast that with a finished time: She ate the cake yesterday. The present perfect often highlights a current consequence or an experience without naming a finished past time. English varieties differ in how often they use this form, so teach the target school convention while respecting the child's home language and dialect.",
+        "on_screen": ["Result visible now", "Has eaten", "Ate yesterday"],
+        "icon": "perfect-meaning",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:1234611", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Model, cue, and vary the practice",
+        "narration": "If the child says, She have finished, respond naturally: Yes, she has finished. Then cue an active repair: She what finished? Use different subjects, verbs, statements, questions, stories, and short writing tasks. Reviews support both repeated models and explicit instruction, with varied contexts helping children avoid tying the form to one memorized sentence. Keep correction brief enough that communication remains the main purpose.",
+        "on_screen": ["Model the form", "Invite a retry", "Vary subjects and sentences"],
+        "icon": "model-cue-vary",
+        "source_ids": ["PMID:25654306", "PMID:37541316", "PMID:37195722"]
+      },
+      {
+        "heading": "When broader assessment helps",
+        "narration": "Consider a speech-language evaluation when has and have errors remain frequent beyond expected learning, occur across conversation and schoolwork, or accompany difficulty with other auxiliaries, verb endings, complex sentences, comprehension, reading, or writing. Assessment should sample statements and questions and examine every language and dialect the child uses. A language difference is not a disorder, and one grammar pattern alone cannot establish a diagnosis.",
+        "on_screen": ["Persistent across settings", "Look beyond one form", "Assess languages fairly"],
+        "icon": "broader-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:16220636"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, has belongs with he, she, it, and singular names, while have belongs with I, you, we, they, and plural subjects. Number two, teach possession, perfect statements, and questions as related but distinct patterns. Number three, use meaningful contrasts, active repair, and varied practice, and seek dialect-aware assessment when the difficulty is persistent, widespread, and part of a larger language pattern.",
+        "on_screen": ["1. Match the subject", "2. Separate the sentence jobs", "3. Practice widely and assess fairly"],
+        "icon": "three-takeaways",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "ASHA:SPOKEN-LANGUAGE", "PMID:37541316"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses do and does, what changes in statements, questions, and negatives, and how to teach the pattern without relying on memorization alone. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children confuse has and have, how possession and present-perfect sentences differ, why questions change the form, and when broader language assessment helps.",
+    "thumbnail_text": "HAS OR HAVE?"
+  }
+}
