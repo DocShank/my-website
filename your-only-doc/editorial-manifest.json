@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-11-29T09:37:41.000Z",
-  "next_episode_number": 110,
+  "updated_at": "2026-11-30T09:08:40.000Z",
+  "next_episode_number": 111,
   "next_planned_topic": {
-    "id": "child-confuses-has-and-have",
-    "title": "Why a Child Confuses Has and Have",
-    "reason": "It follows was and were by explaining how children match present-tense forms of have to singular and plural subjects in statements, questions, and perfect constructions."
+    "id": "child-confuses-do-and-does",
+    "title": "Why a Child Confuses Do and Does",
+    "reason": "It follows has and have by explaining how children match do-support to subjects in statements, questions, and negative sentences."
   },
   "packets": [
     {
@@ -714,6 +714,13 @@
       "topic_id": "child-confuses-was-and-were",
       "title": "E109: Why a Child Confuses Was and Were",
       "file": "episodes/E109-child-confuses-was-and-were.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 110,
+      "topic_id": "child-confuses-has-and-have",
+      "title": "E110: Why a Child Confuses Has and Have",
+      "file": "episodes/E110-child-confuses-has-and-have.json",
       "status": "ready"
     }
   ],
