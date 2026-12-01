@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-01",
+    "episode_number": 111,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-do-and-does",
+  "topic": {
+    "id": "child-confuses-do-and-does",
+    "title": "Why a Child Confuses Do and Does",
+    "audience_question": "Why does a child say she do, does they, or does he likes, and how can adults teach the pattern clearly?",
+    "pubmed_query": "children auxiliary DO does questions negatives developmental language disorder grammar intervention",
+    "icon_keywords": ["do-does", "subject-verb-agreement", "questions-negatives"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA identifies difficulty with auxiliary verbs, grammatical morphemes, complex sentences, and error correction as possible features of spoken language disorder and emphasizes dialect-appropriate, multilingual assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-CURRICULUM",
+      "title": "National Curriculum in England: English Programmes of Study",
+      "abstract": "The English curriculum calls for explicit grammar teaching, correct subject-verb agreement, and practice with statements, questions, and negative constructions; its glossary explains auxiliary do in questions and negatives.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+      "doi": null
+    },
+    {
+      "id": "PMID:19951925",
+      "title": "The Acquisition of Auxiliary Syntax: A Longitudinal Elicitation Study. Part 2: The Modals and Auxiliary DO",
+      "abstract": "A longitudinal elicitation study of 12 children from ages 2 years 10 months to 3 years 6 months found that correct auxiliary use varied with the auxiliary, polarity, sentence structure, and development.",
+      "journal": "Journal of Speech, Language, and Hearing Research",
+      "year": "2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19951925/",
+      "doi": "10.1044/1092-4388(2009/08-0037a)"
+    },
+    {
+      "id": "PMID:17017278",
+      "title": "Comparing Different Accounts of Inversion Errors in Children's Non-Subject Wh-Questions",
+      "abstract": "An elicitation study of 28 children aged 3 years 6 months to 4 years 6 months found that question errors depended on auxiliary and wh-word combinations and documented DO-doubling errors such as What does she does like?",
+      "journal": "Journal of Child Language",
+      "year": "2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17017278/",
+      "doi": "10.1017/S0305000906007513"
+    },
+    {
+      "id": "PMID:22744136",
+      "title": "What Do Children With Specific Language Impairment Do With Multiple Forms of DO?",
+      "abstract": "In language samples from 89 children, children with language impairment used auxiliary DO less accurately, most often by omitting it, while lexical and elliptical DO were much stronger.",
+      "journal": "Journal of Speech, Language, and Hearing Research",
+      "year": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22744136/",
+      "doi": "10.1044/1092-4388(2012/11-0107)"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "This review describes intervention for do and does questions and supports varied linguistic contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": null
+    },
+    {
+      "id": "PMID:37195722",
+      "title": "Sources of Misinterpretation in the Input and Their Implications for Language Intervention With English-Speaking Children",
+      "abstract": "This review explains how auxiliary-fronted questions and frequent bare verb forms can complicate tense and agreement learning and recommends carefully arranged input followed by explicit comprehension and production practice.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37195722/",
+      "doi": "10.1044/2023_AJSLP-23-00016"
+    }
+  ],
+  "episode": {
+    "title": "E111: Why a Child Confuses Do and Does",
+    "hook": "A child says, She do not want milk. Later, the same child asks, Does they play outside? Then comes, Does he likes football? These are not three random mistakes. The child is coordinating the subject, a helping verb, word order, and the form of the main verb. Do and does can also act as ordinary verbs, which adds another job for the same words. Once adults separate these jobs, the pattern becomes much easier to explain and practice.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. In classroom English, use do with I, you, we, they, and plural subjects. Use does with he, she, it, and one named person or thing. For questions and negatives, do or does carries present-tense agreement, so the next verb stays in its base form: Does she like it? She does not like it. Teach statements, questions, and negatives in clear contrasts. Seek assessment when the difficulty is persistent, widespread, and accompanied by broader problems with language, reading, or writing.",
+        "on_screen": ["I, you, we, they: do", "He, she, it: does", "Does she like?"],
+        "icon": "do-does-summary",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "ASHA:SPOKEN-LANGUAGE", "PMID:19951925"]
+      },
+      {
+        "heading": "Start with the subject groups",
+        "narration": "Now, let us go deeper. Do and does are present-tense forms from the same verb family. The full subject selects the form: My friend does, but my friends do. I and you belong to the do group even when they refer to one person, so a simple one-versus-many rule is not enough. First identify the subject, then choose the matching form.",
+        "on_screen": ["He, she, it: does", "I, you, we, they: do", "Find the full subject"],
+        "icon": "subject-groups",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:19951925"]
+      },
+      {
+        "heading": "One word family has several jobs",
+        "narration": "Sometimes do is the main verb: I do my homework, and she does her homework. Sometimes it is an auxiliary that builds a question or negative: Do they sing? She does not sing. Research on children with language impairment found a striking difference between these functions. Main-verb do could be strong while auxiliary do was often omitted. That means knowing the word do does not automatically mean mastering every grammatical job it performs.",
+        "on_screen": ["Main verb: does homework", "Auxiliary: Does she sing?", "Same word, different job"],
+        "icon": "multiple-jobs-do",
+        "source_ids": ["PMID:22744136", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "The auxiliary carries the agreement",
+        "narration": "Compare She likes football with Does she like football? In the statement, the main verb carries the third-person ending. In the question, does carries the agreement, so like returns to its base form. The same rule gives She does not like football. Children may double-mark the pattern and say, Does she likes? Such errors have been documented in studies of developing questions and show why adults should teach the whole sentence frame, not just the choice between two isolated words.",
+        "on_screen": ["She likes", "Does she like?", "One agreement marker"],
+        "icon": "agreement-carrier",
+        "source_ids": ["PMID:17017278", "PMID:37195722", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "Build questions and negatives separately",
+        "narration": "Use a statement such as They play outside. Turn it into Do they play outside? Then make They do not play outside. Repeat with one subject: Maya plays outside, Does Maya play outside? Maya does not play outside. Keep the main verb and meaning stable while changing one sentence feature. Children acquire auxiliary patterns gradually, and accuracy can differ between positive and negative forms and between statements and questions.",
+        "on_screen": ["They play", "Do they play?", "They do not play"],
+        "icon": "sentence-transformations",
+        "source_ids": ["PMID:19951925", "PMID:37541316"]
+      },
+      {
+        "heading": "Make the invisible pattern visible",
+        "narration": "Color the subject blue, circle do or does, and underline the base verb. Ask, Who is doing it? Which helper matches? What form comes next? Sort picture cards into two columns, then use each card in a statement, question, and negative. Short, repeated examples reduce memory load. Explicit instruction works best when practice varies across subjects, verbs, sentence types, and meaningful situations rather than repeating one memorized phrase.",
+        "on_screen": ["Mark the subject", "Circle the helper", "Keep the base verb"],
+        "icon": "visible-grammar-pattern",
+        "source_ids": ["PMID:37541316", "PMID:37195722", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "Respond without stopping communication",
+        "narration": "If a child says, He do not swim, respond naturally: Right, he does not swim. Then invite a brief repair: He what not swim? If the child says, Does she likes apples? contrast it with She likes apples and Does she like apples? Keep correction warm and specific. Children need to hear the target often, but they also need chances to choose it, say it, and use it in new contexts.",
+        "on_screen": ["Model the target", "Invite one retry", "Use a new context"],
+        "icon": "model-and-repair",
+        "source_ids": ["PMID:37541316", "PMID:37195722"]
+      },
+      {
+        "heading": "When broader assessment helps",
+        "narration": "Consider a speech-language evaluation when do and does errors remain frequent beyond expected learning, appear across conversation and schoolwork, or occur with difficulty using other auxiliaries, verb endings, questions, complex sentences, comprehension, reading, or writing. Assessment should sample every language and dialect the child uses. Multilingualism does not cause a language disorder, and a home-language pattern should not be treated as a deficit. One grammar error by itself cannot establish a diagnosis.",
+        "on_screen": ["Persistent across settings", "Look at the wider language pattern", "Assess languages fairly"],
+        "icon": "broader-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:22744136"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, do matches I, you, we, they, and plural subjects, while does matches he, she, it, and singular names. Number two, when do or does builds a question or negative, the following verb stays in its base form. Number three, teach the pattern through clear sentence contrasts, active repair, and varied practice, and seek dialect-aware assessment when errors are persistent and part of a broader language difficulty.",
+        "on_screen": ["1. Match the subject", "2. Keep the base verb", "3. Practice widely and assess fairly"],
+        "icon": "three-takeaways",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:37541316", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child says did went or did ate, how one auxiliary carries past tense for the whole question or negative, and how to teach the base verb that follows did. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children confuse do and does, how auxiliary do changes questions and negatives, why the next verb stays in its base form, and when broader language assessment helps.",
+    "thumbnail_text": "DO OR DOES?"
+  }
+}
