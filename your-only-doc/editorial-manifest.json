@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-11-30T09:08:40.000Z",
-  "next_episode_number": 111,
+  "updated_at": "2026-12-01T09:32:45.096Z",
+  "next_episode_number": 112,
   "next_planned_topic": {
-    "id": "child-confuses-do-and-does",
-    "title": "Why a Child Confuses Do and Does",
-    "reason": "It follows has and have by explaining how children match do-support to subjects in statements, questions, and negative sentences."
+    "id": "child-double-marks-past-tense-after-did",
+    "title": "Why a Child Says Did Went or Did Ate",
+    "reason": "It follows do and does by explaining why children double-mark past tense after did and how the auxiliary carries tense for the whole question or negative."
   },
   "packets": [
     {
@@ -721,6 +721,13 @@
       "topic_id": "child-confuses-has-and-have",
       "title": "E110: Why a Child Confuses Has and Have",
       "file": "episodes/E110-child-confuses-has-and-have.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 111,
+      "topic_id": "child-confuses-do-and-does",
+      "title": "E111: Why a Child Confuses Do and Does",
+      "file": "episodes/E111-child-confuses-do-and-does.json",
       "status": "ready"
     }
   ],
