@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-02",
+    "episode_number": 112,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-double-marks-past-tense-after-did",
+  "topic": {
+    "id": "child-double-marks-past-tense-after-did",
+    "title": "Why a Child Says Did Went or Did Ate",
+    "audience_question": "Why does a child say did went, did ate, or did not played, and how should adults teach the pattern?",
+    "pubmed_query": "children did went did ate double tense marking past tense auxiliary developmental language disorder intervention",
+    "icon_keywords": ["did-base-verb", "past-tense", "double-marking"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes morphology and syntax difficulties, including verb errors and auxiliary use, and emphasizes assessment across conversation, literacy, languages, and dialects.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-CURRICULUM",
+      "title": "National Curriculum in England: English Programmes of Study",
+      "abstract": "The curriculum calls for explicit grammar teaching and correct, consistent use of present and past tense across statements and questions.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+      "doi": null
+    },
+    {
+      "id": "PMC:12119743",
+      "title": "Errors of Multiple Exponence in Child English: A Study of Past Tense Formation",
+      "abstract": "A large CHILDES corpus study documented rare periphrastic errors such as did ate, with most occurring in questions or negatives, and found that the error rate peaked in early childhood and approached zero around 100 months.",
+      "journal": "Morphology",
+      "year": "2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12119743/",
+      "doi": "10.1007/s11525-024-09434-x"
+    },
+    {
+      "id": "PMID:33332157",
+      "title": "The Efficacy of an Explicit Intervention Approach to Improve Past Tense Marking for Early School-Age Children With Developmental Language Disorder",
+      "abstract": "A crossover randomized trial found that explicit visual grammar instruction with systematic cueing improved past-tense production in children with developmental language disorder, with gains maintained after intervention.",
+      "journal": "Journal of Speech, Language, and Hearing Research",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33332157/",
+      "doi": "10.1044/2020_JSLHR-20-00132"
+    },
+    {
+      "id": "PMID:32255750",
+      "title": "Explicit Grammar Intervention in Young School-Aged Children With Developmental Language Disorder",
+      "abstract": "A single-case experimental study found that explicit metalinguistic instruction and a cueing hierarchy improved trained and untrained regular past-tense verbs for most participating children.",
+      "journal": "Language, Speech, and Hearing Services in Schools",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32255750/",
+      "doi": "10.1044/2019_LSHSS-19-00060"
+    },
+    {
+      "id": "PMID:37473721",
+      "title": "Pattern-Based Target Selection for Treatment of Irregular Past Tense",
+      "abstract": "A single-case study of three children with developmental language disorder found variable but supportive evidence for pattern-based treatment of irregular past-tense forms.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37473721/",
+      "doi": "10.1044/2023_AJSLP-22-00038"
+    },
+    {
+      "id": "PMID:37195722",
+      "title": "Sources of Misinterpretation in the Input and Their Implications for Language Intervention With English-Speaking Children",
+      "abstract": "This review explains how auxiliary-fronted questions and frequent bare verb forms may complicate tense learning and recommends carefully arranged input followed by explicit comprehension and production work.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37195722/",
+      "doi": "10.1044/2023_AJSLP-23-00016"
+    }
+  ],
+  "episode": {
+    "title": "E112: Why a Child Says Did Went or Did Ate",
+    "hook": "A child tells you, We did went to the park. Later, the child asks, Did she ate the cake? Then you hear, He did not played today. The child clearly knows that the event happened in the past. In fact, past time is being marked twice: once on did and again on the main verb. This is called double marking, and it offers a useful clue. The child has learned important pieces of the system but has not yet learned where each piece belongs.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. In classroom English, a simple past statement uses the past form: She went home. When a question or negative uses did, did carries the past tense, and the following verb returns to its base form: Did she go home? She did not go home. Say did go, did eat, and did play, not did went, did ate, or did played. Teach the contrast through complete sentences. Seek assessment when tense errors remain persistent, widespread, and part of broader language or literacy difficulty.",
+        "on_screen": ["She went", "Did she go?", "Did carries past tense"],
+        "icon": "did-summary",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMC:12119743", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "One sentence needs one past-tense carrier",
+        "narration": "Now, let us go deeper. Compare She ate lunch with Did she eat lunch? In the statement, ate carries past time. In the question, did carries it, so eat stays unmarked. The same pattern appears in She did not eat lunch. A helpful teaching rule is one past-tense carrier per clause. The child must learn both the irregular past form and the base form that follows an auxiliary.",
+        "on_screen": ["Statement: she ate", "Question: did she eat?", "One past marker"],
+        "icon": "one-tense-carrier",
+        "source_ids": ["PMC:12119743", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "Why double marking happens",
+        "narration": "Did went is not evidence that the child has no understanding of past tense. Both did and went are correctly associated with past time, but the child combines them in one clause. A large corpus study found these doubled forms in developing English, especially with irregular verbs and in questions or negatives. The errors were uncommon overall, peaked in early childhood, and became rare with age. They can therefore reflect a developing grammar rather than careless speech.",
+        "on_screen": ["Did = past", "Went = past", "Two correct pieces, one wrong combination"],
+        "icon": "double-marking",
+        "source_ids": ["PMC:12119743"]
+      },
+      {
+        "heading": "Separate statements from did-frames",
+        "narration": "Place two sentence frames side by side. The statement frame is Yesterday, Maya went. The question frame is Did Maya go? Add a negative frame: Maya did not go. Keep the subject, meaning, and picture the same. Change only the sentence type. Repeat with ate and eat, saw and see, played and play. This contrast shows the child that past meaning stays constant while its grammatical location changes.",
+        "on_screen": ["Maya went", "Did Maya go?", "Maya did not go"],
+        "icon": "past-tense-frames",
+        "source_ids": ["PMID:33332157", "PMID:32255750", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "Make the grammar visible",
+        "narration": "Use a past-time card and place it over the word carrying tense. In She played, place it over played. In Did she play? move it to did. Cross out the extra ending if the child writes did played. Visual grammar systems and systematic cues have improved past-tense production in controlled intervention studies. Start with clear examples, then gradually remove the colors, cards, and prompts so the child produces the structure independently.",
+        "on_screen": ["Move the past card", "Did + base verb", "Fade the cue"],
+        "icon": "visual-tense-cue",
+        "source_ids": ["PMID:33332157", "PMID:32255750"]
+      },
+      {
+        "heading": "Practice regular and irregular verbs",
+        "narration": "Regular verbs make double marking visible as did played or did jumped. Irregular verbs create did went, did ate, and did saw. Practice both groups because memorizing one list does not teach the full sentence rule. Use sentence imitation, picture descriptions, short stories, questions, and negatives. Research on irregular past tense suggests that children differ in how well treatment generalizes, so include many verbs and check whether the child can use untrained examples.",
+        "on_screen": ["Did play", "Did go", "Mix regular and irregular verbs"],
+        "icon": "verb-variety",
+        "source_ids": ["PMID:37473721", "PMID:33332157", "PMC:12119743"]
+      },
+      {
+        "heading": "Correct briefly and invite repair",
+        "narration": "If the child says, Did he went home? respond, Did he go home? Yes, he went home. Then ask for one retry. This preserves the conversation while contrasting the question with the statement. Avoid long explanations every time. Carefully arranged models followed by explicit comprehension and production practice can help the child notice which verb carries tense and use the pattern beyond a memorized example.",
+        "on_screen": ["Model the question", "Contrast the statement", "Invite one retry"],
+        "icon": "model-and-repair",
+        "source_ids": ["PMID:37195722", "PMID:32255750"]
+      },
+      {
+        "heading": "When broader assessment helps",
+        "narration": "Consider a speech-language evaluation when double marking remains frequent beyond expected learning, appears across speaking and writing, or occurs with omissions of tense, limited sentence structure, comprehension problems, or reading and writing difficulty. Assessment should examine every language and dialect the child uses. Multilingualism does not cause a language disorder, and one classroom-English pattern cannot establish a diagnosis. Look for persistence, functional impact, and a broader pattern of difficulty.",
+        "on_screen": ["Persistent across settings", "Look beyond one error", "Assess languages fairly"],
+        "icon": "broader-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:37195722"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, use the past form in a simple statement, but use did plus the base verb in a question or negative. Number two, did went and did ate usually show that past tense has been marked twice, not that past meaning is absent. Number three, teach complete sentence contrasts with visual cues, varied verbs, and brief repairs, and seek language-aware assessment when errors are persistent and part of a wider difficulty.",
+        "on_screen": ["1. Did takes the base verb", "2. Recognize double marking", "3. Contrast, practice, assess"],
+        "icon": "three-takeaways",
+        "source_ids": ["PMC:12119743", "PMID:33332157", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child says can sings or can went, why modal verbs are followed by a base verb, and how to teach the pattern across can, will, should, and must. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children say did went or did ate, how did carries past tense for a question or negative, how to teach the base verb that follows it, and when broader language assessment helps.",
+    "thumbnail_text": "DID WENT?"
+  }
+}
