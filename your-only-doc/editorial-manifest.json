@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-01T09:32:45.096Z",
-  "next_episode_number": 112,
+  "updated_at": "2026-12-02T09:12:55.389Z",
+  "next_episode_number": 113,
   "next_planned_topic": {
-    "id": "child-double-marks-past-tense-after-did",
-    "title": "Why a Child Says Did Went or Did Ate",
-    "reason": "It follows do and does by explaining why children double-mark past tense after did and how the auxiliary carries tense for the whole question or negative."
+    "id": "child-marks-verb-after-modal",
+    "title": "Why a Child Says Can Sings or Can Went",
+    "reason": "It follows did plus a base verb by showing that modal verbs such as can, will, should, and must also take an uninflected base verb."
   },
   "packets": [
     {
@@ -728,6 +728,13 @@
       "topic_id": "child-confuses-do-and-does",
       "title": "E111: Why a Child Confuses Do and Does",
       "file": "episodes/E111-child-confuses-do-and-does.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 112,
+      "topic_id": "child-double-marks-past-tense-after-did",
+      "title": "E112: Why a Child Says Did Went or Did Ate",
+      "file": "episodes/E112-child-double-marks-past-tense-after-did.json",
       "status": "ready"
     }
   ],
