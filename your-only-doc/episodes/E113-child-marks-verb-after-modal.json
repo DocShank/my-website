@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-03",
+    "episode_number": 113,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-marks-verb-after-modal",
+  "topic": {
+    "id": "child-marks-verb-after-modal",
+    "title": "Why a Child Says Can Sings or Can Went",
+    "audience_question": "Why does a child say can sings, can went, or will played, and how should adults teach the verb after a modal?",
+    "pubmed_query": "children modal auxiliary can will base verb developmental language disorder grammar intervention",
+    "icon_keywords": ["modal-verbs", "base-verb", "can-will-must"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA identifies difficulty with verb endings, auxiliary verbs, sentence forms, and grammar correction as possible features of spoken language disorder and emphasizes multilingual and dialect-aware assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-CURRICULUM",
+      "title": "National Curriculum in England: English Programmes of Study",
+      "abstract": "The English curriculum includes explicit grammar teaching and use of modal verbs to express possibility; its glossary explains that modal verbs have no suffixes.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+      "doi": null
+    },
+    {
+      "id": "PMID:19951925",
+      "title": "The Acquisition of Auxiliary Syntax: A Longitudinal Elicitation Study. Part 2: The Modals and Auxiliary DO",
+      "abstract": "A longitudinal study eliciting can, will, and does from 12 children found that correct use changed with auxiliary, polarity, sentence structure, and development.",
+      "journal": "Journal of Speech, Language, and Hearing Research",
+      "year": "2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19951925/",
+      "doi": "10.1044/1092-4388(2009/08-0037a)"
+    },
+    {
+      "id": "PMID:17365094",
+      "title": "Modal Verbs With and Without Tense: A Study of English- and Cantonese-Speaking Children With Specific Language Impairment",
+      "abstract": "Three studies found that children with language impairment could express ability and permission with can, while use of could was more limited, showing that modal meaning and modal form can develop differently.",
+      "journal": "International Journal of Language and Communication Disorders",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17365094/",
+      "doi": "10.1080/13682820600624240"
+    },
+    {
+      "id": "PMID:14686084",
+      "title": "The Use of Grammatical Morphemes Reflecting Aspect and Modality by Children With Specific Language Impairment",
+      "abstract": "A comparison of children with and without language impairment found that use of modal can could be relatively strong even when tense-related grammatical morphemes were difficult.",
+      "journal": "Journal of Child Language",
+      "year": "2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14686084/",
+      "doi": "10.1017/S0305000903005816"
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Two experiments found that preschool children showed adult-like understanding of possibility can in familiar goal-oriented contexts but often treated necessity expressions as possibilities.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "This review supports varied linguistic contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction when teaching grammatical forms.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E113: Why a Child Says Can Sings or Can Went",
+    "hook": "A child says, She can sings. A moment later, you hear, He can went yesterday, or, They will played tomorrow. The child has chosen a useful helping word and a meaningful action verb, but both parts are trying to carry grammar at the same time. Modal verbs such as can, will, should, and must follow a compact pattern in classroom English. Once that pattern is visible, these errors become easier to understand, teach, and monitor.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. After a core modal such as can, could, will, would, may, might, shall, should, or must, use the base form of the next verb: can sing, can go, will play, and should eat. Do not add s, ed, or ing directly to that verb. The modal also stays the same across subjects: I can, she can, and they can. Teach the modal and base verb as one sentence frame. Seek assessment when errors are persistent, widespread, and part of broader language or literacy difficulty.",
+        "on_screen": ["Modal + base verb", "She can sing", "They will play"],
+        "icon": "modal-summary",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "ASHA:SPOKEN-LANGUAGE", "PMID:19951925"]
+      },
+      {
+        "heading": "A modal changes the verb phrase",
+        "narration": "Now, let us go deeper. Compare She sings with She can sing. Without a modal, sings carries present-tense agreement. With can, the main verb returns to sing. Compare He went with He could go, and They played with They will play. The modal carries the grammatical job at the front of the verb phrase, while the following verb supplies the action in its base form.",
+        "on_screen": ["She sings", "She can sing", "Modal first, base verb next"],
+        "icon": "modal-verb-phrase",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:19951925"]
+      },
+      {
+        "heading": "Why children combine two marked forms",
+        "narration": "Can sings and can went often combine two patterns the child already knows. The child has learned she sings and she can sing, or he went and he can go, but the boundary between the patterns is not stable yet. Modal acquisition changes with the particular auxiliary, sentence structure, and whether the sentence is positive or negative. An error can therefore reflect a developing system rather than a lack of meaning or effort.",
+        "on_screen": ["She sings", "She can sing", "Do not blend the frames"],
+        "icon": "blended-patterns",
+        "source_ids": ["PMID:19951925", "PMID:14686084"]
+      },
+      {
+        "heading": "Separate form from meaning",
+        "narration": "A child may understand that can expresses ability or permission even while the sentence form is inconsistent. Studies of children with language impairment found that can could be relatively strong, while could was more difficult. Newer work also shows that preschoolers can understand possibility can but may confuse expressions of possibility and necessity. Teach both layers: what the modal means and what verb form follows it.",
+        "on_screen": ["Can: ability or possibility", "Must: necessity", "Meaning and form are separate"],
+        "icon": "modal-meaning",
+        "source_ids": ["PMID:17365094", "PMID:14686084", "PMID:40892580"]
+      },
+      {
+        "heading": "Build contrastive sentence pairs",
+        "narration": "Place two frames side by side: She sings every day and She can sing today. Then use He went yesterday and He could go yesterday. Keep the picture and subject stable while changing the frame. Ask the child to point to the modal, then choose the base verb. Include positive and negative examples such as can go and cannot go, because sentence polarity can affect auxiliary accuracy during development.",
+        "on_screen": ["No modal: she sings", "Modal: she can sing", "Change one feature"],
+        "icon": "sentence-pair-contrast",
+        "source_ids": ["PMID:19951925", "PMID:37541316"]
+      },
+      {
+        "heading": "Make the base form visible",
+        "narration": "Give the modal a fixed card and keep a second card for the plain verb. Build can plus sing, will plus play, and must plus stop. If the child selects sings, went, or played, compare it with the standalone statement and move back to the plain verb card. Explicit instruction is strongest when examples vary across subjects, verbs, meanings, and sentence structures rather than repeating one memorized phrase.",
+        "on_screen": ["Modal card", "Plain verb card", "Vary the examples"],
+        "icon": "modal-card-builder",
+        "source_ids": ["PMID:37541316", "DFE:ENGLISH-CURRICULUM"]
+      },
+      {
+        "heading": "Model briefly and invite repair",
+        "narration": "If the child says, She can sings, respond, Yes, she can sing. Then invite one retry. If the child says, He will went, contrast He went yesterday with He will go tomorrow. Keep correction connected to meaning and conversation. Practice across play, stories, instructions, and short writing so the pattern transfers beyond drills. Avoid turning every communication attempt into a grammar test.",
+        "on_screen": ["Model the target", "Contrast the frames", "Invite one retry"],
+        "icon": "model-and-repair",
+        "source_ids": ["PMID:37541316", "PMID:19951925"]
+      },
+      {
+        "heading": "When broader assessment helps",
+        "narration": "Consider a speech-language evaluation when modal errors remain frequent beyond expected learning, appear across conversation and writing, or occur with difficulty using verb endings, auxiliaries, questions, complex sentences, comprehension, reading, or writing. Assessment should examine every language and dialect the child uses. Multilingualism does not cause a language disorder, and transfer from another language is not itself a deficit. One modal pattern alone cannot establish a diagnosis.",
+        "on_screen": ["Persistent across settings", "Look at the wider pattern", "Assess languages fairly"],
+        "icon": "broader-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:17365094"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, core modals such as can, will, should, and must are followed by the base verb. Number two, modal meaning and modal grammar can develop at different rates, so teach both what the word means and how the sentence is built. Number three, use clear contrasts, visual sentence frames, and varied practice, and seek language-aware assessment when errors are persistent and part of a broader difficulty.",
+        "on_screen": ["1. Modal + base verb", "2. Teach meaning and form", "3. Contrast, practice, assess"],
+        "icon": "three-takeaways",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:17365094", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses can and could, how ability, permission, possibility, and time affect the choice, and how to teach the contrast without giving one rigid rule for every situation. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children say can sings or can went, why a modal takes a base verb, how modal meaning and form develop, and when broader language assessment helps.",
+    "thumbnail_text": "CAN SINGS?"
+  }
+}
