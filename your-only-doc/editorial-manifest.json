@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-02T09:12:55.389Z",
-  "next_episode_number": 113,
+  "updated_at": "2026-12-03T08:53:54.207Z",
+  "next_episode_number": 114,
   "next_planned_topic": {
-    "id": "child-marks-verb-after-modal",
-    "title": "Why a Child Says Can Sings or Can Went",
-    "reason": "It follows did plus a base verb by showing that modal verbs such as can, will, should, and must also take an uninflected base verb."
+    "id": "child-confuses-can-and-could",
+    "title": "Why a Child Confuses Can and Could",
+    "reason": "It follows the modal plus base-verb pattern by explaining how can and could express ability, permission, possibility, politeness, and time in different contexts."
   },
   "packets": [
     {
@@ -735,6 +735,13 @@
       "topic_id": "child-double-marks-past-tense-after-did",
       "title": "E112: Why a Child Says Did Went or Did Ate",
       "file": "episodes/E112-child-double-marks-past-tense-after-did.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 113,
+      "topic_id": "child-marks-verb-after-modal",
+      "title": "E113: Why a Child Says Can Sings or Can Went",
+      "file": "episodes/E113-child-marks-verb-after-modal.json",
       "status": "ready"
     }
   ],
