@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-03T08:53:54.207Z",
-  "next_episode_number": 114,
+  "updated_at": "2026-12-04T09:10:15.564Z",
+  "next_episode_number": 115,
   "next_planned_topic": {
     "id": "child-confuses-can-and-could",
     "title": "Why a Child Confuses Can and Could",
@@ -742,6 +742,13 @@
       "topic_id": "child-marks-verb-after-modal",
       "title": "E113: Why a Child Says Can Sings or Can Went",
       "file": "episodes/E113-child-marks-verb-after-modal.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 114,
+      "topic_id": "december-2026-global-arbovirus-update",
+      "title": "E114: What the December 2026 Arbovirus Update Means",
+      "file": "episodes/E114-december-2026-global-arbovirus-update.json",
       "status": "ready"
     }
   ],
