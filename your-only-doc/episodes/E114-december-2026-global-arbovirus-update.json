@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-04",
+    "episode_number": 114,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "december-2026-global-arbovirus-update",
+  "topic": {
+    "id": "december-2026-global-arbovirus-update",
+    "title": "What the December 2026 Arbovirus Update Means",
+    "audience_question": "What does the new global update on dengue, chikungunya, and Zika mean, and what should people do if they may be exposed or become ill?",
+    "pubmed_query": "dengue chikungunya Zika global epidemiology clinical warning signs prevention 2026",
+    "icon_keywords": ["mosquito", "dengue", "chikungunya-zika"],
+    "category": "public-health"
+  },
+  "sources": [
+    {
+      "id": "WHO:DON631",
+      "title": "Arboviral Diseases, Chikungunya, Dengue, Zika, Global",
+      "abstract": "WHO reports continued dengue predominance, widespread chikungunya transmission, lower but persistent Zika circulation, and overlapping transmission that complicates diagnosis.",
+      "journal": "World Health Organization Disease Outbreak News",
+      "year": "2026",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "doi": null
+    },
+    {
+      "id": "WHO:DENGUE-QA",
+      "title": "Dengue and Severe Dengue",
+      "abstract": "WHO describes dengue symptoms, the critical phase, warning signs, supportive care, and the need for urgent assessment when severe features appear.",
+      "journal": "World Health Organization",
+      "year": "2024",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/dengue-and-severe-dengue",
+      "doi": null
+    },
+    {
+      "id": "WHO:DENGUE-LAB-2025",
+      "title": "Laboratory Testing for Dengue Virus: Interim Guidance",
+      "abstract": "WHO guidance classifies dengue without warning signs, dengue with warning signs, and severe dengue, and explains how timing and clinical presentation guide testing.",
+      "journal": "World Health Organization",
+      "year": "2025",
+      "url": "https://iris.who.int/handle/10665/381187",
+      "doi": null
+    },
+    {
+      "id": "CDC:DENGUE-CARE",
+      "title": "Clinical Care of Dengue",
+      "abstract": "CDC recommends supportive care, careful hydration, acetaminophen for fever, avoidance of aspirin and NSAIDs, and urgent management for warning signs or severe disease.",
+      "journal": "US Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/dengue/hcp/clinical-care/",
+      "doi": null
+    },
+    {
+      "id": "CDC:CHIKUNGUNYA-SYMPTOMS",
+      "title": "Symptoms of Chikungunya",
+      "abstract": "CDC identifies fever and joint pain as the leading symptoms, notes that joint pain may persist, and lists groups at greater risk of severe illness.",
+      "journal": "US Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/chikungunya/symptoms-diagnosis-treatment/index.html",
+      "doi": null
+    },
+    {
+      "id": "CDC:CHIKUNGUNYA-CARE",
+      "title": "Treatment and Prevention of Chikungunya Virus Disease",
+      "abstract": "CDC advises supportive care and management as possible dengue until dengue is excluded because NSAIDs may increase bleeding risk in dengue.",
+      "journal": "US Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/chikungunya/hcp/treatment-prevention/index.html",
+      "doi": null
+    },
+    {
+      "id": "CDC:ZIKA-CARE",
+      "title": "Treatment and Prevention of Zika Virus Disease",
+      "abstract": "CDC describes supportive care, pregnancy monitoring, mosquito-bite prevention, and precautions to reduce sexual transmission after possible exposure.",
+      "journal": "US Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/zika/hcp/clinical-care/index.html",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E114: What the December 2026 Arbovirus Update Means",
+    "hook": "A person develops fever, headache, rash, and aching joints after several days in a place with many mosquitoes. Is it dengue, chikungunya, Zika, or something else? That question matters because these infections can look similar, yet their complications and precautions are not identical. A new World Health Organization update shows why this is no longer only a seasonal concern in a few familiar locations.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. WHO reported on 3 December 2026 that dengue, chikungunya, and Zika continue to overlap across multiple regions. Dengue carries the greatest reported burden. Prevent mosquito bites during the day and night. If fever follows travel or local exposure, tell a clinician where and when you were exposed. Until dengue is excluded, use paracetamol or acetaminophen rather than aspirin or ibuprofen. Seek urgent care for severe abdominal pain, persistent vomiting, bleeding, breathing difficulty, marked drowsiness, restlessness, faintness, or rapidly worsening illness.",
+        "on_screen": ["Three viruses, similar symptoms", "Prevent bites day and night", "Know dengue warning signs"],
+        "icon": "arbovirus-summary",
+        "source_ids": ["WHO:DON631", "CDC:DENGUE-CARE", "CDC:CHIKUNGUNYA-CARE"]
+      },
+      {
+        "heading": "What the new update reports",
+        "narration": "Now, let us go deeper. WHO recorded about 2.5 million dengue cases and more than 327,000 chikungunya cases worldwide from January through September 2026. Zika activity was much lower, without a major global outbreak, but continued transmission and pregnancy-related harm still require vigilance. WHO rates the combined global public health risk as moderate, not because everyone faces the same danger, but because transmission is widespread and changing.",
+        "on_screen": ["Dengue remains dominant", "Chikungunya continues", "Zika still matters in pregnancy"],
+        "icon": "global-arbovirus-update",
+        "source_ids": ["WHO:DON631"]
+      },
+      {
+        "heading": "Why diagnosis can be difficult",
+        "narration": "All three viruses are commonly spread by Aedes mosquitoes and may cause fever, headache, muscle pain, joint pain, or rash. More than one virus can circulate in the same place, and laboratory tests have limits that depend on timing and prior exposure. Chikungunya often brings prominent joint pain that can last for months. Zika is often mild or unnoticed, but infection during pregnancy can harm the developing baby. Symptoms alone cannot always identify the virus.",
+        "on_screen": ["Overlapping symptoms", "Testing depends on timing", "Do not self-diagnose"],
+        "icon": "overlapping-symptoms",
+        "source_ids": ["WHO:DON631", "WHO:DENGUE-LAB-2025", "CDC:CHIKUNGUNYA-SYMPTOMS", "CDC:ZIKA-CARE"]
+      },
+      {
+        "heading": "Dengue warning signs can appear as fever falls",
+        "narration": "A dangerous misconception is that improvement in fever always means recovery. In dengue, the critical phase can begin as the temperature falls, usually several days into illness. Go urgently for assessment if there is severe or sustained abdominal pain, repeated vomiting, bleeding from the nose or gums, blood in vomit or stool, breathing difficulty, unusual sleepiness, restlessness, cold pale skin, faintness, or reduced urine. Severe dengue can progress quickly to shock, major bleeding, or organ injury.",
+        "on_screen": ["Watch as fever falls", "Bleeding or belly pain", "Severe dengue is an emergency"],
+        "icon": "dengue-warning-signs",
+        "source_ids": ["WHO:DENGUE-QA", "WHO:DENGUE-LAB-2025", "CDC:DENGUE-CARE"]
+      },
+      {
+        "heading": "Use safer supportive care",
+        "narration": "There is no routine antiviral cure for these three infections, so early care focuses on fluids, monitoring, and treating symptoms. For fever or pain, paracetamol or acetaminophen is generally preferred while dengue remains possible. Avoid aspirin, ibuprofen, and other nonsteroidal anti-inflammatory drugs until a clinician has ruled out dengue because they may increase bleeding risk. Children, pregnant people, older adults, and anyone unable to drink or pass urine normally deserve a lower threshold for medical review.",
+        "on_screen": ["Fluids and monitoring", "Paracetamol or acetaminophen", "Avoid NSAIDs until dengue excluded"],
+        "icon": "supportive-care",
+        "source_ids": ["CDC:DENGUE-CARE", "CDC:CHIKUNGUNYA-CARE", "CDC:ZIKA-CARE"]
+      },
+      {
+        "heading": "Pregnancy changes the conversation",
+        "narration": "Possible Zika exposure deserves special attention before and during pregnancy because the virus can cross the placenta and affect fetal development. Zika can also spread through sex, including from a person without symptoms. Someone who is pregnant, planning pregnancy, or has a pregnant partner should review current destination-specific guidance and sexual transmission precautions with a clinician. Testing and monitoring decisions depend on symptoms, travel, location, timing, and public health recommendations.",
+        "on_screen": ["Zika can affect pregnancy", "Sexual transmission is possible", "Ask for current guidance"],
+        "icon": "zika-pregnancy",
+        "source_ids": ["WHO:DON631", "CDC:ZIKA-CARE"]
+      },
+      {
+        "heading": "Prevention starts around the home",
+        "narration": "Aedes mosquitoes can bite during daylight as well as at night. Use an effective registered repellent as directed, wear long loose clothing when practical, use screens or nets, and empty standing water from containers. A person who is ill should also avoid mosquito bites so another mosquito does not acquire the virus and pass it onward. Community control matters because flowerpots, buckets, discarded tires, and small water containers can sustain breeding close to homes.",
+        "on_screen": ["Repellent and clothing", "Screens and nets", "Remove standing water"],
+        "icon": "mosquito-prevention",
+        "source_ids": ["WHO:DON631", "CDC:DENGUE-CARE", "CDC:ZIKA-CARE"]
+      },
+      {
+        "heading": "What to tell the clinician",
+        "narration": "Write down when the fever began, where you live or traveled, mosquito exposure, pregnancy status, medicines taken, bleeding, fluid intake, and urine output. Mention anyone nearby with similar symptoms. A clinician may choose tests according to the illness day and local circulation, while checking for other causes of fever. Do not wait for a test result if warning signs appear. Clinical monitoring and timely supportive care can be lifesaving even before the exact virus is confirmed.",
+        "on_screen": ["Dates and locations", "Medicines and warning signs", "Do not delay urgent care"],
+        "icon": "clinical-history",
+        "source_ids": ["WHO:DENGUE-LAB-2025", "CDC:DENGUE-CARE", "CDC:CHIKUNGUNYA-SYMPTOMS"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, dengue, chikungunya, and Zika now overlap in many regions, so fever after mosquito exposure needs context and sometimes testing. Number two, treat possible dengue cautiously: maintain fluids, use paracetamol or acetaminophen, avoid aspirin and ibuprofen until dengue is excluded, and act quickly on warning signs. Number three, prevent bites for everyone, including the person who is sick, and seek tailored advice for pregnancy, travel, or higher-risk health conditions.",
+        "on_screen": ["1. Similar illness, different risks", "2. Treat possible dengue cautiously", "3. Prevent bites and seek advice"],
+        "icon": "three-takeaways",
+        "source_ids": ["WHO:DON631", "CDC:DENGUE-CARE", "CDC:ZIKA-CARE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses can and could, and how ability, permission, possibility, politeness, and time change the choice. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "What the 3 December 2026 global update on dengue, chikungunya, and Zika means, how to recognize dengue warning signs, and how to reduce mosquito-borne and Zika-related risk.",
+    "thumbnail_text": "3 VIRUSES, 1 MOSQUITO RISK"
+  }
+}
