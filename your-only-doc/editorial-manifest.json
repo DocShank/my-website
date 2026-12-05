@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-04T09:10:15.564Z",
-  "next_episode_number": 115,
+  "updated_at": "2026-12-05T09:17:09.747Z",
+  "next_episode_number": 116,
   "next_planned_topic": {
-    "id": "child-confuses-can-and-could",
-    "title": "Why a Child Confuses Can and Could",
-    "reason": "It follows the modal plus base-verb pattern by explaining how can and could express ability, permission, possibility, politeness, and time in different contexts."
+    "id": "child-confuses-will-and-would",
+    "title": "Why a Child Confuses Will and Would",
+    "reason": "It follows can and could by explaining how will and would express prediction, intention, politeness, reported speech, and hypothetical meaning in different contexts."
   },
   "packets": [
     {
@@ -749,6 +749,13 @@
       "topic_id": "december-2026-global-arbovirus-update",
       "title": "E114: What the December 2026 Arbovirus Update Means",
       "file": "episodes/E114-december-2026-global-arbovirus-update.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 115,
+      "topic_id": "child-confuses-can-and-could",
+      "title": "E115: Why a Child Confuses Can and Could",
+      "file": "episodes/E115-child-confuses-can-and-could.json",
       "status": "ready"
     }
   ],
