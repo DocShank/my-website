@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-05",
+    "episode_number": 115,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-can-and-could",
+  "topic": {
+    "id": "child-confuses-can-and-could",
+    "title": "Why a Child Confuses Can and Could",
+    "audience_question": "Why does a child confuse can and could, and how can adults teach ability, permission, possibility, politeness, and time without one misleading rule?",
+    "pubmed_query": "children modal can could ability permission past non-past language development intervention",
+    "icon_keywords": ["can-could", "modal-verbs", "time-and-politeness"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes auxiliary and verb difficulties within spoken language disorders and emphasizes comprehensive, culturally and linguistically appropriate assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-GLOSSARY",
+      "title": "The National Curriculum in England: English Glossary",
+      "abstract": "The glossary identifies can and could as modal verbs that change the meaning of other verbs and notes that modals do not take suffixes.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+      "doi": null
+    },
+    {
+      "id": "PMID:17365094",
+      "title": "Modal Verbs With and Without Tense: A Study of English- and Cantonese-Speaking Children With Specific Language Impairment",
+      "abstract": "Children with language impairment expressed ability and permission with can more successfully than past ability with could, suggesting that modal function and form can develop differently.",
+      "journal": "International Journal of Language and Communication Disorders",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17365094/",
+      "doi": "10.1080/13682820600624240"
+    },
+    {
+      "id": "PMID:14686084",
+      "title": "The Use of Grammatical Morphemes Reflecting Aspect and Modality by Children With Specific Language Impairment",
+      "abstract": "Children with language impairment used modal can comparably to peers despite greater difficulty with tense-related grammatical morphemes.",
+      "journal": "Journal of Child Language",
+      "year": "2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14686084/",
+      "doi": "10.1017/S0305000903005816"
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Preschoolers showed adult-like understanding of possibility can in familiar goal-oriented contexts, while distinctions among modal meanings remained challenging.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMID:42384464",
+      "title": "Comprehension of Can Predicts Performance on a Nonverbal Measure of Modal Concepts at 48 but Not 36 Months",
+      "abstract": "A study of 36- and 48-month-old children found age-related differences in the relationship between understanding can and reasoning about possibilities.",
+      "journal": "Child Development",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42384464/",
+      "doi": "10.1093/chidev/aacag108"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied linguistic contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction for grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E115: Why a Child Confuses Can and Could",
+    "hook": "A child says, Yesterday I can swim, then asks, Can I have some water? Later, an adult says, Could you close the door? The child may wonder whether could means the past, a polite request, or something that might happen. All three can be true in different situations. The challenge is not simply learning two words. It is learning how time, certainty, social tone, and context change their meaning.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Can commonly expresses present or general ability, permission, or possibility. Could can express past general ability, a polite request, a less certain possibility, or a hypothetical situation. Do not teach only can means now and could means past, because that rule fails in everyday conversation. Both modals take a base verb: can swim and could swim. Use short contrastive scenarios, and seek broader assessment only when the difficulty is persistent and part of wider language or literacy concerns.",
+        "on_screen": ["Can: ability, permission, possibility", "Could: past, polite, tentative", "Both take a base verb"],
+        "icon": "can-could-summary",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:17365094", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "One pair carries several meanings",
+        "narration": "Now, let us go deeper. Compare I can swim, Can I swim here, and It can get cold. The same word can marks ability, permission, and possibility. Now compare I could swim at age five, Could I sit here, and It could rain. Could may point backward in time, soften a request, or make a possibility sound less certain. The listener uses the whole sentence and situation to decide which meaning is intended.",
+        "on_screen": ["Ability", "Permission", "Possibility"],
+        "icon": "modal-meanings",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:17365094", "PMID:40892580"]
+      },
+      {
+        "heading": "Why the past rule is incomplete",
+        "narration": "Could often describes a general ability in the past: When she was six, she could read simple books. But in Could you help me now, it is not past tense. It makes the request more indirect. In We could visit tomorrow, it presents an option. A rigid timeline rule may help with one example and create errors in the next. Teach time and speaker intention together rather than forcing every sentence into present versus past.",
+        "on_screen": ["Past ability", "Polite request", "Possible option"],
+        "icon": "past-rule-limits",
+        "source_ids": ["PMID:17365094", "DFE:ENGLISH-GLOSSARY"]
+      },
+      {
+        "heading": "Meaning may develop unevenly",
+        "narration": "Research shows that many children understand and use can for ability or permission before they handle could reliably in past contexts. Children can also use possibility words before their reasoning about possibilities is fully adult-like. This means a child may communicate the basic idea while choosing a form that sounds unusual. The error can reflect a developing map between a familiar meaning and several overlapping grammatical choices.",
+        "on_screen": ["Can may come earlier", "Could adds more choices", "Meaning and form can differ"],
+        "icon": "uneven-modal-development",
+        "source_ids": ["PMID:17365094", "PMID:14686084", "PMID:40892580", "PMID:42384464"]
+      },
+      {
+        "heading": "Teach with four context cards",
+        "narration": "Make four simple cards: ability now, ability before, request, and possibility. Pair them with pictures. For ability now, say, She can ride a bicycle. For ability before, say, At age four, she could ride with training wheels. For a request, compare Can you help me with Could you help me. For possibility, compare It can happen with It could happen. Keep the verb in its base form on every card.",
+        "on_screen": ["Ability now", "Ability before", "Request and possibility"],
+        "icon": "four-context-cards",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:37541316"]
+      },
+      {
+        "heading": "Show how politeness changes the choice",
+        "narration": "Can I borrow the pencil is a normal request. Could I borrow the pencil often sounds more tentative or polite, not more distant in time. Act out both versions with the same object and same moment. Then ask what changed: the action, the time, or the social tone? This makes an invisible pragmatic difference visible. Accept that communities and dialects may use request forms differently, so teach the expected context without labeling another variety as defective.",
+        "on_screen": ["Same action", "Same time", "Different social tone"],
+        "icon": "polite-request",
+        "source_ids": ["PMID:17365094", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Model, contrast, and vary practice",
+        "narration": "If a child says, Yesterday I can climb, respond, Yes, yesterday you could climb that tree. Today you can climb this one. Use one clear contrast, then return to the conversation. Practice across stories, pretend play, classroom choices, and short writing. Vary subjects, verbs, positive and negative sentences, and levels of certainty. Evidence-based grammar teaching favors explicit explanation plus many meaningful examples rather than one repeated drill.",
+        "on_screen": ["Model the target", "Contrast two contexts", "Vary the examples"],
+        "icon": "model-and-contrast",
+        "source_ids": ["PMID:37541316", "PMID:17365094"]
+      },
+      {
+        "heading": "When broader assessment helps",
+        "narration": "One can or could error does not diagnose a disorder. Consider a speech-language evaluation when the pattern persists, limits communication or schoolwork, and appears alongside difficulty with verb forms, auxiliaries, sentence comprehension, narratives, reading, or writing. Assessment should examine the languages and dialects the child actually uses and include information from family and teachers. Multilingualism does not cause a language disorder, and language transfer alone is not evidence of one.",
+        "on_screen": ["Look beyond one error", "Check communication and learning", "Assess languages fairly"],
+        "icon": "language-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:17365094"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, can and could express several meanings, so context matters more than a single present-versus-past rule. Number two, teach ability, permission, possibility, politeness, and time with matched examples while keeping the following verb in its base form. Number three, model errors briefly, practice across varied real situations, and seek language-aware assessment when the difficulty is persistent and part of a broader pattern.",
+        "on_screen": ["1. Context determines meaning", "2. Teach matched contrasts", "3. Model, practice, assess"],
+        "icon": "three-takeaways",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:37541316", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses will and would, and how prediction, intention, politeness, reported speech, and hypothetical meaning affect the choice. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children confuse can and could, why the difference is not only present versus past, how to teach ability, permission, possibility, and politeness, and when broader language assessment helps.",
+    "thumbnail_text": "CAN OR COULD?"
+  }
+}
