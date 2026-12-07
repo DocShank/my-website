@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-07",
+    "episode_number": 117,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-may-and-might",
+  "topic": {
+    "id": "child-confuses-may-and-might",
+    "title": "Why a Child Confuses May and Might",
+    "audience_question": "Why does a child confuse may and might, and how should adults teach permission, possibility, confidence, and time without inventing one rigid rule?",
+    "pubmed_query": "children may might epistemic modality possibility probability language acquisition grammar intervention",
+    "icon_keywords": ["may-might", "possibility", "permission-and-uncertainty"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes auxiliary, grammar, and complex sentence difficulties and recommends comprehensive, culturally and linguistically appropriate assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-GLOSSARY",
+      "title": "The National Curriculum in England: English Glossary",
+      "abstract": "The glossary identifies may and might as modal verbs that change the meaning of another verb and notes that modals do not take suffixes.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7c8e4ded915d48c24108e2/English_Glossary.pdf",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-APPENDIX-2",
+      "title": "English Appendix 2: Vocabulary, Grammar and Punctuation",
+      "abstract": "The curriculum explicitly teaches modal verbs and adverbs as ways to express degrees of possibility.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7d913aed915d3fb959486f/English_Appendix_2_-_Vocabulary_grammar_and_punctuation.pdf",
+      "doi": null
+    },
+    {
+      "id": "PMID:32195645",
+      "title": "Children's Epistemic Inferences Through Modal Verbs and Prosody",
+      "abstract": "Children aged three to seven improved with age in interpreting differences between might and will and in using prosody to infer degrees of certainty.",
+      "journal": "Journal of Child Language",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32195645/",
+      "doi": "10.1017/S0305000919000916"
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Preschoolers showed adult-like understanding of possibility can in familiar contexts while still confusing distinctions among modal meanings.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMC:9620752",
+      "title": "Language as a Mechanism for Reasoning About Possibilities",
+      "abstract": "This review examines how language supports reasoning about possibilities and summarizes evidence that children's comprehension of epistemic modals develops gradually.",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "year": "2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9620752/",
+      "doi": "10.1098/rstb.2021.0342"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction in grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E117: Why a Child Confuses May and Might",
+    "hook": "A child looks at dark clouds and says, It may rain. A minute later, another person says, It might rain. Did the chance change, or did the speaker simply choose a different word? Then the child hears, May I go outside? Now may is not about weather at all. It is asking permission. Two short modal verbs are carrying possibility, confidence, permission, and sometimes a shift in viewpoint.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. May and might can both express possibility. Might often sounds more tentative or remote, but English does not give them a fixed numerical difference in every context. May can also ask for or grant permission, as in May I leave and You may begin. Might sometimes appears when reporting an earlier statement, but it can also refer to the present or future. Both take the base verb: may rain and might rain. Teach meaning through situations, not one rigid percentage rule.",
+        "on_screen": ["Both can mean possible", "May can express permission", "Both take the base verb"],
+        "icon": "may-might-summary",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "DFE:ENGLISH-APPENDIX-2", "PMC:9620752"]
+      },
+      {
+        "heading": "Possibility is not a fixed scale",
+        "narration": "Now, let us go deeper. Compare It may rain and It might rain. Many speakers use might for a more tentative possibility, yet tone, evidence, dialect, and conversation can narrow or erase that difference. Saying may always means fifty percent and might always means twenty percent creates a rule English does not consistently follow. A better question is: how confident does the speaker sound in this situation, and what evidence is available?",
+        "on_screen": ["No fixed percentage", "Listen to context and tone", "Compare speaker confidence"],
+        "icon": "possibility-scale",
+        "source_ids": ["DFE:ENGLISH-APPENDIX-2", "PMID:32195645", "PMC:9620752"]
+      },
+      {
+        "heading": "May also opens the permission door",
+        "narration": "In May I use the computer, may asks permission rather than predicting an event. You may start grants permission. Might I ask a question is possible but sounds unusually formal in many communities. Children may therefore hear may often in classroom permission routines and might mainly in uncertain predictions. The form-function pattern in their everyday input shapes which meaning becomes familiar first.",
+        "on_screen": ["May I asks permission", "You may grants permission", "Might I is often very formal"],
+        "icon": "permission-door",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Understanding uncertainty develops gradually",
+        "narration": "Young children can talk about possibilities before they interpret every modal contrast like an adult. Studies show continuing development in how children connect modal words, evidence, and even a speaker's tone. In one study, understanding the difference between might and will improved from ages three to seven, and interpretation of intonation improved quickly after age four. A child's choice may reflect a developing system, not carelessness.",
+        "on_screen": ["Words mark uncertainty", "Tone adds information", "Development continues"],
+        "icon": "uncertainty-development",
+        "source_ids": ["PMID:32195645", "PMID:40892580", "PMC:9620752"]
+      },
+      {
+        "heading": "Use evidence cards, not percentages",
+        "narration": "Show three pictures: clear sky, a few clouds, and heavy dark clouds. Ask what may happen and what might happen, then ask what clues support the answer. Accept that either modal can fit some scenes. Add adverbs such as perhaps and probably to compare broader degrees of certainty. The aim is flexible reasoning and clear explanation, not forcing every picture into one correct modal.",
+        "on_screen": ["Look for evidence", "Explain the confidence", "More than one answer may fit"],
+        "icon": "evidence-cards",
+        "source_ids": ["DFE:ENGLISH-APPENDIX-2", "PMC:9620752", "PMID:37541316"]
+      },
+      {
+        "heading": "Separate permission from prediction",
+        "narration": "Use the same word in two scenes. In the first, a child asks a teacher, May I get water? In the second, the teacher looks outside and says, It may rain. Ask whether may means allowed or possible. Then compare Can I get water, because everyday varieties may prefer can for permission. Keeping the word constant while changing the scene makes the meaning shift visible without treating one dialect as defective.",
+        "on_screen": ["May I: allowed?", "It may: possible?", "Meaning follows the scene"],
+        "icon": "permission-versus-prediction",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Model, contrast, and vary practice",
+        "narration": "If a child says, I might go yesterday, first clarify the intended meaning. If the plan was uncertain at that earlier time, model, I thought I might go. If the event actually happened, use a direct past statement. Practice may and might in questions, predictions, stories, negative sentences, and reported speech. Evidence-based grammar teaching combines explicit explanation with many varied, meaningful examples rather than one memorized sentence.",
+        "on_screen": ["Clarify the intended meaning", "Model one useful contrast", "Vary the sentence types"],
+        "icon": "model-and-contrast",
+        "source_ids": ["PMID:37541316", "PMID:32195645"]
+      },
+      {
+        "heading": "When broader assessment helps",
+        "narration": "One may or might error does not diagnose a disorder. Consider a speech-language evaluation when the difficulty persists, affects classroom participation or communication, and appears with problems understanding complex sentences, using other auxiliaries, explaining evidence, telling stories, reading, or writing. Assessment should consider age, learning opportunities, dialect, and every language used. Multilingualism does not cause language disorder, and language transfer alone is not impairment.",
+        "on_screen": ["Look at the wider pattern", "Check participation and learning", "Assess languages fairly"],
+        "icon": "language-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:37541316"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, may and might both express possibility, and their difference is not a universal numerical scale. Number two, may can also express permission, so teach each meaning with clear scenes, evidence, and matched contrasts while keeping the following verb in its base form. Number three, model briefly, practice across varied real situations, and seek language-aware assessment when the difficulty is persistent and part of a broader pattern.",
+        "on_screen": ["1. No fixed probability rule", "2. Separate possibility and permission", "3. Model, practice, assess"],
+        "icon": "three-takeaways",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:32195645", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses should and must, and how advice, expectation, rules, and necessity change the strength of a message. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children confuse may and might, why they do not represent fixed probabilities, how may also expresses permission, and how to teach uncertainty without rigid rules.",
+    "thumbnail_text": "MAY OR MIGHT?"
+  }
+}
