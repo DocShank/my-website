@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-06T08:55:07.522Z",
-  "next_episode_number": 117,
+  "updated_at": "2026-12-07T09:15:08.780Z",
+  "next_episode_number": 118,
   "next_planned_topic": {
-    "id": "child-confuses-may-and-might",
-    "title": "Why a Child Confuses May and Might",
-    "reason": "It follows will and would by explaining how may and might express permission, possibility, confidence, and time in different contexts."
+    "id": "child-confuses-should-and-must",
+    "title": "Why a Child Confuses Should and Must",
+    "reason": "It follows may and might by explaining how should and must express advice, expectation, rules, obligation, and necessity with different levels of strength."
   },
   "packets": [
     {
@@ -763,6 +763,13 @@
       "topic_id": "child-confuses-will-and-would",
       "title": "E116: Why a Child Confuses Will and Would",
       "file": "episodes/E116-child-confuses-will-and-would.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 117,
+      "topic_id": "child-confuses-may-and-might",
+      "title": "E117: Why a Child Confuses May and Might",
+      "file": "episodes/E117-child-confuses-may-and-might.json",
       "status": "ready"
     }
   ],
