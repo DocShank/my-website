@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-08",
+    "episode_number": 118,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-should-and-must",
+  "topic": {
+    "id": "child-confuses-should-and-must",
+    "title": "Why a Child Confuses Should and Must",
+    "audience_question": "Why does a child confuse should and must, and how should adults teach advice, expectation, obligation, prohibition, and logical certainty?",
+    "pubmed_query": "children should must modal obligation necessity certainty language development grammar intervention",
+    "icon_keywords": ["should-must", "advice-and-rules", "modal-strength"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes auxiliary, grammar, and complex sentence difficulties and recommends comprehensive, culturally and linguistically appropriate assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-GLOSSARY",
+      "title": "The National Curriculum in England: English Glossary",
+      "abstract": "The glossary identifies should and must as modal verbs that express meanings including certainty and obligation and notes that modals do not take suffixes.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-CURRICULUM",
+      "title": "National Curriculum in England: English Programmes of Study",
+      "abstract": "The curriculum includes explicit teaching of modal verbs to express degrees of possibility and appropriate spoken and written register.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+      "doi": null
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Preschoolers often treated necessity expressions as possibility expressions, showing that modal force distinctions remain a word-learning challenge.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMID:2364747",
+      "title": "Children's Understanding of the Modal Expression of Speaker Certainty and Uncertainty",
+      "abstract": "Children aged four and older increasingly distinguished highly certain modal terms such as must from less certain modal expressions.",
+      "journal": "Child Development",
+      "year": "1990",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2364747/",
+      "doi": "10.1111/j.1467-8624.1990.tb02777.x"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction in grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    },
+    {
+      "id": "PMID:32255746",
+      "title": "Explicit Grammatical Intervention for Developmental Language Disorder: Three Approaches",
+      "abstract": "The review supports systematic, explicit, multimodal grammar teaching using varied examples in functional activities.",
+      "journal": "Language, Speech, and Hearing Services in Schools",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32255746/",
+      "doi": "10.1044/2019_LSHSS-19-00046"
+    }
+  ],
+  "episode": {
+    "title": "E118: Why a Child Confuses Should and Must",
+    "hook": "A child hears, You should wear a coat, and treats it like an absolute rule. Later, a teacher says, You must wear safety goggles, and the child hears only a suggestion. Then someone sees wet umbrellas and says, It must be raining. Now must is not giving an order at all. The child is learning how two modal verbs change the strength and purpose of an entire message.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Should commonly expresses advice, a recommendation, or an expected result. Must commonly expresses a strong requirement, necessity, or a confident conclusion based on evidence. The contrast is not simply polite versus rude. Context decides whether the speaker is advising, stating a rule, predicting what is expected, or drawing a conclusion. Both modals take the base verb: should go and must go. Teach the purpose and consequence of each message, not only a memorized strength ladder.",
+        "on_screen": ["Should: advice or expectation", "Must: requirement or strong conclusion", "Both take the base verb"],
+        "icon": "should-must-summary",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "DFE:ENGLISH-CURRICULUM", "PMID:2364747"]
+      },
+      {
+        "heading": "Advice and obligation are different",
+        "narration": "Now, let us go deeper. You should drink water recommends a helpful action. You must wear a seat belt states a strong safety requirement. If the listener ignores advice, the outcome may be unwise. If the listener ignores a rule, the action may be unsafe, prohibited, or carry a consequence. Children need the social situation and the reason behind the sentence, because the modal alone does not show who created the rule.",
+        "on_screen": ["Advice helps", "Rules require", "Explain the consequence"],
+        "icon": "advice-versus-obligation",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:40892580"]
+      },
+      {
+        "heading": "Both words can describe expectations",
+        "narration": "Should is not limited to advice. The bus should arrive at ten means arrival is expected, though not guaranteed. Must can express a stronger conclusion: The lights are on, so someone must be home. Here, no one is ordering the person to be home. The speaker is reasoning from evidence. Teaching only weak rule versus strong rule leaves out these important meanings.",
+        "on_screen": ["Should: expected", "Must: strong inference", "Neither sentence gives an order"],
+        "icon": "expectation-and-inference",
+        "source_ids": ["DFE:ENGLISH-CURRICULUM", "PMID:2364747"]
+      },
+      {
+        "heading": "Modal strength develops gradually",
+        "narration": "Young children do not always separate possibility, necessity, and certainty in adult-like ways. Recent research found that preschoolers sometimes treated necessity expressions as if they only marked possibility. Earlier work also found developmental growth in distinguishing highly certain must from less certain modal terms. An error may therefore reflect the demanding task of mapping one short word onto rules, evidence, speaker beliefs, and consequences.",
+        "on_screen": ["Possibility", "Necessity", "Speaker certainty"],
+        "icon": "modal-strength-development",
+        "source_ids": ["PMID:40892580", "PMID:2364747"]
+      },
+      {
+        "heading": "Use a choice, rule, evidence board",
+        "narration": "Create three columns: helpful choice, firm rule, and evidence-based conclusion. Put You should pack water under helpful choice. Put You must show your ticket under firm rule. Put The ground is white, so it must have snowed under evidence-based conclusion. Ask what would happen if the sentence were ignored and what clues support it. This links grammar to purpose instead of teaching isolated definitions.",
+        "on_screen": ["Helpful choice", "Firm rule", "Evidence-based conclusion"],
+        "icon": "choice-rule-evidence-board",
+        "source_ids": ["PMID:37541316", "PMID:32255746", "DFE:ENGLISH-GLOSSARY"]
+      },
+      {
+        "heading": "Teach the negative forms carefully",
+        "narration": "Should not usually advises against an action: You should not skip breakfast. Must not usually marks a strong prohibition: You must not touch the hot surface. That differs from do not have to, which means an action is unnecessary, not forbidden. Use pictures showing optional, advised against, and prohibited actions. These contrasts matter because changing the negative structure changes both meaning and consequence.",
+        "on_screen": ["Should not: advice against", "Must not: prohibited", "Do not have to: unnecessary"],
+        "icon": "negative-modal-contrast",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:40892580", "PMID:32255746"]
+      },
+      {
+        "heading": "Model, contrast, and vary practice",
+        "narration": "If a child says, You should stop at a red light, first acknowledge the meaning, then model, You must stop because it is a traffic rule. Contrast that with You should look both ways even when the light is green. Practice rules, health advice, predictions, mysteries, questions, and negative sentences. Evidence-based grammar instruction uses explicit explanations, visual supports, and varied functional examples so the child learns a flexible pattern.",
+        "on_screen": ["Acknowledge the meaning", "Model one contrast", "Vary the contexts"],
+        "icon": "model-and-contrast",
+        "source_ids": ["PMID:37541316", "PMID:32255746"]
+      },
+      {
+        "heading": "When broader assessment helps",
+        "narration": "One should or must error does not diagnose a disorder. Consider a speech-language evaluation when confusion persists, affects safety, classroom participation, or communication, and appears with difficulty understanding complex sentences, using other auxiliaries, following explanations, telling stories, reading, or writing. Assessment should consider age, learning opportunities, dialect, and every language used. Multilingualism does not cause a language disorder, and transfer alone is not impairment.",
+        "on_screen": ["Look at the wider pattern", "Consider safety and learning", "Assess languages fairly"],
+        "icon": "language-assessment",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "PMID:37541316"]
+      },
+      {
+        "heading": "Three takeaways",
+        "narration": "Number one, should often marks advice or expectation, while must often marks obligation, necessity, or a strong conclusion from evidence. Number two, teach purpose, consequence, negative forms, and context with matched scenes while keeping the following verb in its base form. Number three, model briefly, practice across varied real situations, and seek language-aware assessment when the difficulty is persistent and part of a broader pattern.",
+        "on_screen": ["1. Advice, rules, and conclusions", "2. Teach meaning through context", "3. Model, practice, assess"],
+        "icon": "three-takeaways",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "PMID:40892580", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses must and have to, and how rules, outside requirements, personal urgency, questions, and negative forms affect the choice. Follow the Your Only Doc podcast for clear, evidence based health and development explanations. Stay curious and stay safe.",
+    "description": "Why children confuse should and must, how advice differs from obligation and logical certainty, why negative forms matter, and when broader language assessment helps.",
+    "thumbnail_text": "SHOULD OR MUST?"
+  }
+}
