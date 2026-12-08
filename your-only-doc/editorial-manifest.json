@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-07T09:15:08.780Z",
-  "next_episode_number": 118,
+  "updated_at": "2026-12-08T09:14:24.236Z",
+  "next_episode_number": 119,
   "next_planned_topic": {
-    "id": "child-confuses-should-and-must",
-    "title": "Why a Child Confuses Should and Must",
-    "reason": "It follows may and might by explaining how should and must express advice, expectation, rules, obligation, and necessity with different levels of strength."
+    "id": "child-confuses-must-and-have-to",
+    "title": "Why a Child Confuses Must and Have To",
+    "reason": "It follows should and must by explaining how must and have to express rules, outside requirements, personal urgency, questions, and negative meanings in different contexts."
   },
   "packets": [
     {
@@ -770,6 +770,13 @@
       "topic_id": "child-confuses-may-and-might",
       "title": "E117: Why a Child Confuses May and Might",
       "file": "episodes/E117-child-confuses-may-and-might.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 118,
+      "topic_id": "child-confuses-should-and-must",
+      "title": "E118: Why a Child Confuses Should and Must",
+      "file": "episodes/E118-child-confuses-should-and-must.json",
       "status": "ready"
     }
   ],
