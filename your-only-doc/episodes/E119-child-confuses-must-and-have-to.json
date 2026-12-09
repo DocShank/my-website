@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-09",
+    "episode_number": 119,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-must-and-have-to",
+  "topic": {
+    "id": "child-confuses-must-and-have-to",
+    "title": "Why a Child Confuses Must and Have To",
+    "audience_question": "Why does a child confuse must and have to, and how can adults teach obligation, time, questions, negatives, and logical conclusions clearly?",
+    "pubmed_query": "children must have to necessity modal language development grammar intervention",
+    "icon_keywords": ["must-have-to", "rules-and-necessity", "modal-language"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes persistent difficulties across grammar, meaning, and language use, and recommends assessment and intervention that are culturally and linguistically appropriate.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "DFE:ENGLISH-GLOSSARY",
+      "title": "The National Curriculum in England: English Glossary",
+      "abstract": "The glossary identifies must as a modal verb expressing meanings such as certainty and obligation and notes that modal verbs do not take suffixes.",
+      "journal": "UK Department for Education",
+      "year": "2014",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/244216/English_Glossary.pdf",
+      "doi": null
+    },
+    {
+      "id": "BRITISH-COUNCIL:OBLIGATION",
+      "title": "Modals: Permission and Obligation",
+      "abstract": "The British Council explains that must and have to can express obligation, must not expresses prohibition, and do not have to expresses absence of obligation.",
+      "journal": "British Council LearnEnglish",
+      "year": "2020",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:MUST-HAVE-TO",
+      "title": "Must and Have To",
+      "abstract": "Cambridge Grammar describes common obligation patterns, the contrast between must not and do not have to, the use of had to for past obligation, and must for evidence-based deductions.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/have-to-and-must",
+      "doi": null
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Experiments found that preschoolers sometimes interpreted the necessity expression have to as if it expressed possibility, supporting a word-learning account of difficulty with modal force.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMID:42896338",
+      "title": "Successful Modal Reasoning Depends on What Went Where",
+      "abstract": "Preschool children understood modal terms including can and have to better in one task format than another, showing that performance depends partly on how the reasoning problem is presented.",
+      "journal": "Cognition",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42896338/",
+      "doi": null
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction in grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E119: Why a Child Confuses Must and Have To",
+    "hook": "A child hears, You must wear a helmet, and We have to leave at six. Both sound like strong rules. Then an adult says, You must not go outside, followed later by, You do not have to go outside. The sentences look almost parallel, but one forbids going and the other makes going optional. This is more than learning two phrases. The child must connect grammar with who sets a rule, when it applies, and what the negative actually means.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Must and have to can both express necessity or obligation. Must is a modal followed by the base verb: must leave. Have to changes with person and time: has to, had to, and will have to. The most important negative contrast is this: must not means an action is prohibited, while do not have to means the action is not necessary. Teach the meaning inside a real situation, then compare the sentence forms.",
+        "on_screen": ["Both can express necessity", "Have to changes with time", "Must not is not don't have to"],
+        "icon": "must-have-to-summary",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "BRITISH-COUNCIL:OBLIGATION", "CAMBRIDGE:MUST-HAVE-TO"]
+      },
+      {
+        "heading": "Why the meanings overlap",
+        "narration": "Now, let us go deeper. You must show your ticket and You have to show your ticket can describe the same requirement. Traditional explanations often connect must with the speaker's own authority or urgency and have to with an outside rule or circumstance. That contrast can help, but real speakers do not apply it mechanically. Register, dialect, emphasis, and context affect the choice. First ask whether the message gives a requirement, not which phrase is supposedly stronger every time.",
+        "on_screen": ["Meanings often overlap", "Rule source can help", "Context decides"],
+        "icon": "overlapping-rules",
+        "source_ids": ["CAMBRIDGE:MUST-HAVE-TO", "BRITISH-COUNCIL:OBLIGATION"]
+      },
+      {
+        "heading": "The grammar follows different paths",
+        "narration": "Must stays the same with different subjects: I must, she must, and they must. It is followed by a base verb, without to. Have to behaves more like an ordinary verb phrase. We say I have to wait, she has to wait, and they had to wait. For past obligation, had to is the usual choice. For a future requirement, will have to makes the timeline clear. A child therefore has to coordinate meaning with person and time.",
+        "on_screen": ["Must plus base verb", "Have to and has to", "Had to and will have to"],
+        "icon": "grammar-paths",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "CAMBRIDGE:MUST-HAVE-TO"]
+      },
+      {
+        "heading": "Questions reveal another difference",
+        "narration": "With must, a formal question can begin, Must we leave now? With have to, present and past questions usually need do support: Do we have to leave? Does she have to leave? Did they have to leave? Children may know the statement but lose the pattern when a question changes the word order. Practise one scene in several forms: We have to line up. Do we have to line up? She has to line up. This keeps meaning stable while grammar changes.",
+        "on_screen": ["Must we leave?", "Do we have to leave?", "Keep the scene stable"],
+        "icon": "question-forms",
+        "source_ids": ["CAMBRIDGE:MUST-HAVE-TO", "PMID:37541316"]
+      },
+      {
+        "heading": "The negative contrast changes the rule",
+        "narration": "This distinction deserves explicit teaching. You must not touch the switch means touching is forbidden. You do not have to touch the switch means touching is optional. The second sentence does not ban the action. Use a red stop symbol for must not and an open choice symbol for do not have to. Then ask the child to show whether the character is blocked from acting or free to choose. Visual consequences make the difference concrete.",
+        "on_screen": ["Must not: prohibited", "Don't have to: optional", "Stop versus choice"],
+        "icon": "stop-versus-choice",
+        "source_ids": ["BRITISH-COUNCIL:OBLIGATION", "CAMBRIDGE:MUST-HAVE-TO", "PMID:40892580"]
+      },
+      {
+        "heading": "Must can express a conclusion",
+        "narration": "Must does not always create a rule. If the lights are on and shoes are by the door, someone may say, They must be home. Here must marks a strong conclusion from evidence. No one is ordering them to be home. Contrast two pictures: a safety sign saying Visitors must wear helmets, and clues suggesting The workers must be inside. Ask, Is this a rule or a conclusion? The same word is doing different jobs.",
+        "on_screen": ["Rule or conclusion?", "Look for evidence", "Same word, different job"],
+        "icon": "evidence-conclusion",
+        "source_ids": ["DFE:ENGLISH-GLOSSARY", "CAMBRIDGE:MUST-HAVE-TO"]
+      },
+      {
+        "heading": "Why a child may still struggle",
+        "narration": "Research shows that some preschoolers treat have to, which expresses necessity, more like a possibility word. Their performance can also shift when the same modal reasoning is tested through a different task. That means an error may reflect word learning, sentence processing, memory, or the way the question was presented. One missed answer does not diagnose a disorder. Look for a persistent pattern across conversation, classroom instructions, stories, questions, and negatives.",
+        "on_screen": ["Necessity can be misread", "Task format matters", "Look across settings"],
+        "icon": "modal-learning",
+        "source_ids": ["PMID:40892580", "PMID:42896338", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Teach meaning before testing labels",
+        "narration": "Build short scenario pairs. A school rule says, Everyone has to wear an identification card. A speaker decides, I must remember mine tomorrow. Move each sentence through today, yesterday, and next week. Then contrast forbidden with optional and rule with evidence-based conclusion. Model the correct form, invite the child to explain the consequence, and repeat the pattern in play, stories, and daily routines. Varied examples and explicit explanations support grammar learning better than correcting one isolated sentence repeatedly.",
+        "on_screen": ["Compare real scenarios", "Shift the timeline", "Explain and reuse"],
+        "icon": "scenario-practice",
+        "source_ids": ["PMID:37541316", "ASHA:SPOKEN-LANGUAGE", "BRITISH-COUNCIL:OBLIGATION"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, must and have to often express the same necessity, so teach the whole situation instead of a rigid strength rule. Number two, contrast their grammar across statements, questions, and time: must leave, has to leave, did she have to leave, and will have to leave. Number three, teach the negative meanings directly. Must not means prohibited. Do not have to means not required. If confusion is persistent and affects learning or safety, discuss it with a qualified speech and language professional.",
+        "on_screen": ["Teach the situation", "Compare grammar across time", "Separate forbidden from optional"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:MUST-HAVE-TO", "BRITISH-COUNCIL:OBLIGATION", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses must not and do not have to, and how to make the difference between forbidden and optional unmistakable. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Must and have to can both express necessity, but they behave differently across person, time, questions, negatives, and evidence-based conclusions. This episode shows how to teach the contrast through meaningful scenarios.",
+    "thumbnail_text": "MUST OR HAVE TO?"
+  }
+}
