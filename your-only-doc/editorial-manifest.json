@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-09T09:11:30.633Z",
-  "next_episode_number": 120,
+  "updated_at": "2026-12-10T08:53:34.264Z",
+  "next_episode_number": 121,
   "next_planned_topic": {
-    "id": "child-confuses-must-not-and-do-not-have-to",
-    "title": "Why a Child Confuses Must Not and Do Not Have To",
-    "reason": "It follows must and have to by focusing on the safety-critical contrast between prohibition and absence of necessity across statements, questions, and everyday rules."
+    "id": "child-confuses-have-to-and-need-to",
+    "title": "Why a Child Confuses Have To and Need To",
+    "reason": "It follows the prohibition and optionality contrast by explaining how external requirements, practical needs, personal priorities, grammar, and context shape have to and need to."
   },
   "packets": [
     {
@@ -784,6 +784,13 @@
       "topic_id": "child-confuses-must-and-have-to",
       "title": "E119: Why a Child Confuses Must and Have To",
       "file": "episodes/E119-child-confuses-must-and-have-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 120,
+      "topic_id": "child-confuses-must-not-and-do-not-have-to",
+      "title": "E120: Why a Child Confuses Must Not and Do Not Have To",
+      "file": "episodes/E120-child-confuses-must-not-and-do-not-have-to.json",
       "status": "ready"
     }
   ],
