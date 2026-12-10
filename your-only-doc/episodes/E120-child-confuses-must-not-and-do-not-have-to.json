@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-10",
+    "episode_number": 120,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-must-not-and-do-not-have-to",
+  "topic": {
+    "id": "child-confuses-must-not-and-do-not-have-to",
+    "title": "Why a Child Confuses Must Not and Do Not Have To",
+    "audience_question": "Why does a child confuse prohibition with absence of necessity, and how can adults make the difference clear and safe?",
+    "pubmed_query": "children negation modal scope prohibition absence necessity language development grammar intervention",
+    "icon_keywords": ["must-not", "do-not-have-to", "stop-or-choice"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes persistent difficulties across grammar, meaning, and language use and recommends assessment and intervention that are culturally and linguistically appropriate.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:MUST",
+      "title": "Must",
+      "abstract": "Cambridge Grammar explains that must not marks what is not permitted, while do not have to and need not express absence of obligation.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+      "doi": null
+    },
+    {
+      "id": "BRITISH-COUNCIL:OBLIGATION",
+      "title": "Modals: Permission and Obligation",
+      "abstract": "The British Council explains that must not shows prohibition and do not have to shows that there is no obligation.",
+      "journal": "British Council LearnEnglish",
+      "year": "2020",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+      "doi": null
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Preschoolers sometimes interpreted the necessity expression have to as if it expressed possibility, including difficulty seen in negative-sentence testing.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMID:29569098",
+      "title": "Strong and Weak Readings in the Domain of Worlds: A Negative Polar Modal and Children's Scope Assignment",
+      "abstract": "A Dutch study found that some five- and six-year-olds assigned a stronger interpretation when negation interacted with necessity, illustrating the challenge of combining logical operators.",
+      "journal": "Language Acquisition",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29569098/",
+      "doi": "10.1080/10489223.2016.1274319"
+    },
+    {
+      "id": "PMID:28617962",
+      "title": "Getting to No: Pragmatic and Semantic Factors in Two- and Three-Year-Olds' Understanding of Negation",
+      "abstract": "Experiments showed that supportive discourse improved young children's understanding of negative sentences and that presentation context influenced performance.",
+      "journal": "Child Development",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28617962/",
+      "doi": "10.1111/cdev.12858"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction in grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E120: Why a Child Confuses Must Not and Do Not Have To",
+    "hook": "A teacher says, You must not use the red door. The child walks toward it because they heard not and assumed the rule disappeared. Later, the teacher says, You do not have to finish the blue page, and the child becomes upset because they think finishing it is forbidden. The two sentences share negative words, but they lead to opposite kinds of decisions. One closes an option. The other opens a choice.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Must not means an action is prohibited or not permitted. Do not have to means the action is not required, so the person may still choose to do it. Compare outcomes, not only words. A red stop sign fits must not. An open choice symbol fits do not have to. Teach the contrast in complete situations, check what the child thinks will happen next, and use direct safety language when misunderstanding could cause harm.",
+        "on_screen": ["Must not: prohibited", "Don't have to: optional", "Stop versus choice"],
+        "icon": "negative-summary",
+        "source_ids": ["CAMBRIDGE:MUST", "BRITISH-COUNCIL:OBLIGATION", "PMID:40892580"]
+      },
+      {
+        "heading": "One negative blocks the action",
+        "narration": "Now, let us go deeper. You must not touch the stove means touching it is forbidden. The negative applies to the action itself. The speaker is not removing a duty to touch the stove. They are creating a firm boundary against touching it. Public rules often use this pattern: Passengers must not enter, medicines must not be shared, and the door must not be blocked. Ask the child, Is the action allowed? For must not, the answer is no.",
+        "on_screen": ["Action is forbidden", "Boundary stays firm", "Is it allowed? No"],
+        "icon": "prohibition",
+        "source_ids": ["CAMBRIDGE:MUST", "BRITISH-COUNCIL:OBLIGATION"]
+      },
+      {
+        "heading": "The other negative removes a duty",
+        "narration": "You do not have to wear a hat means wearing one is optional. The sentence removes necessity, not permission. The child may wear the hat or leave it off. The same pattern works across time: She did not have to wait means waiting was unnecessary, and We will not have to pay means payment will be unnecessary. Ask, Can the person choose either option? With do not have to, the answer is usually yes.",
+        "on_screen": ["Duty is removed", "Both choices remain", "Not necessary"],
+        "icon": "optional-choice",
+        "source_ids": ["CAMBRIDGE:MUST", "BRITISH-COUNCIL:OBLIGATION"]
+      },
+      {
+        "heading": "Why the wording misleads",
+        "narration": "The surface pattern can trick a learner. Must not places the negative immediately after the modal. Do not have to uses do support and places not before have to. A child who focuses on the word not may miss whether negation blocks the action or removes the requirement. Research on language development shows that combining negation with modal necessity can produce stronger-than-adult interpretations in some children. This is a meaning and scope problem, not carelessness.",
+        "on_screen": ["Notice where not appears", "Action or requirement?", "Meaning can outweigh form"],
+        "icon": "negative-scope",
+        "source_ids": ["PMID:29569098", "PMID:40892580"]
+      },
+      {
+        "heading": "Context makes the contrast visible",
+        "narration": "Use two nearly identical scenes. In the first, a wet floor sign says, You must not walk here. The character takes another route. In the second, a shortcut opens and someone says, You do not have to walk around. The character may choose the shortcut or the longer route. Young children understand negative sentences better when the surrounding discourse makes the intended contrast relevant. Show what was expected, what changed, and which choices remain.",
+        "on_screen": ["Use matched scenes", "Show the consequence", "Make alternatives visible"],
+        "icon": "context-scenes",
+        "source_ids": ["PMID:28617962", "PMID:37541316"]
+      },
+      {
+        "heading": "Safety language should be direct",
+        "narration": "When immediate safety matters, do not rely on a subtle grammar lesson. Say, Stop. Do not touch. It can burn you. Then confirm understanding by asking the child to show or tell what they will do. Later, teach the formal contrast in a calm setting. If a child interprets You do not have to take this medicine as You must not take it, the adult should restate the actual plan clearly and check with the responsible health professional rather than improvising.",
+        "on_screen": ["Stop first", "State the danger", "Check understanding"],
+        "icon": "safety-language",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE", "CAMBRIDGE:MUST"]
+      },
+      {
+        "heading": "Questions test real understanding",
+        "narration": "Do not stop after asking the child to repeat the sentence. Ask three different questions. Is the action allowed? Is the action required? Can the person choose? For must not, it is not allowed, not required, and not a free choice. For do not have to, it is allowed, not required, and a choice remains. Have the child explain the consequence in their own words. Repetition can copy the grammar, but explanation reveals the meaning.",
+        "on_screen": ["Allowed?", "Required?", "A choice?"],
+        "icon": "meaning-check",
+        "source_ids": ["BRITISH-COUNCIL:OBLIGATION", "PMID:37541316", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Practise across everyday routines",
+        "narration": "Sort short examples into two columns: forbidden and optional. You must not run near the pool. You do not have to swim today. Then change the subject, place, and timeline while keeping the contrast stable. Include pictures, spoken examples, written signs, role play, and sentence repair. Varied practice helps the child use the distinction beyond one memorized pair. Respect the child's dialect and additional languages, because the way obligation and negation are expressed is not identical across languages.",
+        "on_screen": ["Sort forbidden and optional", "Vary people and places", "Respect language differences"],
+        "icon": "practice-sort",
+        "source_ids": ["PMID:37541316", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, must not prohibits an action, while do not have to removes the requirement and leaves a choice. Number two, teach the contrast with matched situations, visible consequences, and three questions: allowed, required, and optional. Number three, use plain direct instructions for immediate safety, then teach the grammar separately. If confusion is persistent across settings, interferes with classroom learning, or repeatedly creates safety risks, seek an evaluation from a qualified speech and language professional.",
+        "on_screen": ["Prohibited versus optional", "Check all three meanings", "Get help for persistent impact"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:MUST", "PMID:37541316", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses have to and need to, including how necessity, practical need, and speaker choice overlap. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Must not prohibits an action, while do not have to removes a requirement. This episode explains why children can confuse the two and how matched scenarios, consequence questions, and direct safety language make the contrast clear.",
+    "thumbnail_text": "FORBIDDEN OR OPTIONAL?"
+  }
+}
