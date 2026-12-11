@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-11",
+    "episode_number": 121,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-have-to-and-need-to",
+  "topic": {
+    "id": "child-confuses-have-to-and-need-to",
+    "title": "Why a Child Confuses Have To and Need To",
+    "audience_question": "Why does a child confuse have to and need to, and how can adults teach external requirements, practical needs, grammar, and context?",
+    "pubmed_query": "children have to need to necessity modal language development grammar intervention",
+    "icon_keywords": ["have-to", "need-to", "rules-and-needs"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes spoken language difficulties across grammar, meaning, and language use and recommends culturally and linguistically appropriate assessment and intervention.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:HAVE-TO",
+      "title": "Have Got To and Have To",
+      "abstract": "Cambridge Grammar describes have to as an obligation construction, explains its affirmative, negative, question, and tense forms, and notes that have got to is more restricted in tense.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/have-to",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:NEED",
+      "title": "Need",
+      "abstract": "Cambridge Grammar explains that main-verb need changes with person and tense, takes to before another verb, and forms questions and negatives with do support.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/need",
+      "doi": null
+    },
+    {
+      "id": "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS",
+      "title": "Suggestions and Obligations",
+      "abstract": "British Council guidance describes need to as expressing necessity and notes that need to and have to overlap, while have to often highlights an external requirement.",
+      "journal": "British Council LearnEnglish",
+      "year": "2026",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations",
+      "doi": null
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Preschoolers sometimes interpreted the necessity expression have to as if it expressed possibility, supporting a word-learning account of difficulty with modal force.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMID:37246512",
+      "title": "The Acquisition of English Modal Constructions: A Corpus-Based Analysis",
+      "abstract": "Analysis of caregiver-child corpora found that children's modal production was related to frequent forms and form-function mappings in the language they heard.",
+      "journal": "Journal of Child Language",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37246512/",
+      "doi": "10.1017/S0305000923000284"
+    },
+    {
+      "id": "PMID:42896338",
+      "title": "Successful Modal Reasoning Depends on What Went Where",
+      "abstract": "Preschool children understood modal terms including have to better in one matched task format than another, showing that task presentation can affect performance.",
+      "journal": "Cognition",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42896338/",
+      "doi": "10.1016/j.cognition.2026.106751"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction in grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E121: Why a Child Confuses Have To and Need To",
+    "hook": "A child hears, You have to bring your library book, and, You need to bring a water bottle. Both sound like instructions. Later, someone says, The plant needs sunlight, but nobody says the plant has to follow a rule. The child is trying to separate an outside requirement from something that is necessary for a goal, health, or function. In everyday speech, those meanings often overlap, so a one-line rule will not solve the confusion.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Have to often highlights an obligation created by a rule, schedule, authority, or circumstance. Need to often highlights what is necessary to achieve a result or meet a practical need. The phrases can be interchangeable, so context matters more than a rigid label. Both change with person and time, both usually use do in questions and negatives, and both should be taught through the reason and consequence behind the sentence.",
+        "on_screen": ["Have to: requirement", "Need to: practical necessity", "Meanings can overlap"],
+        "icon": "summary-requirement-need",
+        "source_ids": ["CAMBRIDGE:HAVE-TO", "CAMBRIDGE:NEED", "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS"]
+      },
+      {
+        "heading": "Rules often favor have to",
+        "narration": "Now, let us go deeper. We have to wear identification cards at school points toward an outside rule. She has to arrive before the gate closes points toward a schedule. They had to use another road points toward a circumstance. In each case, the source of the pressure is visible outside the person. Have to does not always sound severe, and it does not reveal whether the speaker agrees with the rule. It simply presents the action as required.",
+        "on_screen": ["Rule", "Schedule", "Circumstance"],
+        "icon": "external-requirement",
+        "source_ids": ["CAMBRIDGE:HAVE-TO", "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS"]
+      },
+      {
+        "heading": "Goals often favor need to",
+        "narration": "Need to commonly connects an action with a purpose. We need to charge the tablet so it will work. The seedling needs to stay near light so it can grow. I need to practise this word so I can say it clearly. The necessity comes from what the person or object requires for a result. But speakers may also say, I have to charge the tablet. That is why the adult should explain the reason, not insist that only one phrase is ever correct.",
+        "on_screen": ["Name the goal", "Explain the reason", "Allow natural overlap"],
+        "icon": "goal-and-need",
+        "source_ids": ["CAMBRIDGE:NEED", "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS"]
+      },
+      {
+        "heading": "The grammar looks almost parallel",
+        "narration": "Both phrases behave like main-verb constructions in common modern English. We say I have to go, she has to go, I need to go, and she needs to go. In the past, had to and needed to mark different timelines. In questions, ask, Do we have to leave? and Do we need to leave? In negatives, say, We do not have to leave and We do not need to leave. Similar grammar makes the meaning contrast harder to notice.",
+        "on_screen": ["Have to and has to", "Need to and needs to", "Do support in questions"],
+        "icon": "parallel-grammar",
+        "source_ids": ["CAMBRIDGE:HAVE-TO", "CAMBRIDGE:NEED"]
+      },
+      {
+        "heading": "The negative forms often converge",
+        "narration": "You do not have to finish today usually means finishing today is not required. You do not need to finish today usually means finishing today is not necessary. In many situations, the practical result is the same: finishing remains allowed, but the duty has been removed. Contrast both with You must not finish today, which prohibits finishing. Ask whether the action is forbidden, required, or optional. That three-way check prevents a dangerous shortcut based only on the word not.",
+        "on_screen": ["Not required", "Not necessary", "Not the same as forbidden"],
+        "icon": "negative-overlap",
+        "source_ids": ["CAMBRIDGE:HAVE-TO", "CAMBRIDGE:NEED", "PMID:40892580"]
+      },
+      {
+        "heading": "Meaning depends on the speaker's purpose",
+        "narration": "Imagine a clinic visit. You need to return next week might describe the clinician's medical judgment, while You have to check in at reception describes an administrative requirement. In real conversation, either phrase may be used for either message. If the consequence matters, adults should state it directly: This test is recommended because it checks recovery, or This form is required before the appointment. Families should clarify uncertain medical instructions with the responsible health professional rather than infer importance from one phrase.",
+        "on_screen": ["Clinical reason", "Administrative rule", "State the consequence"],
+        "icon": "purpose-and-consequence",
+        "source_ids": ["BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Why a child may still struggle",
+        "narration": "Modal language maps one form to several functions and several forms to similar functions. Studies show that children's production relates to the form-function patterns they hear, and that some preschoolers misread have to as weaker than necessity. Performance also changes with the design of the task. A wrong answer can therefore reflect unfamiliar vocabulary, memory, sentence processing, or context. One mistake is not a diagnosis. Look for a persistent pattern across instructions, stories, questions, and everyday choices.",
+        "on_screen": ["Many forms, similar meanings", "Input patterns matter", "Look across settings"],
+        "icon": "language-learning",
+        "source_ids": ["PMID:37246512", "PMID:40892580", "PMID:42896338", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Teach the source and the goal",
+        "narration": "Make two columns called rule or circumstance and goal or practical need. Sort matched examples, then discuss when both phrases sound natural. Change one feature at a time: person, timeline, question, or negative. Use pictures, role play, sentence repairs, and short explanations. Ask, Who requires this? What result depends on it? What happens if it is not done? Explicit instruction across varied contexts helps a child understand the pattern instead of memorizing one sentence.",
+        "on_screen": ["Who requires it?", "What goal depends on it?", "Vary one feature"],
+        "icon": "source-and-goal",
+        "source_ids": ["PMID:37541316", "ASHA:SPOKEN-LANGUAGE", "CAMBRIDGE:HAVE-TO", "CAMBRIDGE:NEED"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, have to often foregrounds an outside requirement, while need to often foregrounds a practical necessity or goal, but natural speech allows overlap. Number two, compare the reason, source, timeline, and consequence rather than teaching a rigid one-word definition. Number three, practise statements, questions, and negatives in varied situations, and ask the child to explain what is required and why. Seek professional assessment when persistent confusion interferes with learning, daily instructions, or safe decision-making.",
+        "on_screen": ["Requirement versus practical need", "Teach reasons and consequences", "Assess persistent impact"],
+        "icon": "three-takeaways",
+        "source_ids": ["BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS", "PMID:37541316", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses need to and should, including the difference between necessity, advice, and a helpful recommendation. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Have to often highlights an external requirement, while need to often highlights a practical necessity or goal. This episode explains their overlap, grammar, negative forms, and a context-based teaching method.",
+    "thumbnail_text": "HAVE TO OR NEED TO?"
+  }
+}
