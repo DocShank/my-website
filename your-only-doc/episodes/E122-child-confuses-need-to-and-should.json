@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-12",
+    "episode_number": 122,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-need-to-and-should",
+  "topic": {
+    "id": "child-confuses-need-to-and-should",
+    "title": "Why a Child Confuses Need To and Should",
+    "audience_question": "Why does a child confuse practical necessity with advice, recommendation, or expectation, and how can adults teach the difference clearly?",
+    "pubmed_query": "children need to should necessity advice modal language development grammar intervention",
+    "icon_keywords": ["need-to", "should", "necessity-versus-advice"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes difficulties with abstract meanings, grammar, listening comprehension, and flexible language use and recommends culturally and linguistically appropriate assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:NEED",
+      "title": "Need",
+      "abstract": "Cambridge Grammar describes main-verb need as changing with person and tense, taking to before another verb, and forming common questions and negatives with do support.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/need",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:SHOULD",
+      "title": "Should",
+      "abstract": "Cambridge Grammar explains that should commonly marks advice, suggestions, what is ideal, and what is expected or likely, and it describes the modal's statement, question, and negative forms.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/should",
+      "doi": null
+    },
+    {
+      "id": "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS",
+      "title": "Suggestions and Obligations",
+      "abstract": "British Council guidance uses should for suggestions and advice and need to for actions presented as necessary.",
+      "journal": "British Council LearnEnglish",
+      "year": "2026",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations",
+      "doi": null
+    },
+    {
+      "id": "PMID:40892580",
+      "title": "Word Learning Challenges Explain Nonadult Possibility Language Comprehension in Preschoolers",
+      "abstract": "Preschoolers sometimes interpreted a necessity expression as if it expressed possibility, illustrating difficulty learning the force of modal and necessity language.",
+      "journal": "Developmental Psychology",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892580/",
+      "doi": "10.1037/dev0002061"
+    },
+    {
+      "id": "PMID:37246512",
+      "title": "The Acquisition of English Modal Constructions: A Corpus-Based Analysis",
+      "abstract": "Analysis of caregiver-child corpora found that children's modal production was related to frequent forms and form-function mappings in the language they heard.",
+      "journal": "Journal of Child Language",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37246512/",
+      "doi": "10.1017/S0305000923000284"
+    },
+    {
+      "id": "PMID:42896338",
+      "title": "Successful Modal Reasoning Depends on What Went Where",
+      "abstract": "Preschool children's comprehension of modal terms varied across matched task formats, showing that presentation and processing demands can affect performance.",
+      "journal": "Cognition",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42896338/",
+      "doi": "10.1016/j.cognition.2026.106751"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction in grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E122: Why a Child Confuses Need To and Should",
+    "hook": "A child hears, You need to wear your glasses for reading, and, You should put your glasses in the case. They treat both as optional advice. Later, someone says, The bus should arrive at nine, and the child looks for a person giving the bus a recommendation. The words need to and should can both point toward a good action, but they differ in strength, purpose, and grammar. Should can even describe an expectation instead of advice.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Need to usually presents an action as necessary for a goal, function, safety plan, or practical result. Should commonly presents advice, a recommendation, what is ideal, or what is expected to happen. The contrast is not simply strong versus weak, because context decides what the consequence really is. Need to behaves like a main verb phrase. Should is a modal followed directly by the base verb. Teach the purpose, consequence, and sentence pattern together.",
+        "on_screen": ["Need to: necessary", "Should: advice or expectation", "Context decides consequence"],
+        "icon": "need-should-summary",
+        "source_ids": ["CAMBRIDGE:NEED", "CAMBRIDGE:SHOULD", "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS"]
+      },
+      {
+        "heading": "Necessity connects action to a result",
+        "narration": "Now, let us go deeper. We need to charge the tablet means charging is necessary if we want the tablet to work. She needs to bring the inhaler means the action is connected to a health or safety plan. The sentence often answers, What is required for the goal? It does not always identify who created the requirement. To make the meaning clear, state the result: You need to add water so the plant does not dry out.",
+        "on_screen": ["Name the goal", "State the result", "Explain why it matters"],
+        "icon": "necessity-result",
+        "source_ids": ["CAMBRIDGE:NEED", "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS"]
+      },
+      {
+        "heading": "Advice points toward a better choice",
+        "narration": "You should save your work before closing the program recommends the safer or wiser choice. The action is presented as ideal, but the grammar alone does not tell us whether there is a serious consequence. A suggestion about organizing pencils and advice about seeking urgent help are not equal in importance just because both contain should. Adults should explain urgency directly: This is advice for convenience, or This symptom needs prompt medical attention. Do not make a child infer stakes from one modal.",
+        "on_screen": ["Best choice", "Explain the stakes", "Do not hide urgency"],
+        "icon": "advice-choice",
+        "source_ids": ["CAMBRIDGE:SHOULD", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Should can describe an expectation",
+        "narration": "Should is not always advice. The parcel should arrive tomorrow means arrival is expected, though not guaranteed. The medicine should be ready at four predicts a likely situation. No one is advising the parcel or medicine. Ask whether the sentence tells someone what would be wise or predicts what will probably happen. That single contrast prevents the child from attaching one fixed meaning to every use of should.",
+        "on_screen": ["Advice or prediction?", "Expected, not guaranteed", "One word, several functions"],
+        "icon": "expectation",
+        "source_ids": ["CAMBRIDGE:SHOULD", "PMID:37246512"]
+      },
+      {
+        "heading": "Their grammar follows different paths",
+        "narration": "Need to changes with the subject and time: I need to leave, she needs to leave, and they needed to leave. Questions and negatives usually use do: Do we need to leave? We do not need to leave. Should stays the same across subjects and takes the base verb without to: I should leave and she should leave. Questions reverse the order, as in Should we leave? The negative is should not, without do support.",
+        "on_screen": ["Needs to and needed to", "Should plus base verb", "Different question patterns"],
+        "icon": "grammar-contrast",
+        "source_ids": ["CAMBRIDGE:NEED", "CAMBRIDGE:SHOULD"]
+      },
+      {
+        "heading": "Negatives can change the decision",
+        "narration": "You do not need to bring lunch means bringing lunch is unnecessary, though still possible. You should not bring lunch advises against bringing it. The first removes necessity. The second recommends avoiding the action. Neither automatically means the action is forbidden. Compare both with You must not bring lunch, which states a prohibition. Ask three questions: Is it required? Is it recommended? Is it allowed? The answers reveal the difference more clearly than repeating the sentence.",
+        "on_screen": ["Not necessary", "Advised against", "Not automatically forbidden"],
+        "icon": "negative-meanings",
+        "source_ids": ["CAMBRIDGE:NEED", "CAMBRIDGE:SHOULD", "BRITISH-COUNCIL:SUGGESTIONS-OBLIGATIONS"]
+      },
+      {
+        "heading": "Why the distinction is difficult",
+        "narration": "Modal and necessity language maps several forms onto overlapping meanings. Research shows that children's production reflects the form-function patterns they hear, while some preschoolers interpret necessity language as weaker than adults do. Performance can also change when the same reasoning problem is presented differently. A wrong answer may therefore reflect word learning, memory, or task demands rather than defiance. Look for a persistent pattern across conversation, classroom directions, stories, questions, and negatives.",
+        "on_screen": ["Meanings overlap", "Input patterns matter", "Look across settings"],
+        "icon": "learning-challenge",
+        "source_ids": ["PMID:40892580", "PMID:37246512", "PMID:42896338", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Teach strength through consequences",
+        "narration": "Create matched scenes. You need to wear a helmet to enter the cycling course. You should store the helmet in a dry place afterward. Then change one feature at a time: the speaker, goal, timeline, question, or negative. Ask what happens if the character ignores the sentence. Use pictures, role play, sorting, and sentence repairs. Explicit teaching across varied examples helps the child learn a flexible distinction instead of memorizing need to as strong and should as weak.",
+        "on_screen": ["Use matched scenes", "Ask what happens next", "Vary one feature"],
+        "icon": "consequence-teaching",
+        "source_ids": ["PMID:37541316", "ASHA:SPOKEN-LANGUAGE", "CAMBRIDGE:NEED", "CAMBRIDGE:SHOULD"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, need to usually marks necessity for a result, while should often marks advice, an ideal choice, or an expectation. Number two, teach the reason and consequence, because should can carry serious advice and can also make a prediction. Number three, contrast the grammar in statements, questions, and negatives, then ask whether the action is necessary, recommended, expected, or forbidden. Seek professional assessment when persistent confusion affects learning, daily instructions, health communication, or safe decisions.",
+        "on_screen": ["Necessity versus advice", "Explain purpose and stakes", "Assess persistent impact"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:NEED", "CAMBRIDGE:SHOULD", "PMID:37541316", "ASHA:SPOKEN-LANGUAGE"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses need to and want to, including the difference between necessity, preference, and a chosen goal. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Need to commonly marks practical necessity, while should commonly marks advice, an ideal choice, or an expectation. This episode explains the overlapping meanings, different grammar, negatives, and a consequence-based teaching method.",
+    "thumbnail_text": "NEED TO OR SHOULD?"
+  }
+}
