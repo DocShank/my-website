@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-11T09:14:00.528Z",
-  "next_episode_number": 122,
+  "updated_at": "2026-12-12T09:44:57.416Z",
+  "next_episode_number": 123,
   "next_planned_topic": {
-    "id": "child-confuses-need-to-and-should",
-    "title": "Why a Child Confuses Need To and Should",
-    "reason": "It follows have to and need to by separating practical necessity from advice, recommendation, expected benefit, and speaker judgment across everyday contexts."
+    "id": "child-confuses-need-to-and-want-to",
+    "title": "Why a Child Confuses Need To and Want To",
+    "reason": "It follows necessity and advice by separating what is required for health, safety, or a goal from preference, desire, motivation, and chosen priorities."
   },
   "packets": [
     {
@@ -798,6 +798,13 @@
       "topic_id": "child-confuses-have-to-and-need-to",
       "title": "E121: Why a Child Confuses Have To and Need To",
       "file": "episodes/E121-child-confuses-have-to-and-need-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 122,
+      "topic_id": "child-confuses-need-to-and-should",
+      "title": "E122: Why a Child Confuses Need To and Should",
+      "file": "episodes/E122-child-confuses-need-to-and-should.json",
       "status": "ready"
     }
   ],
