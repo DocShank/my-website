@@ -1,0 +1,150 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-13",
+    "episode_number": 123,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-need-to-and-want-to",
+  "topic": {
+    "id": "child-confuses-need-to-and-want-to",
+    "title": "Why a Child Confuses Need To and Want To",
+    "audience_question": "Why does a child confuse necessity with desire or preference, and how can adults teach the difference without dismissing what the child wants?",
+    "pubmed_query": "children comprehension distinction want need language development semantics grammar intervention",
+    "icon_keywords": ["need-to", "want-to", "necessity-versus-desire"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "PMID:8789519",
+      "title": "Children's Comprehension of the Distinction Between Want and Need",
+      "abstract": "Two experiments found that children around four and five years were more likely than three-year-olds to distinguish need tied to a problem from want and to treat need as the stronger request.",
+      "journal": "Journal of Child Language",
+      "year": "1995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8789519/",
+      "doi": "10.1017/S030500090001000X"
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes possible difficulties with vocabulary, abstract meanings, grammar, listening comprehension, and flexible language use, and recommends culturally and linguistically appropriate assessment.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:NEED",
+      "title": "Need",
+      "abstract": "Cambridge Grammar describes main-verb need as changing with person and tense, taking to before another verb, and commonly forming questions and negatives with do support.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/need",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:WANT",
+      "title": "Want",
+      "abstract": "Cambridge Grammar describes want as a verb used for wishes and desires, commonly followed by a noun phrase or a to-infinitive, while noting that some uses can overlap with need.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/want",
+      "doi": null
+    },
+    {
+      "id": "PMID:37246512",
+      "title": "The Acquisition of English Modal Constructions: A Corpus-Based Analysis",
+      "abstract": "Analysis of caregiver-child corpora found that children's modal production was related to frequent forms and form-function mappings in the language they heard.",
+      "journal": "Journal of Child Language",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37246512/",
+      "doi": "10.1017/S0305000923000284"
+    },
+    {
+      "id": "PMID:37541316",
+      "title": "Five Additional Evidence-Based Principles to Facilitate Grammar Development for Children With Developmental Language Disorder",
+      "abstract": "The review supports varied contexts, graded difficulty, varied sentence structures, repeated listening, and explicit instruction in grammar intervention.",
+      "journal": "American Journal of Speech-Language Pathology",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37541316/",
+      "doi": "10.1044/2023_AJSLP-23-00049"
+    }
+  ],
+  "episode": {
+    "title": "E123: Why a Child Confuses Need To and Want To",
+    "hook": "A child says, I need a new game, but later says, I want my inhaler before sports. An adult may hear exaggeration in the first sentence and miss the urgency in the second. Need to and want to can point toward the same action, yet they answer different questions. One asks what is necessary for health, safety, function, or a goal. The other describes desire, preference, or intention. Learning that difference takes more than memorizing which word sounds stronger.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Need to usually presents an action as necessary for a result, condition, responsibility, health plan, or safety plan. Want to presents an action as desired, preferred, or intended. A want can feel powerful and deserves respect, but feeling strongly does not by itself make an action necessary. Both are main verb phrases followed by to and another verb. Teach the meaning through the goal and consequence, not through tone alone.",
+        "on_screen": ["Need to: necessary", "Want to: desired", "Name the goal and consequence"],
+        "icon": "need-want-summary",
+        "source_ids": ["PMID:8789519", "CAMBRIDGE:NEED", "CAMBRIDGE:WANT"]
+      },
+      {
+        "heading": "Necessity depends on a condition",
+        "narration": "Now, let us go deeper. We need to charge the tablet means charging is necessary if we want the tablet to work. You need to carry your reliever inhaler may connect to a clinician's health plan. The hidden structure is often, This action is necessary for that result. State the condition clearly: You need to buckle the seat belt to travel safely. This makes need to more concrete and prevents it from sounding like a mysterious command.",
+        "on_screen": ["Action plus condition", "State the result", "Explain the safety link"],
+        "icon": "necessity-condition",
+        "source_ids": ["CAMBRIDGE:NEED", "PMID:8789519"]
+      },
+      {
+        "heading": "Want describes desire or intention",
+        "narration": "I want to draw describes a desired activity. I want to become a nurse can express a chosen goal. The sentence tells us about the person's motivation, but not what is required to reach the goal. A child may both want to join a team and need to complete a form before joining. Validate the desire first, then clarify the requirement: You really want to play, and we need to submit this form so you can participate.",
+        "on_screen": ["Desire", "Preference", "Chosen goal"],
+        "icon": "desire-intention",
+        "source_ids": ["CAMBRIDGE:WANT", "PMID:8789519"]
+      },
+      {
+        "heading": "Strong feelings do not define necessity",
+        "narration": "People often use need for emphasis, as in, I need that toy. They may also say want when the situation is urgent because the wording is softer or simply familiar. Do not judge the stakes from one verb. Ask, What will happen if this does not happen? Is this required for health, safety, participation, or a stated goal? In medical communication, repeat the plan plainly and ask the child to explain it back in their own words.",
+        "on_screen": ["Words can exaggerate", "Ask what happens if not", "Confirm health instructions"],
+        "icon": "strength-versus-stakes",
+        "source_ids": ["PMID:8789519", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "The grammar looks similar",
+        "narration": "Need and want are both main verbs. Each can take to plus a base verb: need to rest and want to rest. Each changes with the subject and time: she needs, she wants, they needed, and they wanted. Questions usually use do: Do you need to leave? Do you want to leave? Negatives use do not: You do not need to leave, and you do not want to leave. Similar sentence frames can hide the meaning difference.",
+        "on_screen": ["Both take to plus verb", "Needs and wants", "Do support in questions"],
+        "icon": "shared-grammar",
+        "source_ids": ["CAMBRIDGE:NEED", "CAMBRIDGE:WANT"]
+      },
+      {
+        "heading": "Negatives reveal the contrast",
+        "narration": "You do not need to wear the red shirt means the red shirt is not required. You do not want to wear it means you lack the desire or prefer another choice. The first removes necessity. The second reports preference. Neither sentence says the shirt is forbidden. Ask three separate questions: Is it required? Is it allowed? Is it preferred? Keeping those questions separate helps a child avoid turning not needed into not allowed or not wanted.",
+        "on_screen": ["Not required", "Not desired", "Not the same as forbidden"],
+        "icon": "negative-contrast",
+        "source_ids": ["CAMBRIDGE:NEED", "CAMBRIDGE:WANT", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Why children can confuse them",
+        "narration": "Research with three- to five-year-olds found that the semantic and practical difference between want and need became clearer around age four in the tasks studied. Real development varies, and a single mistake is not a diagnosis. The concepts overlap because a needed action can also be wanted, adults use need for emphasis, and both verbs share similar grammar. Children also learn from repeated form-function patterns in the language they hear. Look for consistency across situations.",
+        "on_screen": ["Meanings can overlap", "Development varies", "Input patterns matter"],
+        "icon": "development-overlap",
+        "source_ids": ["PMID:8789519", "PMID:37246512", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Teach with matched scenarios",
+        "narration": "Draw two columns labeled necessary for the result and chosen because I like it. Use matched examples: We need water after a long, hot activity, and we want the strawberry cup. Change one feature at a time, then ask what happens if the character does not act. Include statements, questions, negatives, pictures, role play, and the child's own examples. Explicit practice across varied contexts builds flexible meaning instead of a rule that need is serious and want is selfish.",
+        "on_screen": ["Sort by reason", "Use matched examples", "Vary one feature"],
+        "icon": "matched-scenarios",
+        "source_ids": ["PMID:37541316", "PMID:8789519", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, need to connects an action to a requirement or result, while want to expresses desire, preference, or intention. Number two, respect the child's wants while asking what consequence makes an action necessary, especially in health and safety instructions. Number three, teach both meaning and grammar through matched statements, questions, and negatives across real situations. Seek a speech-language assessment when persistent confusion affects learning, daily directions, health communication, or safe decisions, using culturally and linguistically appropriate evaluation.",
+        "on_screen": ["Requirement versus desire", "Respect wants and explain needs", "Assess persistent impact"],
+        "icon": "three-takeaways",
+        "source_ids": ["PMID:8789519", "PMID:37541316", "ASHA:SPOKEN-LANGUAGE", "CAMBRIDGE:NEED", "CAMBRIDGE:WANT"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses want to and would like to, including direct preference, politeness, and social context. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Need to commonly marks an action as necessary for a result, while want to expresses desire, preference, or intention. This episode explains the overlapping meanings, shared grammar, negatives, and a matched-scenario teaching method.",
+    "thumbnail_text": "NEED TO OR WANT TO?"
+  }
+}
