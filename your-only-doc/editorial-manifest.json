@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-12T09:44:57.416Z",
-  "next_episode_number": 123,
+  "updated_at": "2026-12-13T08:59:04.179Z",
+  "next_episode_number": 124,
   "next_planned_topic": {
-    "id": "child-confuses-need-to-and-want-to",
-    "title": "Why a Child Confuses Need To and Want To",
-    "reason": "It follows necessity and advice by separating what is required for health, safety, or a goal from preference, desire, motivation, and chosen priorities."
+    "id": "child-confuses-want-to-and-would-like-to",
+    "title": "Why a Child Confuses Want To and Would Like To",
+    "reason": "It follows necessity and desire by explaining how direct preference, politeness, social register, and listener expectations change across want to and would like to."
   },
   "packets": [
     {
@@ -805,6 +805,13 @@
       "topic_id": "child-confuses-need-to-and-should",
       "title": "E122: Why a Child Confuses Need To and Should",
       "file": "episodes/E122-child-confuses-need-to-and-should.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 123,
+      "topic_id": "child-confuses-need-to-and-want-to",
+      "title": "E123: Why a Child Confuses Need To and Want To",
+      "file": "episodes/E123-child-confuses-need-to-and-want-to.json",
       "status": "ready"
     }
   ],
