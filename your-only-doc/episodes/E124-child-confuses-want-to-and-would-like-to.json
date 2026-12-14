@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-14",
+    "episode_number": 124,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-want-to-and-would-like-to",
+  "topic": {
+    "id": "child-confuses-want-to-and-would-like-to",
+    "title": "Why a Child Confuses Want To and Would Like To",
+    "audience_question": "Why does a child confuse a direct statement of desire with a more indirect or polite expression, and how can adults teach the difference without treating one communication style as universally correct?",
+    "pubmed_query": "children want would like polite requests indirect requests pragmatic language development",
+    "icon_keywords": ["want-to", "would-like-to", "polite-requests"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:WOULD-LIKE",
+      "title": "Would Like",
+      "abstract": "Cambridge Grammar explains that would like expresses what someone wants in a polite form, especially in offers and requests, and that a following verb uses the to-infinitive.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/would-like",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:WANT",
+      "title": "Want",
+      "abstract": "Cambridge Grammar describes want as a main verb for wishes or desires and outlines its noun, pronoun, object, and to-infinitive patterns.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/want",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION",
+      "title": "Social Communication",
+      "abstract": "ASHA explains that speakers adjust language for purpose, listener, situation, family, and culture, including how they make requests and ask questions.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/public/speech/social-communication/",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes intervention for flexible language use, varied sentence structures, requesting, conversational repair, and communicating politeness across contexts.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "PMID:25262752",
+      "title": "Developing Communicative Competence: A Longitudinal Study of the Acquisition of Mental State Terms and Indirect Requests",
+      "abstract": "A longitudinal study of 101 four- and five-year-olds found developing but incomplete understanding of indirect requests, with general linguistic ability playing an important role.",
+      "journal": "Journal of Child Language",
+      "year": "2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25262752/",
+      "doi": "10.1017/S0305000914000543"
+    },
+    {
+      "id": "PMID:31099328",
+      "title": "The Development of Polite Stance in Preschoolers: How Prosody, Gesture, and Body Cues Pave the Way",
+      "abstract": "In a request task, three- to five-year-olds used prosodic and gestural politeness cues earlier and more often than lexical or grammatical markers, with these skills developing incrementally.",
+      "journal": "Journal of Child Language",
+      "year": "2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31099328/",
+      "doi": "10.1017/S0305000919000126"
+    },
+    {
+      "id": "PMID:40138883",
+      "title": "Prosody and Gestures Help Pragmatic Processing in Children With Developmental Language Disorder",
+      "abstract": "Children aged five to ten used prosodic and bodily cues when interpreting pragmatic meanings, and multimodal cues particularly supported more complex indirect requests for children with developmental language disorder.",
+      "journal": "Journal of Child Language",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40138883/",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E124: Why a Child Confuses Want To and Would Like To",
+    "hook": "A child tells a close friend, I want to use the blue marker, then tells an unfamiliar teacher the same thing. An adult corrects the child to, I would like to use the blue marker, please. The basic desire has not changed, but the social packaging has. Want to is often more direct. Would like to is often more indirect and polite. Learning when either form fits means reading the listener, setting, purpose, tone, and local communication rules all at once.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Want to and would like to can express the same desire. Want to usually states it more directly. Would like to commonly makes it less direct or more polite, especially in requests, offers, and formal situations. This is not a simple rule that one form is good and the other rude. Families, cultures, relationships, tone, gesture, and setting shape how each sounds. Teach meaning, grammar, and social effect together.",
+        "on_screen": ["Same desire", "Different directness", "Context shapes politeness"],
+        "icon": "want-would-like-summary",
+        "source_ids": ["CAMBRIDGE:WANT", "CAMBRIDGE:WOULD-LIKE", "ASHA:SOCIAL-COMMUNICATION"]
+      },
+      {
+        "heading": "The desire can stay the same",
+        "narration": "Now, let us go deeper. I want to sit by the window and I would like to sit by the window can describe the same preference. The second form creates more distance between the speaker and the demand, so it may feel gentler. It does not necessarily mean the desire is weaker, uncertain, or about the past. Ask two separate questions: What does the person prefer, and how directly are they presenting that preference to this listener?",
+        "on_screen": ["Preference", "Level of directness", "Not necessarily weaker"],
+        "icon": "same-desire",
+        "source_ids": ["CAMBRIDGE:WANT", "CAMBRIDGE:WOULD-LIKE"]
+      },
+      {
+        "heading": "Would like also builds offers and invitations",
+        "narration": "Would you like some water? usually offers water. Would you like to join us? usually invites someone. Do you want water? can also function as an offer, but it is more direct and may fit perfectly among family or friends. The listener must combine the words with the situation to decide whether the speaker is asking about a general preference, making an offer, or requesting an action. Practice all three purposes rather than assigning one fixed meaning.",
+        "on_screen": ["Offer", "Invitation", "Preference question"],
+        "icon": "offers-invitations",
+        "source_ids": ["CAMBRIDGE:WOULD-LIKE", "ASHA:SOCIAL-COMMUNICATION", "PMID:25262752"]
+      },
+      {
+        "heading": "Politeness is more than one phrase",
+        "narration": "Children notice voice, facial expression, gesture, distance, and whether the listener is a friend or an unfamiliar adult. Research suggests that preschoolers may use prosody and gesture to mark politeness before they consistently use grammatical markers. A warm, direct request can sound respectful, while a tense would like can sound demanding. Teach the whole message, including waiting for a response and accepting that the listener may say no.",
+        "on_screen": ["Voice and gesture", "Relationship matters", "Allow a response"],
+        "icon": "whole-message",
+        "source_ids": ["PMID:31099328", "PMID:40138883", "ASHA:SOCIAL-COMMUNICATION"]
+      },
+      {
+        "heading": "The grammar follows different patterns",
+        "narration": "Want is a main verb, so it changes with subject and time: I want, she wants, and they wanted. Questions commonly use do: Do you want to leave? Would like contains the modal would, which stays the same across subjects: I would like, she would like, and they would like. Questions move would before the subject: Would she like to leave? A following action uses to plus the base verb in both expressions.",
+        "on_screen": ["She wants", "She would like", "Different question patterns"],
+        "icon": "grammar-patterns",
+        "source_ids": ["CAMBRIDGE:WANT", "CAMBRIDGE:WOULD-LIKE"]
+      },
+      {
+        "heading": "Choice must remain genuine",
+        "narration": "In health and safety conversations, Would you like to can sound as if refusal is acceptable. Use it only when there is a real choice. If an action is necessary, say so clearly and explain why. If options are available, present them plainly: You need the medicine now, and you can choose water or juice afterward. Polite language should support dignity, not hide whether an instruction is optional, recommended, or required.",
+        "on_screen": ["Is there a real choice?", "State requirements clearly", "Offer genuine options"],
+        "icon": "genuine-choice",
+        "source_ids": ["ASHA:SOCIAL-COMMUNICATION", "CAMBRIDGE:WOULD-LIKE", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Why the distinction can be difficult",
+        "narration": "Indirect language asks a child to infer the speaker's intention instead of relying only on literal words. A longitudinal study found that four- and five-year-olds showed developing but incomplete understanding of indirect requests, and language ability was important. Children with language difficulties may need more explicit support, while performance can also vary by familiarity and culture. One direct request is not evidence of a disorder. Look for persistent difficulty adjusting or understanding messages across settings.",
+        "on_screen": ["Infer the intention", "Skills develop gradually", "Look across settings"],
+        "icon": "indirect-language",
+        "source_ids": ["PMID:25262752", "PMID:40138883", "ASHA:SPOKEN-LANGUAGE"]
+      },
+      {
+        "heading": "Teach through respectful role play",
+        "narration": "Use one desire in several scenes: asking a sibling, ordering in a café, speaking to a teacher, and answering a clinician who offers two choices. Compare I want to, I would like to, and Would you like to? Discuss how each sounds, then change the listener, tone, or gesture. Let the child keep a direct style when it works. The goal is flexible communication and comprehension, not forcing one cultural style or punishing honest self-advocacy.",
+        "on_screen": ["Keep the desire constant", "Change listener and setting", "Build flexibility"],
+        "icon": "respectful-role-play",
+        "source_ids": ["ASHA:SOCIAL-COMMUNICATION", "ASHA:SPOKEN-LANGUAGE", "PMID:31099328", "PMID:40138883"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, want to and would like to may express the same desire, but would like to usually makes it less direct or more polite. Number two, interpret the complete message, including listener, setting, culture, tone, gesture, and whether a real choice exists. Number three, teach matched examples across requests, offers, invitations, questions, and negatives without labeling direct communication as automatically rude. Seek a speech-language assessment when persistent difficulty with indirect language or social adjustment disrupts learning, relationships, health communication, or safety.",
+        "on_screen": ["Same desire, different directness", "Read the whole context", "Support flexible communication"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:WOULD-LIKE", "ASHA:SOCIAL-COMMUNICATION", "ASHA:SPOKEN-LANGUAGE", "PMID:25262752", "PMID:40138883"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses would like to and would love to, including polite preference, stronger enthusiasm, and what the listener can safely infer. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Want to often states a desire directly, while would like to commonly makes the same preference more indirect or polite. This episode explains requests, offers, genuine choice, grammar, context, and respectful teaching.",
+    "thumbnail_text": "WANT TO OR WOULD LIKE TO?"
+  }
+}
