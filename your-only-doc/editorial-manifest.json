@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-13T08:59:04.179Z",
-  "next_episode_number": 124,
+  "updated_at": "2026-12-14T09:26:57.343Z",
+  "next_episode_number": 125,
   "next_planned_topic": {
-    "id": "child-confuses-want-to-and-would-like-to",
-    "title": "Why a Child Confuses Want To and Would Like To",
-    "reason": "It follows necessity and desire by explaining how direct preference, politeness, social register, and listener expectations change across want to and would like to."
+    "id": "child-confuses-would-like-to-and-would-love-to",
+    "title": "Why a Child Confuses Would Like To and Would Love To",
+    "reason": "It follows direct and polite preference by separating a courteous expression of desire from stronger enthusiasm, warmth, and context-dependent emphasis."
   },
   "packets": [
     {
@@ -812,6 +812,13 @@
       "topic_id": "child-confuses-need-to-and-want-to",
       "title": "E123: Why a Child Confuses Need To and Want To",
       "file": "episodes/E123-child-confuses-need-to-and-want-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 124,
+      "topic_id": "child-confuses-want-to-and-would-like-to",
+      "title": "E124: Why a Child Confuses Want To and Would Like To",
+      "file": "episodes/E124-child-confuses-want-to-and-would-like-to.json",
       "status": "ready"
     }
   ],
