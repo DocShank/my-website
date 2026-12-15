@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-15",
+    "episode_number": 125,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "december-2026-ebola-healthcare-access",
+  "topic": {
+    "id": "december-2026-ebola-healthcare-access",
+    "title": "Why Insecurity Makes Ebola Harder to Stop",
+    "audience_question": "How do attacks, displacement, and interrupted health services accelerate an Ebola outbreak, and what actions still protect patients, communities, and travelers?",
+    "pubmed_query": "Bundibugyo Ebola 2026 insecurity conflict health care attacks contact tracing early treatment",
+    "icon_keywords": ["ebola", "healthcare-access", "contact-tracing"],
+    "category": "public-health"
+  },
+  "sources": [
+    {
+      "id": "WHO:DRC-EBOLA-INSECURITY-2026",
+      "title": "Insecurity Hampers Democratic Republic of the Congo's Ebola Response",
+      "abstract": "WHO reported on 15 December 2026 that attacks displaced patients, staff, and around 1000 known contacts in Mabalako, where cases doubled after health services were disrupted.",
+      "journal": "World Health Organization Regional Office for Africa",
+      "year": "2026",
+      "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/insecurity-hampers-democratic-republic-congos-ebola-response",
+      "doi": null
+    },
+    {
+      "id": "WHO:DG-EBOLA-BRIEFING-2026",
+      "title": "WHO Director-General's Opening Remarks at the Member State Briefing on the Ebola Outbreak in the Democratic Republic of the Congo",
+      "abstract": "WHO reported more than 13,000 confirmed cases in the DRC, 119 verified attacks on health care since May, and substantially better survival prospects inside treatment centres than outside them.",
+      "journal": "World Health Organization",
+      "year": "2026",
+      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026",
+      "doi": null
+    },
+    {
+      "id": "WHO:DON632",
+      "title": "Ebola Disease Caused by Bundibugyo Virus, Democratic Republic of the Congo",
+      "abstract": "WHO's 4 December Disease Outbreak News described sustained transmission, community deaths, displacement, insecurity, and contact follow-up below the operational target.",
+      "journal": "World Health Organization Disease Outbreak News",
+      "year": "2026",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "doi": null
+    },
+    {
+      "id": "WHO:FILOVIRUS-CLINICAL-GUIDELINE-2026",
+      "title": "WHO Guidelines for the Clinical Management of Filovirus Disease",
+      "abstract": "The 2026 guideline emphasizes timely assessment, individualized supportive care, patient-centred treatment, and integration with infection prevention and control.",
+      "journal": "World Health Organization",
+      "year": "2026",
+      "url": "https://www.who.int/publications/i/item/B09774",
+      "doi": null
+    },
+    {
+      "id": "CDC:EBOLA-BASICS",
+      "title": "Ebola Disease Basics",
+      "abstract": "CDC explains that Ebola spreads through direct contact with body fluids of a symptomatic or deceased infected person, does not spread through the air, and generally presents 2 to 21 days after exposure.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/ebola/about/index.html",
+      "doi": null
+    },
+    {
+      "id": "CDC:RETURNING-EBOLA-TRAVELERS",
+      "title": "Information for Travelers Returning from Ebola-Affected Areas",
+      "abstract": "CDC advises relevant travelers to monitor health for 21 days and, if symptoms develop, separate from others, contact public health officials, disclose recent travel and exposure, and call ahead before seeking care.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/ebola/travel/index.html",
+      "doi": null
+    },
+    {
+      "id": "PMID:42776651",
+      "title": "Field Investigation of the Bundibugyo Ebola Virus Disease Outbreak in Ituri Province, Democratic Republic of the Congo",
+      "abstract": "The 2026 investigation identified delayed detection and referral, incomplete contact follow-up, insecurity, limited treatment capacity, misinformation, and weak community trust as major outbreak-control barriers.",
+      "journal": "Outbreak Investigation Review",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42776651/",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E125: Why Insecurity Makes Ebola Harder to Stop",
+    "hook": "Imagine a clinic caring for five people with Ebola when armed attackers enter the area. Staff shelter through the night. Patients who can move flee. People with possible exposure scatter, laboratory samples stop moving, and the local response team disappears with the displaced community. The virus itself has not suddenly changed. The protective system around the community has broken. That is the urgent medical lesson from the latest reports from eastern Democratic Republic of the Congo.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Ebola control depends on safe access to patients and communities. Health teams must find cases, test samples, isolate infection, provide early supportive care, trace contacts, prevent exposure in clinics, and support safe burials. Violence interrupts every link at once. WHO reported on December 15 that patients, workers, and around one thousand known contacts were displaced after attacks in Mabalako. Cases there doubled after the disruption. Protecting health care is therefore part of infection control.",
+        "on_screen": ["Safe access stops transmission", "Care and tracing work together", "Protect health workers and communities"],
+        "icon": "ebola-summary",
+        "source_ids": ["WHO:DRC-EBOLA-INSECURITY-2026", "WHO:DG-EBOLA-BRIEFING-2026", "WHO:DON632"]
+      },
+      {
+        "heading": "How Ebola actually spreads",
+        "narration": "Now, let us go deeper. Ebola spreads through direct contact with blood or other body fluids from a person who is sick or has died, or through contaminated objects. A person is not contagious before symptoms begin. Symptoms can appear two to twenty-one days after exposure and may start with fever, weakness, aches, headache, or sore throat before vomiting or diarrhea develops. Ebola does not spread through the air like measles or influenza.",
+        "on_screen": ["Direct body-fluid contact", "Contagious after symptoms begin", "Not airborne spread"],
+        "icon": "ebola-transmission",
+        "source_ids": ["CDC:EBOLA-BASICS", "WHO:FILOVIRUS-CLINICAL-GUIDELINE-2026"]
+      },
+      {
+        "heading": "Access turns medical tools into protection",
+        "narration": "A response works only when a nurse can investigate an alert, a laboratory can receive a sample, and a patient can reach designated care. Testing identifies infection. Isolation reduces exposure. Contact follow-up watches people during the incubation window so symptoms are recognized quickly. Infection prevention protects families and health workers. Safe and dignified burials reduce contact with infectious bodies. Remove access, transport, communication, or trust, and these proven tools cannot reach the people who need them.",
+        "on_screen": ["Investigate alerts", "Test and isolate", "Follow contacts safely"],
+        "icon": "response-chain",
+        "source_ids": ["WHO:DON632", "WHO:DG-EBOLA-BRIEFING-2026", "PMID:42776651"]
+      },
+      {
+        "heading": "What the attacks changed",
+        "narration": "WHO has verified 119 attacks on health care since this outbreak began. In Mabalako, facilities were looted or burned, staff fled, and about thirty-four thousand people were displaced. Suspected cases and known contacts became difficult to locate. One month after the attacks, WHO reported twice as many new cases and three times as many deaths in that area. This does not prove that every additional infection came from one event, but the timing shows how sharply response capacity and outbreak control deteriorated together.",
+        "on_screen": ["119 attacks verified", "Staff and contacts displaced", "Cases and deaths rose"],
+        "icon": "healthcare-attacks",
+        "source_ids": ["WHO:DRC-EBOLA-INSECURITY-2026", "WHO:DG-EBOLA-BRIEFING-2026"]
+      },
+      {
+        "heading": "Early treatment still matters",
+        "narration": "Ebola is serious, but treatment is not futile. Timely assessment, careful fluid replacement, electrolyte management, treatment of symptoms and complications, nutrition, and close monitoring can improve the chance of survival. WHO reported that six in ten deaths occurred outside treatment centres and emphasized that survival is far more likely inside appropriate care. Fear, misinformation, distance, and violence can all delay treatment. Communities need safe, trusted routes to designated care, not blame or coercion.",
+        "on_screen": ["Supportive care saves lives", "Early assessment matters", "Trust supports treatment"],
+        "icon": "early-treatment",
+        "source_ids": ["WHO:FILOVIRUS-CLINICAL-GUIDELINE-2026", "WHO:DG-EBOLA-BRIEFING-2026", "PMID:42776651"]
+      },
+      {
+        "heading": "The damage extends beyond Ebola",
+        "narration": "When workers flee and facilities close, routine care also collapses. WHO described a Mabalako facility reduced to minimum services, without prenatal care, maternity care, or preschool child checkups. People with other urgent illnesses may avoid staying overnight because they fear attack. This creates preventable harm that case counts for Ebola alone will miss. Protecting facilities, transport routes, staff, and patients preserves both outbreak control and essential everyday health services.",
+        "on_screen": ["Routine care is disrupted", "Maternal and child services stop", "Protect essential health access"],
+        "icon": "health-system-impact",
+        "source_ids": ["WHO:DRC-EBOLA-INSECURITY-2026", "WHO:DON632"]
+      },
+      {
+        "heading": "What travelers should know",
+        "narration": "For most people outside affected areas, the risk remains low. Travel history alone is not the same as an Ebola exposure, and stigma does not prevent disease. People who have been in an affected area should follow current public health guidance and monitor for symptoms for twenty-one days after leaving. If compatible symptoms develop after relevant travel or contact, separate from others, call public health officials or a clinician, describe the exposure clearly, and call ahead before arriving for care. Do not travel while sick.",
+        "on_screen": ["Risk depends on exposure", "Monitor for 21 days", "Call before seeking care"],
+        "icon": "traveler-guidance",
+        "source_ids": ["CDC:RETURNING-EBOLA-TRAVELERS", "CDC:EBOLA-BASICS"]
+      },
+      {
+        "heading": "What effective response requires",
+        "narration": "The medical plan and the security plan cannot be separated. Responders need sustained access, protected facilities, reliable transport and communication, paid and trained staff, laboratory capacity, adequate protective equipment, and community partners who can address rumors in local languages. Contact tracing should support people rather than punish them. WHO is calling for safe, unhindered access so teams can reconnect displaced contacts, restore services, and interrupt transmission while respecting dignity and avoiding unnecessary restrictions on travel or trade.",
+        "on_screen": ["Safe sustained access", "Community partnership", "Restore the response chain"],
+        "icon": "effective-response",
+        "source_ids": ["WHO:DG-EBOLA-BRIEFING-2026", "WHO:DON632", "PMID:42776651"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, attacks on health care accelerate Ebola risk by breaking case detection, testing, treatment, contact follow-up, infection prevention, and community trust. Number two, early designated care improves survival, while fear and misinformation can push patients away from treatment and allow transmission to continue unseen. Number three, the public should respond with accurate exposure-based guidance, not panic or stigma. People with relevant exposure and symptoms should isolate, contact health officials, disclose travel and contact history, and arrange care safely.",
+        "on_screen": ["Protect the response chain", "Early care improves survival", "Use exposure-based guidance"],
+        "icon": "three-takeaways",
+        "source_ids": ["WHO:DRC-EBOLA-INSECURITY-2026", "WHO:FILOVIRUS-CLINICAL-GUIDELINE-2026", "CDC:RETURNING-EBOLA-TRAVELERS", "PMID:42776651"]
+      }
+    ],
+    "closing": "On the next episode, we return to child language and explain why a child confuses would like to and would love to, including polite preference, stronger enthusiasm, and context. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "WHO reports that insecurity and attacks on health care are disrupting Ebola treatment, contact tracing, testing, and routine services in eastern Democratic Republic of the Congo. This episode explains why safe access is a medical intervention and what exposure-based guidance means for the public.",
+    "thumbnail_text": "EBOLA: WHEN CARE IS ATTACKED"
+  }
+}
