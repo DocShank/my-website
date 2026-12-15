@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-14T09:26:57.343Z",
-  "next_episode_number": 125,
+  "updated_at": "2026-12-15T09:28:21.932Z",
+  "next_episode_number": 126,
   "next_planned_topic": {
     "id": "child-confuses-would-like-to-and-would-love-to",
     "title": "Why a Child Confuses Would Like To and Would Love To",
@@ -819,6 +819,13 @@
       "topic_id": "child-confuses-want-to-and-would-like-to",
       "title": "E124: Why a Child Confuses Want To and Would Like To",
       "file": "episodes/E124-child-confuses-want-to-and-would-like-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 125,
+      "topic_id": "december-2026-ebola-healthcare-access",
+      "title": "E125: Why Insecurity Makes Ebola Harder to Stop",
+      "file": "episodes/E125-december-2026-ebola-healthcare-access.json",
       "status": "ready"
     }
   ],
