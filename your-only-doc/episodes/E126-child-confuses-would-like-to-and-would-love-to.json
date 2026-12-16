@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-16",
+    "episode_number": 126,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-would-like-to-and-would-love-to",
+  "topic": {
+    "id": "child-confuses-would-like-to-and-would-love-to",
+    "title": "Why a Child Confuses Would Like To and Would Love To",
+    "audience_question": "Why does a child confuse a polite preference with a stronger expression of enthusiasm, and how can adults teach the difference without treating emotional intensity as a promise?",
+    "pubmed_query": "children emotion vocabulary intensity preference enthusiasm pragmatic language development would like would love",
+    "icon_keywords": ["would-like-to", "would-love-to", "enthusiasm"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:WOULD-LIKE",
+      "title": "Would Like",
+      "abstract": "Cambridge Grammar explains that would like politely expresses what someone wants, especially in offers and requests, and takes a to-infinitive before a following action.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/would-like",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:WOULD-LOVE",
+      "title": "Would Love",
+      "abstract": "Cambridge defines would love as a phrase used, often in requests, to say that someone would very much like something or very much like to do something.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/would-love",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:LIKE-LOVE-PREFER",
+      "title": "Hate, Like, Love and Prefer",
+      "abstract": "Cambridge Grammar explains that would with like, love, hate, and prefer is followed by the to-infinitive rather than the ing form.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/hate-like-love-and-prefer",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION",
+      "title": "Social Communication",
+      "abstract": "ASHA explains that communication changes with purpose, listener, setting, family, and culture, and includes requests, questions, tone, gesture, and conversational repair.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/public/speech/social-communication/",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION-COMPONENTS",
+      "title": "Components of Social Communication",
+      "abstract": "ASHA identifies communicative intention, requests, prosody, nonverbal communication, listener effects, and co-constructed meaning as components of pragmatics.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/components-of-social-communication/",
+      "doi": null
+    },
+    {
+      "id": "PMID:36043167",
+      "title": "Let's Talk About Emotions: The Development of Children's Emotion Vocabulary From 4 to 11 Years of Age",
+      "abstract": "Children produced more emotion words with age, and their patterns of emotion-word use gradually became more similar to adult use across childhood.",
+      "journal": "Affective Science",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36043167/",
+      "doi": null
+    },
+    {
+      "id": "PMID:31991263",
+      "title": "Emotion-Specific Vocabulary and Its Contribution to Emotion Understanding in 4- to 9-Year-Old Children",
+      "abstract": "The study found that the size and depth of children's emotion-specific vocabulary were associated with different components of emotion understanding.",
+      "journal": "Journal of Experimental Child Psychology",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31991263/",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E126: Why a Child Confuses Would Like To and Would Love To",
+    "hook": "A child says, I would love to visit the museum, and an adult immediately buys a ticket. On the day of the visit, the child is tired and says they do not want to go. The adult hears a broken promise. The child meant, That sounds very exciting. Would like to and would love to both express desire politely, but would love to usually adds stronger enthusiasm. Neither phrase guarantees a future action, agreement, or commitment.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Would like to expresses a polite desire or preference. Would love to usually means would very much like to and adds stronger enthusiasm, warmth, or emotional emphasis. Both can describe a present wish about a possible action. Neither proves that the plan is practical, certain, or agreed. Tone, relationship, and context can strengthen or soften either phrase. Teach desire strength separately from intention, consent, and commitment.",
+        "on_screen": ["Would like: polite desire", "Would love: stronger enthusiasm", "Not automatically a promise"],
+        "icon": "like-love-summary",
+        "source_ids": ["CAMBRIDGE:WOULD-LIKE", "CAMBRIDGE:WOULD-LOVE", "ASHA:SOCIAL-COMMUNICATION"]
+      },
+      {
+        "heading": "The basic meaning overlaps",
+        "narration": "Now, let us go deeper. I would like to join the art club and I would love to join the art club can point toward the same desired action. Love raises the emotional intensity, but the exact distance between the phrases is not measurable. One speaker may use love frequently, while another reserves it for special excitement. Ask what the person wants, how strongly they are presenting it, and whether any decision has actually been made.",
+        "on_screen": ["Same desired action", "Different emotional emphasis", "Check whether a decision exists"],
+        "icon": "overlapping-desire",
+        "source_ids": ["CAMBRIDGE:WOULD-LIKE", "CAMBRIDGE:WOULD-LOVE", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS"]
+      },
+      {
+        "heading": "Enthusiasm is not commitment",
+        "narration": "I would love to be an astronaut expresses an exciting wish, not a completed plan. I would love to help may be sincere even when the speaker lacks time or permission. Adults should not convert an enthusiastic phrase into consent, obligation, or a promise. Follow with a concrete question: Are you choosing this now? Do you want me to make the booking? What would need to happen first? This separates emotion from action while respecting the child's excitement.",
+        "on_screen": ["Wish is not a plan", "Excitement is not consent", "Confirm the next action"],
+        "icon": "enthusiasm-not-commitment",
+        "source_ids": ["CAMBRIDGE:WOULD-LOVE", "ASHA:SOCIAL-COMMUNICATION", "PMID:36043167"]
+      },
+      {
+        "heading": "Love is not always romantic or literal",
+        "narration": "In would love to, the word love commonly intensifies liking or wanting. I would love to try the soup does not describe romantic love. A literal learner may reject the sentence because soup cannot be loved like a family member, while another child may overuse it because adults respond warmly. Show that one word can carry related meanings across contexts. Compare loving a person, loving an activity, and saying you would love to accept an invitation.",
+        "on_screen": ["Love can intensify desire", "Meaning changes by context", "Compare related uses"],
+        "icon": "love-meanings",
+        "source_ids": ["CAMBRIDGE:WOULD-LOVE", "PMID:36043167", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS"]
+      },
+      {
+        "heading": "Offers can invite different answers",
+        "narration": "Would you like to come? is a neutral, polite invitation. A common enthusiastic acceptance is, I would love to. A speaker may also say, I would love to, but I already have plans. The first clause expresses genuine desire, while the second explains why the action will not happen. Children must wait for the whole message. In health care, do not treat enthusiastic language as consent. Explain the choice and obtain a clear answer using the appropriate process.",
+        "on_screen": ["Polite invitation", "Enthusiastic acceptance", "Listen for the full sentence"],
+        "icon": "offers-and-answers",
+        "source_ids": ["CAMBRIDGE:WOULD-LIKE", "CAMBRIDGE:WOULD-LOVE", "ASHA:SOCIAL-COMMUNICATION"]
+      },
+      {
+        "heading": "Their grammar is almost identical",
+        "narration": "Both phrases use would, then like or love, then to plus the base verb: would like to visit and would love to visit. Would stays the same with every subject. Questions move would before the subject: Would you like to join? Would they love to join? Contractions can sound identical at the beginning: I'd like to and I'd love to. The key contrast appears in like versus love, along with tone and context.",
+        "on_screen": ["Would plus like or love", "Then to plus base verb", "Listen for the key word"],
+        "icon": "shared-grammar",
+        "source_ids": ["CAMBRIDGE:WOULD-LIKE", "CAMBRIDGE:LIKE-LOVE-PREFER"]
+      },
+      {
+        "heading": "Why the distinction develops gradually",
+        "narration": "Children must map words onto degrees of feeling, infer the speaker's intention, and notice how tone and situation modify the message. Research shows that children's emotion vocabulary expands and becomes more adult-like across childhood. Depth matters as well as the number of words known. A child may understand happy and excited but not reliably grade like, really like, and love. This is a learning task, not evidence of dishonesty or manipulation.",
+        "on_screen": ["Grade emotional intensity", "Infer speaker intention", "Vocabulary depth develops"],
+        "icon": "gradual-development",
+        "source_ids": ["PMID:36043167", "PMID:31991263", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS"]
+      },
+      {
+        "heading": "Teach an intensity ladder",
+        "narration": "Build a flexible ladder with might like to, would like to, would really like to, and would love to. Use the same activity across each step, then ask whether the speaker has made a plan. Role-play invitations, unavailable dates, changing feelings, and polite refusals. Add facial expression and tone, but explain that people signal enthusiasm differently. Let the child choose language that feels authentic. The goal is accurate interpretation and self-expression, not forcing exaggerated warmth.",
+        "on_screen": ["Build an intensity ladder", "Separate feeling from plan", "Respect authentic style"],
+        "icon": "intensity-ladder",
+        "source_ids": ["ASHA:SOCIAL-COMMUNICATION", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS", "PMID:31991263"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, would like to expresses polite desire, while would love to usually adds stronger enthusiasm or warmth. Number two, neither phrase alone establishes consent, certainty, a plan, or a promise, so confirm the practical decision separately. Number three, teach the contrast with intensity ladders, complete conversations, tone, and matched situations while respecting cultural and personal communication styles. Seek speech-language support when persistent difficulty understanding emotional intensity or communicative intent disrupts learning, relationships, health communication, or safe choices.",
+        "on_screen": ["Polite desire versus enthusiasm", "Confirm decisions separately", "Teach context and intensity"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:WOULD-LIKE", "CAMBRIDGE:WOULD-LOVE", "ASHA:SOCIAL-COMMUNICATION", "PMID:36043167", "PMID:31991263"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses would love to and hope to, including strong desire, uncertainty, and what a speaker believes may happen. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Would like to expresses a polite desire, while would love to usually adds stronger enthusiasm. This episode separates emotional intensity from consent, planning, certainty, and commitment and offers a practical teaching method.",
+    "thumbnail_text": "WOULD LIKE OR WOULD LOVE?"
+  }
+}
