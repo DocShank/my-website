@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-15T09:28:21.932Z",
-  "next_episode_number": 126,
+  "updated_at": "2026-12-16T08:55:35.184Z",
+  "next_episode_number": 127,
   "next_planned_topic": {
-    "id": "child-confuses-would-like-to-and-would-love-to",
-    "title": "Why a Child Confuses Would Like To and Would Love To",
-    "reason": "It follows direct and polite preference by separating a courteous expression of desire from stronger enthusiasm, warmth, and context-dependent emphasis."
+    "id": "child-confuses-would-love-to-and-hope-to",
+    "title": "Why a Child Confuses Would Love To and Hope To",
+    "reason": "It follows degrees of desire by separating strong enthusiasm from hope about an outcome that may remain uncertain or outside the speaker's control."
   },
   "packets": [
     {
@@ -826,6 +826,13 @@
       "topic_id": "december-2026-ebola-healthcare-access",
       "title": "E125: Why Insecurity Makes Ebola Harder to Stop",
       "file": "episodes/E125-december-2026-ebola-healthcare-access.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 126,
+      "topic_id": "child-confuses-would-like-to-and-would-love-to",
+      "title": "E126: Why a Child Confuses Would Like To and Would Love To",
+      "file": "episodes/E126-child-confuses-would-like-to-and-would-love-to.json",
       "status": "ready"
     }
   ],
