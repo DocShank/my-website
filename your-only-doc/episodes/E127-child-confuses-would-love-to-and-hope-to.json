@@ -1,0 +1,159 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-17",
+    "episode_number": 127,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-would-love-to-and-hope-to",
+  "topic": {
+    "id": "child-confuses-would-love-to-and-hope-to",
+    "title": "Why a Child Confuses Would Love To and Hope To",
+    "audience_question": "Why does a child confuse strong enthusiasm with hope about an uncertain outcome, and how can adults teach the difference without turning either phrase into a promise?",
+    "pubmed_query": "children hope future possibility emotion vocabulary language development would love to hope to",
+    "icon_keywords": ["would-love-to", "hope-to", "future-possibility"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:INFINITIVE-VERBS",
+      "title": "Verb Patterns: Verb Plus Infinitive or Verb Plus Ing",
+      "abstract": "Cambridge Grammar lists hope among verbs followed by a to-infinitive and explains that love with would takes a to-infinitive rather than an ing form.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/infinitive-verbs",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:HOPE",
+      "title": "Hope",
+      "abstract": "Cambridge defines hope as wanting something to happen or be true while having reason to think that it might happen.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/hope",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:EXPECT-HOPE-WAIT",
+      "title": "Expect, Hope or Wait",
+      "abstract": "Cambridge Grammar explains that hope is used when a speaker wants an event to happen but does not know whether it will happen.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/expect",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE-DISORDERS",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes difficulties with abstract word meanings, verb forms, subtle differences in meaning, and complex sentence structures, and outlines intervention targets for school-age children.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "PMCID:PMC9620743",
+      "title": "Thinking About Possibilities: Mechanisms, Ontogeny, Functions and Phylogeny",
+      "abstract": "This review describes gradual development in children's ability to represent alternative possibilities and discusses how language about possibility may support conceptual understanding.",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "year": "2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9620743/",
+      "doi": "10.1098/rstb.2021.0343"
+    },
+    {
+      "id": "PMID:31991263",
+      "title": "Emotion-Specific Vocabulary and Its Contribution to Emotion Understanding in 4- to 9-Year-Old Children",
+      "abstract": "The study found that the size and depth of children's emotion-specific vocabulary were associated with different components of emotion understanding.",
+      "journal": "Journal of Experimental Child Psychology",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31991263/",
+      "doi": "10.1016/j.jecp.2019.104790"
+    },
+    {
+      "id": "PMID:31886706",
+      "title": "How Do Children Learn Novel Emotion Words? A Study of Emotion Concept Acquisition in Preschoolers",
+      "abstract": "Studies of children aged three to five found that sentence frames and situational context jointly supported learning of novel emotion words.",
+      "journal": "Journal of Experimental Psychology: General",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31886706/",
+      "doi": "10.1037/xge0000727"
+    }
+  ],
+  "episode": {
+    "title": "E127: Why a Child Confuses Would Love To and Hope To",
+    "hook": "A child says, I would love to win the school race. A minute later, the same child says, I hope to win. An adult hears two versions of the same sentence. They overlap, but they do different jobs. Would love to highlights strong desire or enthusiasm. Hope to combines desire with an outcome that is possible but not known. Neither phrase guarantees what will happen, and neither should be treated as a promise.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Would love to says that an action sounds highly desirable. Hope to says the speaker wants an outcome and sees it as possible, while recognizing uncertainty. I would love to visit describes strong enthusiasm. I hope to visit places the visit in an uncertain future. The phrases can occur together, because strength of desire and certainty are separate dimensions. Teach what the person wants, what may happen, and what has actually been planned.",
+        "on_screen": ["Would love: strong desire", "Hope: wanted possibility", "Desire and certainty differ"],
+        "icon": "love-hope-summary",
+        "source_ids": ["CAMBRIDGE:HOPE", "CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:INFINITIVE-VERBS"]
+      },
+      {
+        "heading": "Two questions, not one",
+        "narration": "Now, let us go deeper. Imagine two sliders. The first asks, How much do I want this? Would love to usually pushes that slider high. The second asks, Do I know this will happen? Hope to leaves that question open. Someone can strongly want an unlikely result, or mildly want a likely one. This is why replacing one phrase with the other can change the message even when the same event follows.",
+        "on_screen": ["How much do I want it?", "Will it happen?", "Use two sliders"],
+        "icon": "two-sliders",
+        "source_ids": ["CAMBRIDGE:HOPE", "PMCID:PMC9620743", "PMID:31991263"]
+      },
+      {
+        "heading": "Would love to raises enthusiasm",
+        "narration": "I would love to join the choir means joining feels very appealing. It may answer an invitation warmly, but context still decides whether it is an acceptance. I would love to, but I have an appointment contains real enthusiasm and a real obstacle. Adults should listen to the whole sentence and confirm the next step. Strong feeling does not automatically establish consent, a booking, or a practical plan.",
+        "on_screen": ["Strong enthusiasm", "Listen to the full message", "Confirm the next step"],
+        "icon": "strong-enthusiasm",
+        "source_ids": ["CAMBRIDGE:INFINITIVE-VERBS", "ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMID:31886706"]
+      },
+      {
+        "heading": "Hope to keeps the future open",
+        "narration": "I hope to join the choir means the speaker wants to join and believes joining may be possible, but the result is not settled. The audition, available spaces, health, money, or another person's decision may matter. Hope does not give a numerical probability. It also does not mean the speaker is passive. A person can hope for an outcome and still prepare carefully. The phrase marks a desired possibility, not a guaranteed result.",
+        "on_screen": ["Wanted outcome", "Result not settled", "Hope can include action"],
+        "icon": "future-open",
+        "source_ids": ["CAMBRIDGE:HOPE", "CAMBRIDGE:EXPECT-HOPE-WAIT", "PMCID:PMC9620743"]
+      },
+      {
+        "heading": "Control changes the conversation",
+        "narration": "Compare, I would love to draw after lunch, with, I hope to recover by Friday. Drawing may be mostly under the speaker's control. Recovery is influenced by the illness, treatment, and time. In health care, I hope this medicine works expresses a wanted outcome, not evidence that it will work. A clinician should explain likely benefits, uncertainty, warning signs, and follow-up rather than echoing hope as a medical prediction.",
+        "on_screen": ["Some actions are controllable", "Outcomes may depend on many factors", "Hope is not medical evidence"],
+        "icon": "control-and-outcomes",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMCID:PMC9620743"]
+      },
+      {
+        "heading": "The grammar follows different paths",
+        "narration": "Both phrases can be followed by to plus a base verb: would love to play and hope to play. But their first verbs behave differently. Would carries questions and negatives: Would you love to play? I would not love to wait. Hope changes with the subject and tense: she hopes, they hope, we hoped. Questions and negatives usually use do: Do you hope to play? He does not hope to wait. Practice the meaning and the grammar together.",
+        "on_screen": ["Both take to plus verb", "Would carries its question", "Hope uses ordinary verb patterns"],
+        "icon": "grammar-paths",
+        "source_ids": ["CAMBRIDGE:INFINITIVE-VERBS", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Why children blur the difference",
+        "narration": "Both phrases mention something wanted and both often point toward the future. The important contrast is abstract: emotional intensity versus uncertainty about an outcome. Children are still building depth in emotion vocabulary and learning how language represents possibilities. Sentence structure, situation, tone, and the response of other people all supply clues. Confusion is understandable, especially when adults use either phrase loosely in everyday conversation.",
+        "on_screen": ["Both describe wanted futures", "The contrast is abstract", "Context supplies clues"],
+        "icon": "developing-distinction",
+        "source_ids": ["PMID:31991263", "PMID:31886706", "PMCID:PMC9620743", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Teach a desire and certainty map",
+        "narration": "Draw two columns: how much I want it, and how certain it is. Sort matched examples such as, I would love to see snow, and, I hope to see snow this winter. Ask what the speaker wants, what could change the outcome, and whether a plan exists. Then role-play invitations, competitions, weather, recovery, and waiting for permission. Avoid marking one phrase as stronger in every possible context. Let the surrounding conversation guide the interpretation.",
+        "on_screen": ["Map desire and certainty", "Use matched examples", "Ask what could change"],
+        "icon": "desire-certainty-map",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMID:31886706", "PMID:31991263"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, would love to usually emphasizes strong desire or enthusiasm, while hope to presents a wanted outcome whose result remains uncertain. Number two, neither phrase alone proves consent, a plan, a promise, or a medical prediction, so confirm decisions and evidence separately. Number three, teach the contrast with two dimensions, matched situations, complete sentences, and questions about control and uncertainty. Seek speech-language support when persistent difficulty with abstract meanings or future language disrupts learning, relationships, health communication, or safe choices.",
+        "on_screen": ["Enthusiasm versus wanted possibility", "Confirm plans and predictions", "Teach two dimensions"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:HOPE", "CAMBRIDGE:INFINITIVE-VERBS", "ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMCID:PMC9620743", "PMID:31991263"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses hope to and expect to, including the difference between wanting an outcome and predicting that it is likely. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Would love to emphasizes strong desire, while hope to presents a wanted but uncertain possibility. This episode separates enthusiasm, probability, planning, consent, and medical prediction and offers a practical two-dimension teaching method.",
+    "thumbnail_text": "WOULD LOVE OR HOPE?"
+  }
+}
