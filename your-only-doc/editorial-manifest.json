@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-16T08:55:35.184Z",
-  "next_episode_number": 127,
+  "updated_at": "2026-12-17T09:12:37Z",
+  "next_episode_number": 128,
   "next_planned_topic": {
-    "id": "child-confuses-would-love-to-and-hope-to",
-    "title": "Why a Child Confuses Would Love To and Hope To",
-    "reason": "It follows degrees of desire by separating strong enthusiasm from hope about an outcome that may remain uncertain or outside the speaker's control."
+    "id": "child-confuses-hope-to-and-expect-to",
+    "title": "Why a Child Confuses Hope To and Expect To",
+    "reason": "It follows desire under uncertainty by separating a wanted outcome from a prediction or expectation about what is likely to happen."
   },
   "packets": [
     {
@@ -833,6 +833,13 @@
       "topic_id": "child-confuses-would-like-to-and-would-love-to",
       "title": "E126: Why a Child Confuses Would Like To and Would Love To",
       "file": "episodes/E126-child-confuses-would-like-to-and-would-love-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 127,
+      "topic_id": "child-confuses-would-love-to-and-hope-to",
+      "title": "E127: Why a Child Confuses Would Love To and Hope To",
+      "file": "episodes/E127-child-confuses-would-love-to-and-hope-to.json",
       "status": "ready"
     }
   ],
