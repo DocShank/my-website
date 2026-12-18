@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-18",
+    "episode_number": 128,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-hope-to-and-expect-to",
+  "topic": {
+    "id": "child-confuses-hope-to-and-expect-to",
+    "title": "Why a Child Confuses Hope To and Expect To",
+    "audience_question": "Why does a child confuse wanting an uncertain outcome with predicting what is likely to happen, and how can adults teach the difference without presenting either phrase as certainty?",
+    "pubmed_query": "children hope expectation future prediction uncertainty probability language development",
+    "icon_keywords": ["hope-to", "expect-to", "future-prediction"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:EXPECT-HOPE-WAIT",
+      "title": "Expect, Hope or Wait",
+      "abstract": "Cambridge Grammar explains that expect expresses a belief that something will happen, whereas hope expresses wanting an outcome when the speaker does not know whether it will happen.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/expect-hope-wait",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:HOPE",
+      "title": "Hope",
+      "abstract": "Cambridge defines hope as wanting something to happen or be true while having reason to think that it might happen.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/hope",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:EXPECT",
+      "title": "Expect",
+      "abstract": "Cambridge defines expect as thinking or believing that something will happen and also documents a separate sense involving what someone should do.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/expect",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:VERB-PATTERNS",
+      "title": "Verb Patterns: Verb Plus Infinitive or Verb Plus Ing",
+      "abstract": "Cambridge Grammar lists hope among verbs that can be followed directly by a to-infinitive and describes common infinitive patterns.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/verb-ing",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE-DISORDERS",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes possible difficulty with abstract meanings, verb forms, inference, and subtle differences in meaning, and outlines intervention targets for school-age children.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "PMID:34291870",
+      "title": "Developmental Trajectories in the Understanding of Everyday Uncertainty Terms",
+      "abstract": "This developmental study found that children's quantitative interpretations of everyday probability and frequency expressions continued to converge toward adult judgments through childhood.",
+      "journal": "Cognitive Psychology",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34291870/",
+      "doi": null
+    },
+    {
+      "id": "PMID:39131667",
+      "title": "The Development of Optimistic Expectations in Young Children",
+      "abstract": "Experiments with children aged three to six found optimistic predictions and increasing integration of probabilistic information with age.",
+      "journal": "Child Development",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39131667/",
+      "doi": null
+    },
+    {
+      "id": "PMCID:PMC9620743",
+      "title": "Thinking About Possibilities: Mechanisms, Ontogeny, Functions and Phylogeny",
+      "abstract": "This review describes gradual development in children's representation of alternative possibilities and discusses how possibility language may support conceptual understanding.",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "year": "2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9620743/",
+      "doi": "10.1098/rstb.2021.0343"
+    }
+  ],
+  "episode": {
+    "title": "E128: Why a Child Confuses Hope To and Expect To",
+    "hook": "A child says, I hope to win the spelling contest. Later, after hearing that the strongest competitor is absent, the child says, I expect to win. An adult may hear two ways of saying the same thing. They are not the same. Hope to tells us the outcome is wanted but uncertain. Expect to tells us what the speaker believes will probably happen. A person can hope without expecting, or expect something they do not want.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Hope to combines desire with possibility: I hope to pass means passing is wanted, but the result is not known. Expect to expresses a prediction or belief: I expect to pass means the speaker thinks passing will happen. Expectations can be pleasant, neutral, or unwanted. Neither phrase means certainty. Ask two separate questions: What does the person want, and what does the person think is likely?",
+        "on_screen": ["Hope: wanted possibility", "Expect: belief or prediction", "Neither means certainty"],
+        "icon": "hope-expect-summary",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:HOPE", "CAMBRIDGE:EXPECT"]
+      },
+      {
+        "heading": "Desire and prediction are different",
+        "narration": "Now, let us go deeper. Imagine a child watching dark clouds before a picnic. The child may hope it stays dry but expect it to rain. The desired outcome and the predicted outcome point in opposite directions. That one example exposes the whole contrast. Hope answers, What outcome do I want? Expect answers, What outcome do I believe is coming? Good teaching keeps those questions separate before discussing grammar.",
+        "on_screen": ["Wanted: dry weather", "Predicted: rain", "Separate desire from belief"],
+        "icon": "desire-versus-prediction",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "PMCID:PMC9620743", "PMID:34291870"]
+      },
+      {
+        "heading": "Hope keeps the result open",
+        "narration": "I hope to make the team means making it is desirable and possible, but not settled. Hope does not specify an exact probability. It can remain sincere even when success seems unlikely. It also does not mean waiting passively. The child may hope to make the team and still practise every day. Adults should avoid translating hope as either a prediction or a plan unless the rest of the conversation provides that information.",
+        "on_screen": ["Desired and possible", "Probability not specified", "Hope can include effort"],
+        "icon": "hope-open-result",
+        "source_ids": ["CAMBRIDGE:HOPE", "CAMBRIDGE:EXPECT-HOPE-WAIT", "PMCID:PMC9620743"]
+      },
+      {
+        "heading": "Expect points toward a prediction",
+        "narration": "I expect to make the team means the speaker believes that outcome will occur, perhaps because of past performance, feedback, or available places. The prediction can still be wrong. Expect does not automatically mean want. A child may say, I expect to feel nervous, even though nervousness is unwanted. Ask, What clues support that expectation? This turns a vague prediction into reasoning that can be checked and revised.",
+        "on_screen": ["Belief about what will happen", "May be wanted or unwanted", "Ask for supporting clues"],
+        "icon": "expect-prediction",
+        "source_ids": ["CAMBRIDGE:EXPECT", "CAMBRIDGE:EXPECT-HOPE-WAIT", "PMID:39131667"]
+      },
+      {
+        "heading": "Expect can also carry a demand",
+        "narration": "Expect has another common use. I expect you to finish your homework can communicate a standard or demand, not merely a forecast. This is different from I expect to finish my homework, which usually predicts the speaker's own action. Children may hear the same verb used for probability, obligation, pregnancy, and routine assumptions. Name the intended meaning directly, especially when an adult's expectation could sound like pressure or punishment.",
+        "on_screen": ["Prediction: I expect to", "Demand: I expect you to", "Clarify the intended meaning"],
+        "icon": "expect-multiple-meanings",
+        "source_ids": ["CAMBRIDGE:EXPECT", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "The grammar partly overlaps",
+        "narration": "Both verbs can take to plus a base verb: hope to travel and expect to travel. Both change with subject and tense: she hopes, he expects, they hoped, we expected. Questions and negatives usually use do: Do you hope to travel? I do not expect to travel. Expect also allows an object before the infinitive: We expect the bus to arrive. Hope does not normally follow that pattern. Shared grammar explains some confusion, while the extra expect pattern provides a useful clue.",
+        "on_screen": ["Both use to plus verb", "Both use ordinary verb changes", "Expect can take an object"],
+        "icon": "overlapping-grammar",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:VERB-PATTERNS", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Why the distinction develops gradually",
+        "narration": "Children must coordinate emotion, evidence, probability, time, and another person's perspective. Research shows that interpretations of everyday uncertainty language become more adult-like across childhood. Young children can also let a preferred outcome pull their prediction toward optimism, although they increasingly integrate probability information with age. Mixing hope and expectation is therefore understandable. It may reflect developing future reasoning and vocabulary depth rather than carelessness or dishonesty.",
+        "on_screen": ["Coordinate desire and evidence", "Uncertainty language develops", "Optimism can influence prediction"],
+        "icon": "developing-future-reasoning",
+        "source_ids": ["PMID:34291870", "PMID:39131667", "PMCID:PMC9620743", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Teach a two-column forecast",
+        "narration": "Make two columns labeled want and predict. Use matched situations: a game, an exam, weather, a delayed bus, or recovery from a cold. Ask the child to place one sentence in each column and explain the clues. Then change one fact and ask whether the hope, the expectation, or both should change. In health care, separate I hope the treatment helps from I expect it to help based on evidence, while explaining uncertainty, warning signs, and follow-up.",
+        "on_screen": ["Column one: want", "Column two: predict", "Change facts and revise"],
+        "icon": "two-column-forecast",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMID:34291870", "PMID:39131667", "CAMBRIDGE:EXPECT-HOPE-WAIT"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, hope to expresses a wanted possibility, while expect to expresses a belief or prediction about what will happen. Number two, expectation can concern an unwanted result and still be uncertain, so neither phrase should be treated as proof, a promise, or a medical guarantee. Number three, teach the contrast by separating want from predict, asking for evidence, and revising expectations when facts change. Seek speech-language support when persistent difficulty with abstract meanings, probability, or future language disrupts learning, relationships, health communication, or safe choices.",
+        "on_screen": ["Want versus predict", "Expectations are not guarantees", "Use evidence and revise"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:EXPECT", "ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMID:34291870", "PMID:39131667"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses expect to and plan to, including the difference between predicting an action and forming an intention to carry it out. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Hope to expresses a wanted possibility, while expect to expresses a belief or prediction. This episode separates desire, evidence, probability, obligation, planning, and medical expectation and offers a practical two-column teaching method.",
+    "thumbnail_text": "HOPE OR EXPECT?"
+  }
+}
