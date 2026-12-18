@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-17T09:12:37Z",
-  "next_episode_number": 128,
+  "updated_at": "2026-12-18T09:18:58Z",
+  "next_episode_number": 129,
   "next_planned_topic": {
-    "id": "child-confuses-hope-to-and-expect-to",
-    "title": "Why a Child Confuses Hope To and Expect To",
-    "reason": "It follows desire under uncertainty by separating a wanted outcome from a prediction or expectation about what is likely to happen."
+    "id": "child-confuses-expect-to-and-plan-to",
+    "title": "Why a Child Confuses Expect To and Plan To",
+    "reason": "It follows prediction by separating what a speaker believes will happen from an intention or arrangement intended to make an action happen."
   },
   "packets": [
     {
@@ -840,6 +840,13 @@
       "topic_id": "child-confuses-would-love-to-and-hope-to",
       "title": "E127: Why a Child Confuses Would Love To and Hope To",
       "file": "episodes/E127-child-confuses-would-love-to-and-hope-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 128,
+      "topic_id": "child-confuses-hope-to-and-expect-to",
+      "title": "E128: Why a Child Confuses Hope To and Expect To",
+      "file": "episodes/E128-child-confuses-hope-to-and-expect-to.json",
       "status": "ready"
     }
   ],
