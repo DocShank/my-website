@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-19",
+    "episode_number": 129,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-expect-to-and-plan-to",
+  "topic": {
+    "id": "child-confuses-expect-to-and-plan-to",
+    "title": "Why a Child Confuses Expect To and Plan To",
+    "audience_question": "Why does a child confuse predicting a future event with intending and preparing to do something, and how can adults teach the difference without treating a plan as a guarantee?",
+    "pubmed_query": "children future planning intention prediction prospective memory language development expect plan",
+    "icon_keywords": ["expect-to", "plan-to", "future-action"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:EXPECT-HOPE-WAIT",
+      "title": "Expect, Hope or Wait",
+      "abstract": "Cambridge Grammar explains that expect expresses a belief that something will happen and documents its common infinitive and clause patterns.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/expect-hope-or-wait",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:EXPECT",
+      "title": "Expect",
+      "abstract": "Cambridge defines expect as thinking or believing that something will happen and also documents a separate sense involving what someone should do.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/expect",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:PLAN",
+      "title": "Plan",
+      "abstract": "Cambridge defines planning as thinking about and deciding a method for achieving something and as intending to do a particular thing in the future.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/plan",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE-DISORDERS",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes possible difficulty with abstract meanings, verb forms, inference, and subtle differences in meaning, and outlines language intervention targets for school-age children.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "PMID:32169197",
+      "title": "Children's Future-Oriented Cognition",
+      "abstract": "This review describes developmental changes in imagining and preparing for future events, planning, decision-making, and children's representation of time.",
+      "journal": "Advances in Child Development and Behavior",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32169197/",
+      "doi": null
+    },
+    {
+      "id": "PMID:31904250",
+      "title": "Constructing the Children's Future Thinking Questionnaire",
+      "abstract": "Studies of children aged three to seven supported a measure covering developing planning, prospective memory, episodic foresight, saving, and delay of gratification.",
+      "journal": "Developmental Psychology",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31904250/",
+      "doi": null
+    },
+    {
+      "id": "PMID:24813540",
+      "title": "Prospective Memory in Preschool Children: Influences of Agency, Incentive, and Underlying Cognitive Mechanisms",
+      "abstract": "This study examined preschool children's ability to encode, retain, and retrieve an intention for action at the appropriate future time.",
+      "journal": "Journal of Experimental Child Psychology",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24813540/",
+      "doi": "10.1016/j.jecp.2014.01.020"
+    },
+    {
+      "id": "PMID:41784001",
+      "title": "The Effectiveness of Implementation Intentions in Children: A Systematic Review and Meta-Analysis",
+      "abstract": "A meta-analysis of 42 studies found a small-to-medium overall effect of if-then plans on children's goal achievement while noting substantial study heterogeneity.",
+      "journal": "Developmental Review",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41784001/",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E129: Why a Child Confuses Expect To and Plan To",
+    "hook": "A child says, I expect to finish my project tonight. An adult assumes the child has chosen the steps, gathered the materials, and set aside time. But the child only meant, I think it will be finished tonight. Expect to predicts a future event. Plan to expresses an intention and usually points toward preparation. The same outcome may appear in both sentences, but prediction and planning are different mental jobs.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Expect to tells us what someone believes will happen. Plan to tells us what someone intends to do and may include a method, timing, or preparation. I expect to arrive by six is a forecast. I plan to leave at five describes an intended action that may support that forecast. Expectations can arise without a plan, and plans can fail. Ask what is predicted, what is intended, and what steps exist.",
+        "on_screen": ["Expect: prediction", "Plan: intention plus preparation", "Neither guarantees the outcome"],
+        "icon": "expect-plan-summary",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:EXPECT", "CAMBRIDGE:PLAN"]
+      },
+      {
+        "heading": "Prediction and intention answer different questions",
+        "narration": "Now, let us go deeper. Imagine a family trip. I expect the road to be crowded answers, What do I believe will happen? I plan to leave early answers, What do I intend to do about it? The expected traffic may be outside the child's control. Leaving early is an intended response. One sentence describes a model of the future. The other organizes behavior within that future.",
+        "on_screen": ["Prediction: crowded road", "Intention: leave early", "Belief versus chosen action"],
+        "icon": "prediction-versus-intention",
+        "source_ids": ["CAMBRIDGE:EXPECT", "CAMBRIDGE:PLAN", "PMID:32169197"]
+      },
+      {
+        "heading": "Expect to can be passive or active",
+        "narration": "I expect to grow taller describes a predicted change that does not require a personal plan. I expect to complete the puzzle may involve effort, but the phrase itself still emphasizes belief about the outcome. Evidence might include past performance, available time, or another person's information. Ask, Why do you expect that? The answer reveals the clues behind the prediction without assuming that the speaker has prepared.",
+        "on_screen": ["Belief about an outcome", "May involve little control", "Ask for the evidence"],
+        "icon": "expect-evidence",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:EXPECT", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Plan to points toward intended action",
+        "narration": "I plan to complete the puzzle means the speaker intends to act. A fuller plan might name when, where, how long, and what materials are needed. Intention is important, but it is not completion. Distraction, illness, missing supplies, or a changed decision can interrupt the action. Adults can respect the plan while asking practical questions rather than accusing a child of lying when circumstances change.",
+        "on_screen": ["Intention to act", "Add time, place, and method", "Plans can change or fail"],
+        "icon": "plan-intended-action",
+        "source_ids": ["CAMBRIDGE:PLAN", "PMID:32169197", "PMID:31904250"]
+      },
+      {
+        "heading": "A plan is stronger when cues are specific",
+        "narration": "Compare, I plan to study, with, After dinner, I will study vocabulary at the kitchen table for twenty minutes. The second version links an action to a time and place. Research on implementation intentions suggests that specific if-then plans can improve children's goal achievement on average, although effects vary across studies and situations. The useful lesson is not that a formula guarantees success. It is that concrete cues can make an intention easier to remember and carry out.",
+        "on_screen": ["Specify when and where", "Connect cue to action", "Support, not guarantee"],
+        "icon": "specific-plan-cues",
+        "source_ids": ["PMID:41784001", "PMID:24813540", "CAMBRIDGE:PLAN"]
+      },
+      {
+        "heading": "Their grammar looks similar",
+        "narration": "Both phrases can use to plus a base verb: expect to arrive and plan to arrive. Both verbs change with subject and tense: she expects, he plans, they expected, we planned. Questions and negatives usually use do: Do you expect to arrive? I do not plan to arrive early. Expect can also take an object before the infinitive, as in, We expect the bus to arrive. Plan more often focuses on the planner's intended action or arranged event.",
+        "on_screen": ["Both use to plus verb", "Both use ordinary verb changes", "Expect can take an object"],
+        "icon": "similar-grammar",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:EXPECT", "CAMBRIDGE:PLAN", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Why children blur the distinction",
+        "narration": "Both phrases point toward the future, and adults sometimes use them loosely. To separate them, a child must distinguish belief from intention, imagine future steps, hold an intention in memory, and act at the right time. Reviews describe future-oriented thinking as a collection of skills that develops across childhood. Confusion may therefore reflect growing language, time concepts, planning, and prospective memory rather than laziness or manipulation.",
+        "on_screen": ["Both point to the future", "Planning uses several skills", "Development continues across childhood"],
+        "icon": "developing-future-skills",
+        "source_ids": ["PMID:32169197", "PMID:31904250", "PMID:24813540", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Teach predict, intend, and prepare",
+        "narration": "Use three boxes labeled predict, intend, and prepare. Start with a scenario such as a test, a bus ride, or recovery from a minor illness. Sort statements, then add evidence for the prediction and steps for the plan. In health care, I expect to feel better is a forecast, while I plan to take the medicine as prescribed describes intended behavior. Neither replaces clear advice about benefits, uncertainty, warning signs, or follow-up.",
+        "on_screen": ["Box one: predict", "Box two: intend", "Box three: prepare"],
+        "icon": "three-box-teaching",
+        "source_ids": ["CAMBRIDGE:EXPECT", "CAMBRIDGE:PLAN", "PMID:41784001", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, expect to expresses a belief or forecast, while plan to expresses an intention and may include preparation. Number two, an expectation can exist without action, and a plan can exist without success, so neither phrase guarantees the result. Number three, teach the contrast by separating predict, intend, and prepare, then adding evidence, concrete steps, and reminders. Seek speech-language support when persistent difficulty with abstract future language or organizing intended actions disrupts learning, relationships, health communication, or safe choices.",
+        "on_screen": ["Forecast versus intention", "Neither guarantees success", "Add evidence and concrete steps"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:EXPECT-HOPE-WAIT", "CAMBRIDGE:PLAN", "ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMID:32169197", "PMID:41784001"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses plan to and promise to, including the difference between an intended course of action and a commitment made to another person. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Expect to predicts what someone believes will happen, while plan to expresses an intention and may include preparation. This episode separates forecasting, intention, concrete planning, follow-through, and medical expectation.",
+    "thumbnail_text": "EXPECT OR PLAN?"
+  }
+}
