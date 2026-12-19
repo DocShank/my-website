@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-18T09:18:58Z",
-  "next_episode_number": 129,
+  "updated_at": "2026-12-19T09:21:56Z",
+  "next_episode_number": 130,
   "next_planned_topic": {
-    "id": "child-confuses-expect-to-and-plan-to",
-    "title": "Why a Child Confuses Expect To and Plan To",
-    "reason": "It follows prediction by separating what a speaker believes will happen from an intention or arrangement intended to make an action happen."
+    "id": "child-confuses-plan-to-and-promise-to",
+    "title": "Why a Child Confuses Plan To and Promise To",
+    "reason": "It follows intention by separating a proposed course of action from a commitment made to another person."
   },
   "packets": [
     {
@@ -847,6 +847,13 @@
       "topic_id": "child-confuses-hope-to-and-expect-to",
       "title": "E128: Why a Child Confuses Hope To and Expect To",
       "file": "episodes/E128-child-confuses-hope-to-and-expect-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 129,
+      "topic_id": "child-confuses-expect-to-and-plan-to",
+      "title": "E129: Why a Child Confuses Expect To and Plan To",
+      "file": "episodes/E129-child-confuses-expect-to-and-plan-to.json",
       "status": "ready"
     }
   ],
