@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-20",
+    "episode_number": 130,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "december-2026-nipah-telangana-health-guidance",
+  "topic": {
+    "id": "december-2026-nipah-telangana-health-guidance",
+    "title": "Nipah in Telangana: What People Need to Know",
+    "audience_question": "What does the newly reported Nipah cluster in Telangana mean, how can exposure be reduced, and which symptoms require immediate medical evaluation?",
+    "pubmed_query": "Nipah virus Telangana palm sap foodborne transmission encephalitis infection prevention control",
+    "icon_keywords": ["nipah-virus", "telangana", "palm-wine", "encephalitis"],
+    "category": "current-public-health"
+  },
+  "sources": [
+    {
+      "id": "WHO:DON634",
+      "title": "Nipah Virus Infection, India",
+      "abstract": "WHO reported seven laboratory-confirmed Nipah cases, including five deaths, in two Telangana districts through 16 December 2026, with a potential common exposure involving locally produced palm wine still under investigation.",
+      "journal": "World Health Organization Disease Outbreak News",
+      "year": "2026",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+      "doi": null
+    },
+    {
+      "id": "WHO:NIPAH-FACT-SHEET",
+      "title": "Nipah Virus Fact Sheet",
+      "abstract": "WHO summarizes animal, foodborne, and person-to-person transmission, neurological and respiratory manifestations, supportive care, and prevention measures including boiling fresh date palm juice.",
+      "journal": "World Health Organization",
+      "year": "2026",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus/",
+      "doi": null
+    },
+    {
+      "id": "CDC:NIPAH-ABOUT",
+      "title": "About Nipah Virus",
+      "abstract": "CDC describes common symptoms, transmission through infected animals, contaminated food or drink, and close contact with an infected person's body fluids, with supportive care as current management.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/nipah-virus/about/index.html",
+      "doi": null
+    },
+    {
+      "id": "CDC:NIPAH-CLINICIANS",
+      "title": "Nipah Virus: Facts for Clinicians",
+      "abstract": "CDC clinical guidance emphasizes relevant exposure history, nonspecific early symptoms, RT-PCR testing during acute illness, supportive care, and appropriate protective equipment.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/nipah-virus/hcp/clinical-overview/index.html/",
+      "doi": null
+    },
+    {
+      "id": "CDC:NIPAH-INDIA-TRAVEL",
+      "title": "Nipah Virus in India, Level 1: Practice Usual Precautions",
+      "abstract": "CDC advises travelers in affected areas to avoid raw date palm sap, palm wine or toddy, partially eaten fruit, contact with bats or pigs, and unprotected contact with symptomatic people and their body fluids.",
+      "journal": "CDC Travelers' Health",
+      "year": "2026",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india",
+      "doi": null
+    },
+    {
+      "id": "INDIA-NCDC:NIPAH-CD-ALERT-2026",
+      "title": "Nipah Virus Disease CD Alert",
+      "abstract": "India's NCDC recommends surveillance, contact tracing, isolation, infection control, avoidance of raw date palm sap or toddy, hand hygiene, and following local guidance in affected areas.",
+      "journal": "National Centre for Disease Control, Government of India",
+      "year": "2026",
+      "url": "https://ncdc.mohfw.gov.in/uploads/glimpse_pdfs/1796794756_Revised%20CD-Alert-Nipah-Virus-Disease%20Dec%202026.pdf",
+      "doi": null
+    },
+    {
+      "id": "PMID:17326940",
+      "title": "Foodborne Transmission of Nipah Virus, Bangladesh",
+      "abstract": "A case-control investigation found an association between illness and drinking raw date palm sap, supporting foodborne transmission through bat contamination in that outbreak.",
+      "journal": "Emerging Infectious Diseases",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17326940/",
+      "doi": null
+    },
+    {
+      "id": "PMID:41318493",
+      "title": "The Role of Infection Prevention and Control in the Mitigation of Human-to-Human Transmission of Nipah Virus",
+      "abstract": "A systematic review identified transmission after several forms of close contact, including contact with cases and body fluids, while noting important evidence gaps.",
+      "journal": "Antimicrobial Resistance and Infection Control",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41318493/",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E130: Nipah in Telangana: What People Need to Know",
+    "hook": "A family hears that Nipah cases have been reported in Telangana. One person wants to avoid every fruit. Another says the news must be exaggerated. Neither reaction helps. The useful response is precise: understand what authorities know, what they are still investigating, which exposures can be reduced, and which symptoms require urgent care. Nipah is serious, but clear action is safer than panic or denial.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. As of 16 December 2026, WHO reported seven laboratory-confirmed Nipah cases, including five deaths, in Jagtial and Karimnagar districts of Telangana. A common exposure involving locally produced palm wine is being investigated, but the source has not been confirmed. Avoid raw date palm sap, palm wine or toddy in affected areas, avoid fruit contaminated by bats, and avoid unprotected contact with sick people or their body fluids. Fever with breathing difficulty, drowsiness, confusion, or seizures needs immediate medical evaluation.",
+        "on_screen": ["Seven confirmed cases", "Potential exposure under investigation", "Neurological symptoms are an emergency"],
+        "icon": "nipah-summary",
+        "source_ids": ["WHO:DON634", "WHO:NIPAH-FACT-SHEET", "CDC:NIPAH-INDIA-TRAVEL"]
+      },
+      {
+        "heading": "What the new report actually says",
+        "narration": "Now, let us go deeper. WHO reported the first known Nipah occurrence in Telangana, involving seven adults and five deaths. Cases were identified in two districts and predominantly presented with neurological symptoms. Authorities activated outbreak investigation, contact tracing, enhanced surveillance, laboratory testing, infection control, and public communication. WHO assessed the global public-health risk as low because outbreaks remain rare and sustained global spread has not been observed. Local seriousness and global risk are different questions.",
+        "on_screen": ["First reported occurrence in Telangana", "Response measures activated", "Local seriousness differs from global risk"],
+        "icon": "outbreak-facts",
+        "source_ids": ["WHO:DON634", "INDIA-NCDC:NIPAH-CD-ALERT-2026"]
+      },
+      {
+        "heading": "How Nipah can spread",
+        "narration": "Fruit bats are the natural host. People can become infected through contact with infected animals, food or drink contaminated by bats, or close contact with an infected person's body fluids. Person-to-person transmission has occurred among families, caregivers, and in health-care settings. This does not mean casual presence in the same state automatically creates exposure. Risk depends on contact, contaminated products, and the specific outbreak investigation.",
+        "on_screen": ["Animals to people", "Contaminated food or drink", "Close contact between people"],
+        "icon": "transmission-routes",
+        "source_ids": ["WHO:NIPAH-FACT-SHEET", "CDC:NIPAH-ABOUT", "PMID:41318493"]
+      },
+      {
+        "heading": "Palm wine is a lead, not a conclusion",
+        "narration": "The Telangana investigation identified locally produced palm wine as a potential common exposure. Potential means investigators found a shared clue, not that causation has been proved. Earlier outbreaks have linked raw date palm sap to bat contamination, and India advises avoiding raw sap or toddy in high-risk areas. Boiling fresh date palm juice reduces risk. Commercial products processed under regulated conditions are not automatically equivalent to raw, locally collected sap.",
+        "on_screen": ["Potential source, not confirmed", "Raw sap has caused past outbreaks", "Follow local product guidance"],
+        "icon": "palm-sap-investigation",
+        "source_ids": ["WHO:DON634", "WHO:NIPAH-FACT-SHEET", "INDIA-NCDC:NIPAH-CD-ALERT-2026", "PMID:17326940"]
+      },
+      {
+        "heading": "Recognize the dangerous progression",
+        "narration": "Symptoms often begin with fever, headache, cough, sore throat, vomiting, or difficulty breathing. Some patients develop dizziness, unusual sleepiness, confusion, seizures, or coma as encephalitis develops. Symptoms commonly appear within about three to fourteen days after exposure, although rare longer intervals have been reported. Anyone with a relevant exposure and fever, breathing difficulty, drowsiness, confusion, or seizures should seek urgent care and call ahead so the facility can prepare safely.",
+        "on_screen": ["Early: fever and respiratory symptoms", "Danger: confusion or seizures", "Call ahead before arrival"],
+        "icon": "symptom-progression",
+        "source_ids": ["WHO:NIPAH-FACT-SHEET", "CDC:NIPAH-ABOUT", "CDC:NIPAH-INDIA-TRAVEL"]
+      },
+      {
+        "heading": "Caregivers need protection, not blame",
+        "narration": "Close unprotected contact with a sick person's saliva, respiratory secretions, blood, urine, or other body fluids can transmit infection. Do not provide intimate care without guidance if Nipah is suspected. Wash hands, avoid sharing contaminated items, and contact local health authorities. Health workers use isolation and protective equipment, with added airborne precautions during aerosol-generating procedures. These measures protect families, staff, and other patients while preserving respectful care.",
+        "on_screen": ["Avoid unprotected body-fluid contact", "Use hand hygiene", "Follow isolation and PPE guidance"],
+        "icon": "caregiver-protection",
+        "source_ids": ["WHO:NIPAH-FACT-SHEET", "CDC:NIPAH-CLINICIANS", "INDIA-NCDC:NIPAH-CD-ALERT-2026", "PMID:41318493"]
+      },
+      {
+        "heading": "Diagnosis and treatment",
+        "narration": "Early symptoms resemble many common infections, so exposure history matters. Laboratories can use RT-PCR on appropriate clinical samples during acute illness, with antibody testing used in later phases. There is no licensed vaccine or specific approved treatment for Nipah at present. Care is supportive and may include oxygen, careful fluids and nutrition, seizure management, ventilation, dialysis, or treatment of other complications. Early diagnosis supports safer care and may improve access to intensive supportive treatment.",
+        "on_screen": ["Exposure history matters", "RT-PCR during acute illness", "Early supportive care"],
+        "icon": "diagnosis-treatment",
+        "source_ids": ["WHO:NIPAH-FACT-SHEET", "CDC:NIPAH-CLINICIANS", "WHO:DON634"]
+      },
+      {
+        "heading": "Practical actions without panic",
+        "narration": "In affected areas, avoid raw date palm sap, palm wine or toddy, fruit with bat bites, fallen half-eaten fruit, and contact with bats or sick pigs. Wash and peel fruit, wash hands regularly, and follow district health instructions. Travelers do not need broad fear of India, but should follow the affected-area guidance. If symptoms develop during or within fourteen days after travel, seek care immediately, call ahead, and report the location, dates, and possible exposures.",
+        "on_screen": ["Avoid raw sap and bat-damaged fruit", "Follow district guidance", "Report travel and exposure history"],
+        "icon": "practical-prevention",
+        "source_ids": ["CDC:NIPAH-INDIA-TRAVEL", "INDIA-NCDC:NIPAH-CD-ALERT-2026", "WHO:NIPAH-FACT-SHEET"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, Telangana reported seven confirmed Nipah cases with five deaths, but the suspected palm-wine exposure remains under investigation. Number two, reduce risk by avoiding raw date palm products and bat-contaminated fruit, and by avoiding unprotected contact with symptomatic people and body fluids. Number three, fever after a relevant exposure becomes especially urgent when breathing difficulty, drowsiness, confusion, or seizures appear, so call ahead and seek immediate medical care. Use official updates, follow contact-tracing instructions, and reject rumors or stigma.",
+        "on_screen": ["Source still under investigation", "Reduce food and contact exposure", "Neurological signs need urgent care"],
+        "icon": "three-takeaways",
+        "source_ids": ["WHO:DON634", "WHO:NIPAH-FACT-SHEET", "CDC:NIPAH-INDIA-TRAVEL", "INDIA-NCDC:NIPAH-CD-ALERT-2026"]
+      }
+    ],
+    "closing": "On the next episode, we will return to the evergreen sequence and explain why a child confuses plan to and promise to, including the difference between an intended action and a commitment made to another person. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "WHO reported seven confirmed Nipah cases, including five deaths, in Telangana through 16 December 2026. This episode explains what is known, what remains under investigation, transmission, prevention, urgent symptoms, diagnosis, and supportive care.",
+    "thumbnail_text": "NIPAH IN TELANGANA"
+  }
+}
