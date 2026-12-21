@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-21",
+    "episode_number": 131,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-plan-to-and-promise-to",
+  "topic": {
+    "id": "child-confuses-plan-to-and-promise-to",
+    "title": "Why a Child Confuses Plan To and Promise To",
+    "audience_question": "Why does a child confuse an intended course of action with a commitment made to another person, and how can adults teach the difference without turning every plan into a moral test?",
+    "pubmed_query": "children understanding promises commitments intentions plans social obligation language development",
+    "icon_keywords": ["plan-to", "promise-to", "commitment"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:PLAN",
+      "title": "Plan",
+      "abstract": "Cambridge defines a plan as decisions or a method for future action and defines plan as a verb meaning to decide what to do or intend to do it.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/plan",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:PROMISE-GRAMMAR",
+      "title": "Promise",
+      "abstract": "Cambridge Grammar explains that a promise is something a speaker says they will definitely do and documents promise with a to-infinitive or a clause.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/promise",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:PROMISE",
+      "title": "Promise",
+      "abstract": "Cambridge defines the verb promise as telling someone that one will certainly do something and provides common grammatical patterns.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/promise",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE-DISORDERS",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes possible difficulty with abstract meanings, inference, verb forms, and subtle differences in meaning, and outlines intervention targets for children.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION-DISORDER",
+      "title": "Social Communication Disorder",
+      "abstract": "ASHA describes social communication as integrating language, context, listener perspective, inference, social cognition, and culturally influenced communication norms.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/",
+      "doi": null
+    },
+    {
+      "id": "PMID:18649495",
+      "title": "Children's Understanding of Promising, Lying, and False Belief",
+      "abstract": "A study of children aged four to six found developmental change in promise judgments and links between promise understanding, speaker intention, and perspective-taking.",
+      "journal": "Journal of Cognition and Development",
+      "year": "2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18649495/",
+      "doi": null
+    },
+    {
+      "id": "PMID:24127895",
+      "title": "Young Children's Understanding That Promising Guarantees Performance",
+      "abstract": "Studies of young children found that understanding the relative strength of promise, will, might, and will not develops across the preschool years and is related to vocabulary.",
+      "journal": "Law and Human Behavior",
+      "year": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24127895/",
+      "doi": null
+    },
+    {
+      "id": "PMID:28285043",
+      "title": "Young Children Mostly Keep, and Expect Others to Keep, Their Promises",
+      "abstract": "Three studies found that children aged three and five treated promises as creating social obligations and expected partners to keep them in prosocial interactions.",
+      "journal": "Journal of Experimental Child Psychology",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28285043/",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E131: Why a Child Confuses Plan To and Promise To",
+    "hook": "A child says, I plan to clean my room after lunch. An adult replies, You promised. Evening arrives, the room is still messy, and the conversation becomes an argument about honesty. But the child never made a promise. A plan describes intended action. A promise is a commitment communicated to someone who may rely on it. Both can fail, but they carry different social weight.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Plan to means intending or deciding how to do something in the future. Promise to means telling someone that you will certainly do something, creating a stronger interpersonal commitment. A plan may remain private and may change when circumstances change. A promise has a listener who can reasonably expect follow-through. Do not upgrade a child's plan into a promise. Confirm the words, the listener, the commitment, and any barriers.",
+        "on_screen": ["Plan: intended action", "Promise: interpersonal commitment", "Do not upgrade the child's words"],
+        "icon": "plan-promise-summary",
+        "source_ids": ["CAMBRIDGE:PLAN", "CAMBRIDGE:PROMISE-GRAMMAR", "CAMBRIDGE:PROMISE"]
+      },
+      {
+        "heading": "Intention and commitment are different",
+        "narration": "Now, let us go deeper. I plan to bring my book tomorrow describes what the speaker intends. I promise to bring your book tomorrow adds a commitment to the owner, who may rely on it. The intended action is identical, but the social relationship changes. A useful question is, Did the speaker merely describe a plan, or did the speaker deliberately invite another person to trust that action?",
+        "on_screen": ["Same future action", "Different social meaning", "Did someone invite reliance?"],
+        "icon": "intention-versus-commitment",
+        "source_ids": ["CAMBRIDGE:PLAN", "CAMBRIDGE:PROMISE-GRAMMAR", "PMID:28285043"]
+      },
+      {
+        "heading": "Plans organize future action",
+        "narration": "A plan may include a goal, steps, timing, materials, and backup options. I plan to study after dinner can become more concrete by naming the subject, place, duration, and reminder. Plans are revisable. A headache, missing notebook, or new family responsibility may require a change. Changing a plan is not automatically dishonesty. The responsible response is to explain the change, make a new plan, and address any effect on other people.",
+        "on_screen": ["Goal plus practical steps", "Plans may be revised", "Explain changes responsibly"],
+        "icon": "planning-steps",
+        "source_ids": ["CAMBRIDGE:PLAN", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Promises create social expectations",
+        "narration": "A promise is not simply a stronger plan. It is spoken to someone and signals that the speaker is taking responsibility for a future action. Research shows that even young children can treat promises as obligations and protest when a partner breaks one. That social force is why adults should use the word carefully. Pressuring a child to say I promise does not remove practical barriers or prove that the child fully understands the commitment.",
+        "on_screen": ["Commitment to another person", "Listener may rely on it", "Avoid pressured promises"],
+        "icon": "promise-obligation",
+        "source_ids": ["CAMBRIDGE:PROMISE", "PMID:28285043", "ASHA:SOCIAL-COMMUNICATION-DISORDER"]
+      },
+      {
+        "heading": "Outcome does not reveal the original meaning",
+        "narration": "Suppose two children forget their homework. One had planned to bring it. The other had promised a teacher to bring it. The same failed outcome does not erase the difference in what each child communicated earlier. Promise understanding involves intention and the listener's perspective, not only whether the action eventually happened. Ask what was said, what the speaker understood, and whether someone relied on it before judging the failure.",
+        "on_screen": ["Same outcome, different speech act", "Consider original intention", "Consider the listener's perspective"],
+        "icon": "outcome-and-intention",
+        "source_ids": ["PMID:18649495", "PMID:24127895", "ASHA:SOCIAL-COMMUNICATION-DISORDER"]
+      },
+      {
+        "heading": "Their grammar overlaps",
+        "narration": "Both verbs can take to plus a base verb: plan to call and promise to call. Both change with subject and tense: she plans, he promises, they planned, we promised. Promise can also take a listener and a clause: She promised me that she would call. Plan more often names an intended method or arrangement: She planned how and when to call. The shared infinitive pattern can hide the difference in social function.",
+        "on_screen": ["Both use to plus verb", "Promise can name a listener", "Plan can name a method"],
+        "icon": "shared-grammar",
+        "source_ids": ["CAMBRIDGE:PLAN", "CAMBRIDGE:PROMISE-GRAMMAR", "CAMBRIDGE:PROMISE", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Why children confuse them",
+        "narration": "Both phrases concern a future action, and adults often use promise loosely when they really mean try, plan, or remember. Children must track the speaker's intention, the listener's expectations, word strength, and whether a commitment was voluntary. Studies show developmental change across the preschool years in understanding promise strength and sincerity. Confusion can reflect growing vocabulary and perspective-taking, not a character flaw.",
+        "on_screen": ["Both concern future action", "Promise strength develops", "Perspective-taking matters"],
+        "icon": "developing-promise-understanding",
+        "source_ids": ["PMID:18649495", "PMID:24127895", "PMID:28285043", "ASHA:SOCIAL-COMMUNICATION-DISORDER"]
+      },
+      {
+        "heading": "Teach a commitment check",
+        "narration": "Use four questions: What is the action? Who heard it? Did the speaker clearly commit? What could interfere? Sort examples into plan, promise, prediction, and wish. Then practise honest alternatives such as, I plan to, I will try to, I cannot promise yet, or I need help to do that. In health care, asking a child to promise medication adherence is less useful than building a realistic plan with reminders, access, caregiver support, and follow-up.",
+        "on_screen": ["Name the action and listener", "Check for clear commitment", "Build support around the plan"],
+        "icon": "commitment-check",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE-DISORDERS", "ASHA:SOCIAL-COMMUNICATION-DISORDER", "PMID:28285043", "CAMBRIDGE:PLAN"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, plan to expresses an intended course of action, while promise to communicates a commitment that another person may rely on. Number two, neither a changed plan nor a broken promise proves dishonesty by itself, so examine the original words, understanding, circumstances, and repair. Number three, teach the contrast with listener, commitment, and barrier questions, and never force promise language when realistic planning is needed. Seek speech-language support when persistent difficulty with commitments, abstract meanings, or listener perspective disrupts learning, relationships, health communication, or safe choices.",
+        "on_screen": ["Intention versus commitment", "Examine context before judging", "Teach listener and barriers"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:PLAN", "CAMBRIDGE:PROMISE", "ASHA:SOCIAL-COMMUNICATION-DISORDER", "PMID:18649495", "PMID:28285043"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses promise to and agree to, including the difference between making a future commitment and accepting a request, proposal, or shared decision. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Plan to describes intended action, while promise to creates a stronger interpersonal commitment. This episode separates planning, listener reliance, voluntary commitment, failed outcomes, repair, and practical support.",
+    "thumbnail_text": "PLAN OR PROMISE?"
+  }
+}
