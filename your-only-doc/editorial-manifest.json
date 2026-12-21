@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-20T09:23:37Z",
-  "next_episode_number": 131,
+  "updated_at": "2026-12-21T09:39:36Z",
+  "next_episode_number": 132,
   "next_planned_topic": {
-    "id": "child-confuses-plan-to-and-promise-to",
-    "title": "Why a Child Confuses Plan To and Promise To",
-    "reason": "The evergreen sequence resumes after the timely Nipah interruption, separating a proposed course of action from a commitment made to another person."
+    "id": "child-confuses-promise-to-and-agree-to",
+    "title": "Why a Child Confuses Promise To and Agree To",
+    "reason": "It follows commitment by separating a future assurance from accepting a request, proposal, or shared decision."
   },
   "packets": [
     {
@@ -861,6 +861,13 @@
       "topic_id": "december-2026-nipah-telangana-health-guidance",
       "title": "E130: Nipah in Telangana: What People Need to Know",
       "file": "episodes/E130-december-2026-nipah-telangana-health-guidance.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 131,
+      "topic_id": "child-confuses-plan-to-and-promise-to",
+      "title": "E131: Why a Child Confuses Plan To and Promise To",
+      "file": "episodes/E131-child-confuses-plan-to-and-promise-to.json",
       "status": "ready"
     }
   ],
