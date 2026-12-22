@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-22",
+    "episode_number": 132,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-promise-to-and-agree-to",
+  "topic": {
+    "id": "child-confuses-promise-to-and-agree-to",
+    "title": "Why a Child Confuses Promise To and Agree To",
+    "audience_question": "Why does a child confuse making a future commitment with accepting a request, proposal, or shared decision, and how can adults teach the difference clearly?",
+    "pubmed_query": "children promises agreements commitments peer decisions social communication language development",
+    "icon_keywords": ["promise-to", "agree-to", "commitment"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:PROMISE-GRAMMAR",
+      "title": "Promise",
+      "abstract": "Cambridge Grammar explains that a promise is something a speaker says they will definitely do and documents promise with a to-infinitive or a clause.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/promise",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:AGREE",
+      "title": "Agree",
+      "abstract": "Cambridge defines agree as sharing an opinion, deciding something together, or accepting a suggestion or idea, with patterns including agree to do, agree with, and agree on.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/agree",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:AGREE-GRAMMAR",
+      "title": "Word Choice: Accept or Agree?",
+      "abstract": "Cambridge Grammar explains that agree to do something means saying that one will do what another person asks.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/agree",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE-DISORDERS",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes difficulties that can affect vocabulary, subtle meanings, listener awareness, pragmatics, clarification, and communication repair, and outlines relevant interventions.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION-COMPONENTS",
+      "title": "Components of Social Communication",
+      "abstract": "ASHA identifies promises, requests, responses, and other speech acts as pragmatic functions shaped by communicative intention, context, and effects on the listener.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/components-of-social-communication/",
+      "doi": null
+    },
+    {
+      "id": "PMID:28285043",
+      "title": "Young Children Mostly Keep, and Expect Others to Keep, Their Promises",
+      "abstract": "Three studies found that children aged three and five treated promises as creating social obligations and expected partners to keep them in prosocial interactions.",
+      "journal": "Journal of Experimental Child Psychology",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28285043/",
+      "doi": null
+    },
+    {
+      "id": "PMID:38039948",
+      "title": "From What I Want to Do to What We Decided to Do: 5-Year-Olds, but Not 3-Year-Olds, Honor Their Agreements With Peers",
+      "abstract": "An experimental study found developmental change between ages three and five in honoring explicit peer agreements that conflicted with personal preferences.",
+      "journal": "Child Development",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38039948/",
+      "doi": null
+    },
+    {
+      "id": "AAP:PEDIATRIC-INFORMED-CONSENT",
+      "title": "Informed Consent in Decision-Making in Pediatric Practice",
+      "abstract": "The American Academy of Pediatrics describes informed parental permission and childhood assent as active processes that increasingly include the developing child's views in health decisions.",
+      "journal": "Pediatrics",
+      "year": "2016",
+      "url": "https://publications.aap.org/pediatrics/article/138/2/e20161484/52482/Informed-Consent-in-Decision-Making-in-Pediatric",
+      "doi": "10.1542/peds.2016-1484"
+    }
+  ],
+  "episode": {
+    "title": "E132: Why a Child Confuses Promise To and Agree To",
+    "hook": "A parent asks, Will you put your tablet away after this game? The child says, Okay, I agree. Later, the game ends and the tablet stays on. The parent says, You broke your promise. But agreement and promise are related without being identical. Agreement accepts a request or shared decision. A promise deliberately gives someone assurance about a future action. Teaching that difference can replace a character accusation with a clearer conversation about words, choice, and follow-through.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Promise to means giving someone a definite assurance about what you will do. Agree to means accepting a request, proposal, condition, or shared course of action. Agreement can create a commitment, but the word promise adds a more explicit assurance that another person may rely on. Ask what was proposed, whether the child freely accepted it, what action follows, and whether anyone explicitly made a promise.",
+        "on_screen": ["Promise: explicit future assurance", "Agree: accept a proposal", "Do not silently upgrade the words"],
+        "icon": "promise-agree-summary",
+        "source_ids": ["CAMBRIDGE:PROMISE-GRAMMAR", "CAMBRIDGE:AGREE", "CAMBRIDGE:AGREE-GRAMMAR"]
+      },
+      {
+        "heading": "They are different speech acts",
+        "narration": "Now, let us go deeper. Language does more than describe facts. It can request, refuse, accept, and promise. I promise to help is initiated by the speaker as an assurance. I agree to help usually responds to a request or proposal. The future action may be identical, yet the conversational path differs. One highlights assurance. The other highlights acceptance. Children must track both the words and what each person was doing with them.",
+        "on_screen": ["Same action, different function", "Promise gives assurance", "Agreement responds to a proposal"],
+        "icon": "different-speech-acts",
+        "source_ids": ["ASHA:SOCIAL-COMMUNICATION-COMPONENTS", "CAMBRIDGE:PROMISE-GRAMMAR", "CAMBRIDGE:AGREE-GRAMMAR"]
+      },
+      {
+        "heading": "A promise spotlights assurance",
+        "narration": "A promise communicates that the speaker will do something and invites another person to count on it. That is why a broken promise can feel like more than an unfinished task. Research shows that young children can treat promises as social obligations and expect partners to keep them. Still, repeating the phrase I promise under pressure does not prove full understanding, willingness, or ability to complete the action.",
+        "on_screen": ["Listener may rely on it", "Promises carry social weight", "Pressure is not understanding"],
+        "icon": "promise-assurance",
+        "source_ids": ["CAMBRIDGE:PROMISE-GRAMMAR", "PMID:28285043", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS"]
+      },
+      {
+        "heading": "Agreement spotlights acceptance",
+        "narration": "Agreement starts with something to accept: a request, suggestion, rule, offer, or shared decision. Can we take turns? Yes, I agree. The child accepts the arrangement. Agreement can also concern an opinion: I agree that the story was funny. Not every agreement is a promise, because sharing an opinion does not assure a future action. Ask, What exactly did the child say yes to?",
+        "on_screen": ["A proposal comes first", "Acceptance may concern action or opinion", "Name what was accepted"],
+        "icon": "agreement-acceptance",
+        "source_ids": ["CAMBRIDGE:AGREE", "CAMBRIDGE:AGREE-GRAMMAR", "PMID:38039948"]
+      },
+      {
+        "heading": "Agreement can create a real commitment",
+        "narration": "The distinction does not mean agreements are weak or meaningless. When people explicitly decide together, each person may have a responsibility to honor that decision. A study found that five-year-olds, more than three-year-olds, followed an explicit peer agreement even when it conflicted with their personal preference. The developing skill is understanding that what we decided together can guide what I do next, even without the word promise.",
+        "on_screen": ["Shared decisions matter", "Commitment understanding develops", "Promise is not the only obligation"],
+        "icon": "shared-agreement",
+        "source_ids": ["PMID:38039948", "PMID:28285043", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS"]
+      },
+      {
+        "heading": "Their grammar gives clues",
+        "narration": "Both can use to plus a base verb: promise to call and agree to call. Agree changes meaning with its partner. Agree with a person or opinion means share a view. Agree on a plan means reach the same decision. Agree to a condition means accept it. Promise can name the person receiving the assurance: She promised me that she would call. Teach the whole phrase, not the verb alone.",
+        "on_screen": ["Both can use to plus verb", "Agree with, on, or to", "Promise can name the listener"],
+        "icon": "grammar-clues",
+        "source_ids": ["CAMBRIDGE:AGREE", "CAMBRIDGE:AGREE-GRAMMAR", "CAMBRIDGE:PROMISE-GRAMMAR", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Why children confuse them",
+        "narration": "Both expressions can lead to the same future behavior, and adults often use them interchangeably. A child must identify the proposal, the speaker's intention, the listener's expectation, and whether the decision was voluntary. These are vocabulary, perspective-taking, and pragmatic language demands. Developmental differences in honoring promises and agreements show why confusion should not automatically be labeled defiance or dishonesty.",
+        "on_screen": ["Meaning depends on context", "Perspective-taking matters", "Confusion is not a character flaw"],
+        "icon": "developing-social-language",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE-DISORDERS", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS", "PMID:28285043", "PMID:38039948"]
+      },
+      {
+        "heading": "Teach proposal, choice, and commitment",
+        "narration": "Draw three boxes: proposal, acceptance, and commitment. Role-play, Will you feed the cat? I agree to feed the cat. Then add, I promise to feed the cat before six. Ask what changed. Practise honest alternatives: I disagree, I need help, I can try, or I cannot promise. In health care, a child's simple yes is not automatically informed consent. Pediatric guidance treats assent and parental permission as active processes involving developmentally appropriate information, understanding, and meaningful participation.",
+        "on_screen": ["Proposal, acceptance, commitment", "Practise honest alternatives", "A simple yes is not informed consent"],
+        "icon": "teach-the-map",
+        "source_ids": ["ASHA:SPOKEN-LANGUAGE-DISORDERS", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS", "AAP:PEDIATRIC-INFORMED-CONSENT"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, promise to gives explicit assurance about a future action, while agree to accepts a request, proposal, condition, or shared decision. Number two, an agreement can create a genuine commitment, but adults should not silently rename every agreement as a promise. Number three, teach the contrast by naming the proposal, the choice, the action, and the listener's expectation. Seek speech-language support when persistent difficulty understanding requests, commitments, subtle meanings, or listener perspectives disrupts learning, relationships, health communication, or safe choices.",
+        "on_screen": ["Assurance versus acceptance", "Agreements still matter", "Teach the conversational steps"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:PROMISE-GRAMMAR", "CAMBRIDGE:AGREE-GRAMMAR", "ASHA:SPOKEN-LANGUAGE-DISORDERS", "PMID:28285043", "PMID:38039948"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses agree to and consent to, including the difference between everyday acceptance and informed, voluntary authorization in health, safety, and other consequential decisions. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Promise to gives a future assurance, while agree to accepts a request, proposal, condition, or shared decision. This episode separates the speech acts, grammar, developmental demands, teaching strategies, and pediatric assent safeguards.",
+    "thumbnail_text": "PROMISE OR AGREE?"
+  }
+}
