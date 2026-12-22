@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-21T09:39:36Z",
-  "next_episode_number": 132,
+  "updated_at": "2026-12-22T08:56:48Z",
+  "next_episode_number": 133,
   "next_planned_topic": {
-    "id": "child-confuses-promise-to-and-agree-to",
-    "title": "Why a Child Confuses Promise To and Agree To",
-    "reason": "It follows commitment by separating a future assurance from accepting a request, proposal, or shared decision."
+    "id": "child-confuses-agree-to-and-consent-to",
+    "title": "Why a Child Confuses Agree To and Consent To",
+    "reason": "It follows acceptance by separating everyday agreement from informed, voluntary authorization in health, safety, and other consequential decisions."
   },
   "packets": [
     {
@@ -868,6 +868,13 @@
       "topic_id": "child-confuses-plan-to-and-promise-to",
       "title": "E131: Why a Child Confuses Plan To and Promise To",
       "file": "episodes/E131-child-confuses-plan-to-and-promise-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 132,
+      "topic_id": "child-confuses-promise-to-and-agree-to",
+      "title": "E132: Why a Child Confuses Promise To and Agree To",
+      "file": "episodes/E132-child-confuses-promise-to-and-agree-to.json",
       "status": "ready"
     }
   ],
