@@ -1,0 +1,168 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-23",
+    "episode_number": 133,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-agree-to-and-consent-to",
+  "topic": {
+    "id": "child-confuses-agree-to-and-consent-to",
+    "title": "Why a Child Confuses Agree To and Consent To",
+    "audience_question": "Why does a child confuse accepting a suggestion or shared plan with giving informed and voluntary authorization, and how can adults teach the difference safely?",
+    "pubmed_query": "children assent informed consent agreement understanding voluntariness communication development",
+    "icon_keywords": ["agree-to", "consent-to", "assent"],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:AGREE",
+      "title": "Agree",
+      "abstract": "Cambridge defines agree as sharing an opinion, deciding something together, or accepting a suggestion or idea, with patterns including agree to do, agree with, and agree on.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/agree",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:CONSENT-TO",
+      "title": "Consent to Something or Doing Something",
+      "abstract": "Cambridge defines consent to something or doing something as agreeing to it, while examples place the term in formal decisions involving searches, tests, interviews, and data.",
+      "journal": "Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/consent-to",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SPOKEN-LANGUAGE-DISORDERS",
+      "title": "Spoken Language Disorders",
+      "abstract": "ASHA describes difficulties that can affect vocabulary, subtle meanings, listener awareness, pragmatics, clarification, and communication repair, and outlines relevant interventions.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION-COMPONENTS",
+      "title": "Components of Social Communication",
+      "abstract": "ASHA describes speech acts and communicative intentions as pragmatic functions whose meaning depends on context and their effect on a listener.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "2026",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/components-of-social-communication/",
+      "doi": null
+    },
+    {
+      "id": "AAP:PEDIATRIC-INFORMED-CONSENT",
+      "title": "Informed Consent in Decision-Making in Pediatric Practice",
+      "abstract": "The American Academy of Pediatrics explains that parents or surrogates usually provide informed permission for pediatric care while children provide assent when appropriate through a developmentally responsive process.",
+      "journal": "Pediatrics",
+      "year": "2016",
+      "url": "https://publications.aap.org/pediatrics/article/138/2/e20161484/52512/Informed-Consent-in-Decision-Making-in-Pediatric",
+      "doi": "10.1542/peds.2016-1484"
+    },
+    {
+      "id": "HHS:CHILD-ASSENT-FAQ",
+      "title": "Research With Children FAQs",
+      "abstract": "HHS defines child assent in research as affirmative agreement, not mere failure to object, and directs attention to age, maturity, psychological state, and understandable information.",
+      "journal": "US Department of Health and Human Services, Office for Human Research Protections",
+      "year": "2026",
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/children-research/index.html",
+      "doi": null
+    },
+    {
+      "id": "HHS:SUBPART-D",
+      "title": "Additional Protections for Children Involved as Subjects in Research",
+      "abstract": "Federal research regulations require appropriate provisions for child assent and parental or guardian permission, subject to defined criteria and exceptions.",
+      "journal": "US Department of Health and Human Services, Office for Human Research Protections",
+      "year": "2026",
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/common-rule-subpart-d/index.html",
+      "doi": null
+    },
+    {
+      "id": "PMID:24058304",
+      "title": "Parental Permission and Child Assent in Research on Children",
+      "abstract": "This ethics analysis describes information sharing, comprehension, and voluntariness as developmentally adapted components of child assent and parental permission.",
+      "journal": "Pediatrics",
+      "year": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24058304/",
+      "doi": "10.1542/peds.2013-2122"
+    }
+  ],
+  "episode": {
+    "title": "E133: Why a Child Confuses Agree To and Consent To",
+    "hook": "A nurse asks a child, Is it okay if I check your arm? The child quietly says yes while looking at a parent. Later, an adult says, You consented. But did the child understand what would happen, feel free to respond, and have the authority to make that decision? Agree and consent overlap in everyday speech, yet consent carries extra weight when bodies, health care, privacy, research, or personal boundaries are involved.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Agree to means accepting a suggestion, request, condition, or shared plan. Consent to means giving permission or authorization, often in a context where the decision affects a person's body, rights, information, or participation. Meaningful consent is more than saying yes. It requires understandable information, sufficient decision-making ability or authority, and a voluntary choice. For children, distinguish the child's assent from the parent or guardian's permission when the law and clinical situation require it.",
+        "on_screen": ["Agree: accept a proposal", "Consent: informed voluntary authorization", "Child assent is not adult consent"],
+        "icon": "agree-consent-summary",
+        "source_ids": ["CAMBRIDGE:AGREE", "CAMBRIDGE:CONSENT-TO", "AAP:PEDIATRIC-INFORMED-CONSENT", "HHS:CHILD-ASSENT-FAQ"]
+      },
+      {
+        "heading": "The words overlap but are not interchangeable",
+        "narration": "Now, let us go deeper. I agree to play after lunch accepts a plan. I consent to a medical examination authorizes another person to do something involving me. Dictionaries may define consent through agreement, which explains the confusion. Context supplies the difference. Consent is usually more formal and asks whether the person has been informed, understands enough, has a genuine choice, and is the appropriate decision-maker.",
+        "on_screen": ["Both can express yes", "Context changes the weight", "Consent asks more questions"],
+        "icon": "overlap-and-context",
+        "source_ids": ["CAMBRIDGE:AGREE", "CAMBRIDGE:CONSENT-TO", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS"]
+      },
+      {
+        "heading": "Agreement accepts a proposal",
+        "narration": "Agreement can be simple and ordinary. Two children agree to share markers. A family agrees on dinner. A student agrees with an opinion. The verb changes meaning with its pattern: agree to an action, agree on a decision, or agree with a person or idea. Some agreements create real commitments, but the word alone does not prove that every consequence was explained or understood.",
+        "on_screen": ["Agree to an action", "Agree on a decision", "Agree with a person or idea"],
+        "icon": "agreement-patterns",
+        "source_ids": ["CAMBRIDGE:AGREE", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Consent authorizes something consequential",
+        "narration": "Consent commonly appears when another person seeks permission to examine, touch, treat, record, share data, conduct a search, or include someone in research. The exact legal rules vary by place and situation, so a vocabulary lesson cannot determine legal validity. The practical lesson is that consent should be specific. Saying yes to a conversation does not automatically authorize a photograph, procedure, or disclosure of private information.",
+        "on_screen": ["Permission for a specific act", "Legal rules vary", "One yes does not cover everything"],
+        "icon": "specific-authorization",
+        "source_ids": ["CAMBRIDGE:CONSENT-TO", "AAP:PEDIATRIC-INFORMED-CONSENT", "HHS:SUBPART-D"]
+      },
+      {
+        "heading": "Informed consent is a process",
+        "narration": "In health care and research, informed consent is not merely a signature or a polite yes. The person needs relevant information in an understandable form, including what is proposed and important benefits, risks, and alternatives. They need capacity and authority for the decision, and freedom from inappropriate pressure. Questions and teach-back can reveal misunderstanding. Consent may also need to be revisited when the plan changes.",
+        "on_screen": ["Information and understanding", "Capacity and authority", "Voluntary choice"],
+        "icon": "informed-consent-process",
+        "source_ids": ["AAP:PEDIATRIC-INFORMED-CONSENT", "HHS:CHILD-ASSENT-FAQ", "PMID:24058304"]
+      },
+      {
+        "heading": "Children usually assent while adults give permission",
+        "narration": "Most children cannot independently provide adult informed consent for routine medical care or research, although exceptions depend on age, circumstance, and local law. Pediatric practice generally seeks informed permission from a parent or surrogate and the child's assent when appropriate. Assent means a developmentally informed, affirmative willingness to participate. Silence, freezing, or simply not resisting should not automatically be treated as agreement.",
+        "on_screen": ["Parent or surrogate permission", "Child assent when appropriate", "Silence is not affirmative agreement"],
+        "icon": "permission-and-assent",
+        "source_ids": ["AAP:PEDIATRIC-INFORMED-CONSENT", "HHS:CHILD-ASSENT-FAQ", "HHS:SUBPART-D", "PMID:24058304"]
+      },
+      {
+        "heading": "Why children confuse the terms",
+        "narration": "Both words can follow to and both can sound like saying yes. Adults also use consent casually when they mean agreement, and agree when a more careful permission process is needed. Children must judge context, authority, future consequences, hidden pressure, and how much information matters. These are vocabulary, pragmatic language, perspective-taking, and reasoning demands, not a simple test of obedience.",
+        "on_screen": ["Both can sound like yes", "Adults blur the terms", "Context and power matter"],
+        "icon": "why-confusion-happens",
+        "source_ids": ["CAMBRIDGE:AGREE", "CAMBRIDGE:CONSENT-TO", "ASHA:SPOKEN-LANGUAGE-DISORDERS", "ASHA:SOCIAL-COMMUNICATION-COMPONENTS"]
+      },
+      {
+        "heading": "Teach a four-question safety check",
+        "narration": "Ask four questions: What is being proposed? What information is needed? Who has authority to decide? Is the choice voluntary? Sort examples into agreement, permission, assent, and informed consent. Practise phrases such as, I need more information, I do not understand, Is this optional, and I want a trusted adult. For necessary care, do not pretend a child controls a choice that is not available. Explain honestly, seek cooperation, reduce fear, and offer meaningful choices about how care happens.",
+        "on_screen": ["Proposal, information, authority, choice", "Practise clarification phrases", "Never offer a false choice"],
+        "icon": "four-question-check",
+        "source_ids": ["AAP:PEDIATRIC-INFORMED-CONSENT", "HHS:CHILD-ASSENT-FAQ", "PMID:24058304", "ASHA:SPOKEN-LANGUAGE-DISORDERS"]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, agree to accepts a proposal, while consent to gives permission or authorization in a specific context. Number two, meaningful consent requires information, understanding, appropriate capacity or authority, and voluntariness, not merely a spoken yes or signature. Number three, for children, separate parental permission from developmentally appropriate assent and never treat silence or fear as affirmative agreement. Seek professional support when language, developmental, emotional, or decision-making difficulties prevent a child from understanding important choices or communicating questions and preferences.",
+        "on_screen": ["Acceptance versus authorization", "Consent is a process", "Respect permission, assent, and dissent"],
+        "icon": "three-takeaways",
+        "source_ids": ["CAMBRIDGE:AGREE", "CAMBRIDGE:CONSENT-TO", "AAP:PEDIATRIC-INFORMED-CONSENT", "HHS:CHILD-ASSENT-FAQ", "PMID:24058304"]
+      }
+    ],
+    "closing": "On the next episode, we will explain why a child confuses consent to and allow to, including the difference between authorizing something involving yourself and giving another person permission to act. Follow the Your Only Doc podcast for clear, evidence based explanations. Stay curious and stay safe.",
+    "description": "Agree to accepts a proposal, while consent to gives informed and voluntary authorization in a specific context. This episode separates everyday agreement, informed consent, parental permission, child assent, and practical safety language.",
+    "thumbnail_text": "AGREE OR CONSENT?"
+  }
+}
