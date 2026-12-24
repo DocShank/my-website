@@ -1,0 +1,213 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-24",
+    "episode_number": 134,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-consent-to-and-allow-to",
+  "topic": {
+    "id": "child-confuses-consent-to-and-allow-to",
+    "title": "Why a Child Confuses Consent To and Allow To",
+    "audience_question": "How can a child tell the difference between someone allowing an action and someone consenting to it?",
+    "pubmed_query": "pediatric clinical assent parental permission child communication comprehension",
+    "icon_keywords": [
+      "permission",
+      "assent",
+      "child-communication"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CAMBRIDGE:CONSENT",
+      "title": "Consent",
+      "abstract": "The dictionary describes consent as a formal way to express agreement or permission.",
+      "journal": "Cambridge Dictionary",
+      "year": "n.d.",
+      "url": "https://dictionary.cambridge.org/dictionary/english/consent",
+      "doi": null
+    },
+    {
+      "id": "CAMBRIDGE:ALLOW",
+      "title": "Allow, Permit or Let?",
+      "abstract": "This grammar reference explains the verb patterns for granting permission and notes that allow can also mean making an action possible.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "n.d.",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/let-allow-or-permit",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION",
+      "title": "Components of Social Communication",
+      "abstract": "The practice portal describes how word meanings, conversational intent, context, and power relationships influence communication.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "n.d.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/components-of-social-communication/",
+      "doi": null
+    },
+    {
+      "id": "AAP:INFORMED-CONSENT",
+      "title": "Informed Consent in Decision-Making in Pediatric Practice",
+      "abstract": "This August 2016 policy statement, reaffirmed in January 2023, outlines informed consent, parental permission, developmentally appropriate assent, and honest communication when a child is not being offered a choice about care.",
+      "journal": "Pediatrics",
+      "year": "2016",
+      "url": "https://publications.aap.org/pediatrics/article/138/2/e20161484/52512/Informed-Consent-in-Decision-Making-in",
+      "doi": "10.1542/peds.2016-1484"
+    },
+    {
+      "id": "PMID:22338805",
+      "title": "Practical Approaches to Seeking Assent From Children",
+      "abstract": "This small qualitative study describes using child-friendly activities, including a storyboard, to explain participation and seek assent in pediatric research.",
+      "journal": "Nurse Researcher",
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22338805/",
+      "doi": "10.7748/nr2012.01.19.2.23.c8905"
+    }
+  ],
+  "episode": {
+    "title": "E134: Why a Child Confuses Consent To and Allow To",
+    "hook": "The parent says, \"You can check her arm.\" The child pulls her sleeve down and asks, \"Wait, what are you doing?\" Those two responses don't cancel each other out. One adult gave permission. The child still has a question about what's about to happen to her. If you've ever heard a child say, \"But you said it was allowed,\" you've heard why these words are worth slowing down for.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Allow usually tells you who lets someone do something. Consent tells you who gives permission for something to happen. The words can overlap, but hearing that an activity is allowed doesn't tell you whether the person involved understood it or freely chose it. In pediatric care, a parent or guardian often gives permission for the plan, while the clinician explains it to the child and seeks the child's assent when appropriate.",
+        "on_screen": [
+          "Who allows the action?",
+          "Who gives permission?",
+          "Whose willingness matters?"
+        ],
+        "icon": "permission-summary",
+        "source_ids": [
+          "CAMBRIDGE:CONSENT",
+          "CAMBRIDGE:ALLOW",
+          "AAP:INFORMED-CONSENT"
+        ]
+      },
+      {
+        "heading": "The same situation, two points of view",
+        "narration": "Now, let us go deeper. Imagine that a teacher allows students to take photos during a class project. One student still doesn't want to be in a picture. The teacher's rule answers whether students may use the camera. It doesn't answer whether that classmate wants to be photographed. For a child, it's easier to hear the difference when you name both decisions: the teacher lets you use the camera, and you still need to ask your classmate.",
+        "on_screen": [
+          "A rule permits camera use",
+          "A classmate can decline",
+          "Name both decisions"
+        ],
+        "icon": "two-decisions",
+        "source_ids": [
+          "CAMBRIDGE:CONSENT",
+          "CAMBRIDGE:ALLOW",
+          "ASHA:SOCIAL-COMMUNICATION"
+        ]
+      },
+      {
+        "heading": "Listen for who does the action",
+        "narration": "Try these two sentences out loud. The teacher allowed me to take a picture. I consented to being in a picture. In the first one, the teacher grants permission and I take the picture. In the second, I give permission and someone else takes it. Allow isn't always about a person saying yes. A ramp allows someone to enter a building. It makes entry possible; the ramp isn't giving permission.",
+        "on_screen": [
+          "Allow someone to do something",
+          "Consent to being photographed",
+          "Allow can mean make possible"
+        ],
+        "icon": "who-does-what",
+        "source_ids": [
+          "CAMBRIDGE:CONSENT",
+          "CAMBRIDGE:ALLOW"
+        ]
+      },
+      {
+        "heading": "An adult's okay is not the child's answer",
+        "narration": "Back at the clinic, a parent might give permission for a nonurgent blood draw. The child may still be thinking, Will it hurt? Will you tell me before you start? A clinician can explain what the test is for, what the child will feel, and what choices actually exist. For informed permission, the adult making the decision needs to understand the benefits, risks, and alternatives. Assent is the child's own expression of willingness, after an explanation suited to what they can understand. Holding out an arm doesn't by itself tell you what the child understood or wanted.",
+        "on_screen": [
+          "Explain what will happen",
+          "Ask what the child thinks",
+          "Cooperation does not prove understanding"
+        ],
+        "icon": "clinical-assent",
+        "source_ids": [
+          "AAP:INFORMED-CONSENT",
+          "ASHA:SOCIAL-COMMUNICATION"
+        ]
+      },
+      {
+        "heading": "Check understanding without testing the child",
+        "narration": "Instead of asking, Do you understand, try, Can you tell me what you think is going to happen next? Make it clear that you're checking your explanation, not grading their answer. A drawing or simple sequence of pictures can give a child something to point to. A small study used storyboards when seeking children's assent for research. That doesn't make a storyboard a test of capacity. It's one way to help a conversation along.",
+        "on_screen": [
+          "Ask for the child's version",
+          "Use pictures if helpful",
+          "No quiz or pass mark"
+        ],
+        "icon": "check-understanding",
+        "source_ids": [
+          "AAP:INFORMED-CONSENT",
+          "PMID:22338805",
+          "ASHA:SOCIAL-COMMUNICATION"
+        ]
+      },
+      {
+        "heading": "Be honest about what is optional",
+        "narration": "If something really is optional, say so before asking. If the team determines care can't safely wait and the child isn't being offered a choice about whether it happens, don't imply otherwise. Explain what's needed, take the child's worry seriously, and offer choices you can actually honor. That might mean asking whether they'd like to look away or have a parent beside them. If they object, pause to hear why when it's safe to do so.",
+        "on_screen": [
+          "Say what is optional",
+          "Offer only real choices",
+          "Listen to objections"
+        ],
+        "icon": "real-choices",
+        "source_ids": [
+          "AAP:INFORMED-CONSENT"
+        ]
+      },
+      {
+        "heading": "Why the words can get mixed up",
+        "narration": "Both sentences can sound like someone saying okay, especially when a child is used to adults setting the rules. The tricky part is following who is speaking, who is doing the action, and who is affected. Try changing just one part of a familiar situation. You can take photos at the picnic. You can ask whether someone wants to be in one. Which decision is yours, and which belongs to someone else?",
+        "on_screen": [
+          "Who speaks?",
+          "Who acts?",
+          "Who is affected?"
+        ],
+        "icon": "follow-the-roles",
+        "source_ids": [
+          "ASHA:SOCIAL-COMMUNICATION",
+          "CAMBRIDGE:CONSENT",
+          "CAMBRIDGE:ALLOW"
+        ]
+      },
+      {
+        "heading": "Give children words they can use",
+        "narration": "Before a visit, practice three short replies: What will happen? Do I have a choice? Can I have a minute? At the visit, give the child time to answer before answering for them. A hesitant response is a reason to find out what's unclear or frightening. If the child has trouble putting a question into words, offer another way to communicate, such as pointing to a picture or showing you what they want explained.",
+        "on_screen": [
+          "Ask what happens next",
+          "Ask whether it is optional",
+          "Give the child time"
+        ],
+        "icon": "permission-language-practice",
+        "source_ids": [
+          "ASHA:SOCIAL-COMMUNICATION",
+          "AAP:INFORMED-CONSENT",
+          "PMID:22338805"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, allow often means letting someone act or making an action possible. Number two, a rule or another person's permission doesn't tell you whether the person affected understands and wants to take part. Number three, in pediatric care, explain what's happening, seek the child's assent when appropriate, and be honest about which choices are available.",
+        "on_screen": [
+          "Permission can come from different people",
+          "Check understanding and willingness",
+          "Offer real choices"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "CAMBRIDGE:CONSENT",
+          "CAMBRIDGE:ALLOW",
+          "AAP:INFORMED-CONSENT"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses Being Allowed and Being Required. We'll look at how a child can hear \"you can\" as \"you have to,\" and what adults can say when there really is a choice.",
+    "description": "Everyday permission and pediatric assent explained through a classroom photo and a clinic visit.",
+    "thumbnail_text": "ALLOWED OR CONSENTED?"
+  }
+}
