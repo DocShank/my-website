@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-23T09:39:44Z",
-  "next_episode_number": 134,
+  "updated_at": "2026-12-24T09:26:50Z",
+  "next_episode_number": 135,
   "next_planned_topic": {
-    "id": "child-confuses-consent-to-and-allow-to",
-    "title": "Why a Child Confuses Consent To and Allow To",
-    "reason": "It follows authorization by separating permission involving one's own body, rights, or participation from granting another person permission to act."
+    "id": "child-confuses-being-allowed-and-being-required",
+    "title": "Why a Child Confuses Being Allowed and Being Required",
+    "reason": "It follows permission by distinguishing a genuine option from an obligation and showing adults how to make the difference clear."
   },
   "packets": [
     {
@@ -882,6 +882,13 @@
       "topic_id": "child-confuses-agree-to-and-consent-to",
       "title": "E133: Why a Child Confuses Agree To and Consent To",
       "file": "episodes/E133-child-confuses-agree-to-and-consent-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 134,
+      "topic_id": "child-confuses-consent-to-and-allow-to",
+      "title": "E134: Why a Child Confuses Consent To and Allow To",
+      "file": "episodes/E134-child-confuses-consent-to-and-allow-to.json",
       "status": "ready"
     }
   ],
