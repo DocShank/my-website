@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-24T09:26:50Z",
-  "next_episode_number": 135,
+  "updated_at": "2026-12-25T09:48:08Z",
+  "next_episode_number": 136,
   "next_planned_topic": {
-    "id": "child-confuses-being-allowed-and-being-required",
-    "title": "Why a Child Confuses Being Allowed and Being Required",
-    "reason": "It follows permission by distinguishing a genuine option from an obligation and showing adults how to make the difference clear."
+    "id": "child-confuses-rule-with-request",
+    "title": "Why a Child Confuses a Rule With a Request",
+    "reason": "It follows permission and requirements by distinguishing a standing expectation from a request made in the moment."
   },
   "packets": [
     {
@@ -889,6 +889,13 @@
       "topic_id": "child-confuses-consent-to-and-allow-to",
       "title": "E134: Why a Child Confuses Consent To and Allow To",
       "file": "episodes/E134-child-confuses-consent-to-and-allow-to.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 135,
+      "topic_id": "child-confuses-being-allowed-and-being-required",
+      "title": "E135: Why a Child Confuses Being Allowed and Being Required",
+      "file": "episodes/E135-child-confuses-being-allowed-and-being-required.json",
       "status": "ready"
     }
   ],
