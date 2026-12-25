@@ -1,0 +1,213 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-25",
+    "episode_number": 135,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-being-allowed-and-being-required",
+  "topic": {
+    "id": "child-confuses-being-allowed-and-being-required",
+    "title": "Why a Child Confuses Being Allowed and Being Required",
+    "audience_question": "How can a child tell whether an adult is offering a choice or stating a requirement?",
+    "pubmed_query": "pediatric assent clinical participation child communication teach-back",
+    "icon_keywords": [
+      "permission",
+      "requirements",
+      "choices"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "AAP:PEDIATRIC-ASSENT",
+      "title": "Informed Consent in Decision-Making in Pediatric Practice",
+      "abstract": "AAP guidance describes parental permission, child assent when appropriate, and being honest with a child when care is not optional. Published August 2016 and reaffirmed January 2023.",
+      "journal": "Pediatrics",
+      "year": "2016",
+      "url": "https://publications.aap.org/pediatrics/article/138/2/e20161484/52512/Informed-Consent-in-Decision-Making-in",
+      "doi": "10.1542/peds.2016-1484"
+    },
+    {
+      "id": "CAMBRIDGE:CAN",
+      "title": "Can",
+      "abstract": "The grammar reference distinguishes permission from ability and illustrates uses of can.",
+      "journal": "Cambridge Dictionary English Grammar Today",
+      "year": "n.d.",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/can",
+      "doi": null
+    },
+    {
+      "id": "ASHA:PRAGMATICS",
+      "title": "Components of Social Communication",
+      "abstract": "ASHA describes how speech acts, conversational intent, and power relationships shape communication.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "n.d.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/components-of-social-communication/",
+      "doi": null
+    },
+    {
+      "id": "PMID:39167729",
+      "title": "Pediatric Assent in Clinical Practice: A Critical Scoping Review",
+      "abstract": "This review of 29 articles found variation in how clinical assent is understood across treatments, developmental stages, and settings.",
+      "journal": "AJOB Empirical Bioethics",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39167729/",
+      "doi": "10.1080/23294515.2024.2388517"
+    },
+    {
+      "id": "AHRQ:TEACH-BACK",
+      "title": "Tool: Teach-Back",
+      "abstract": "AHRQ recommends asking people to explain essential information in their own words to check how clearly it was communicated.",
+      "journal": "Agency for Healthcare Research and Quality",
+      "year": "2023",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E135: Why a Child Confuses Being Allowed and Being Required",
+    "hook": "At the doctor's office, someone says, \"You can take your jacket off now.\" The child keeps it on. When the adult asks again, the child says, \"I thought you meant I could, not that I had to.\" That's an understandable reading. It also gives the adult a chance to explain something more useful: whether the jacket needs to come off for the exam, and what the child still gets to decide.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Being allowed means you may do something, but you don't have to. Being required means it isn't optional in that situation. Adults sometimes use the same gentle tone for both. If the difference matters, say it plainly: this part is your choice, this part needs to happen, and here's why. Then ask the child what they think they get to decide.",
+        "on_screen": [
+          "Allowed: you may",
+          "Required: not optional",
+          "Say which part is a choice"
+        ],
+        "icon": "permission-versus-duty",
+        "source_ids": [
+          "CAMBRIDGE:CAN",
+          "ASHA:PRAGMATICS",
+          "AAP:PEDIATRIC-ASSENT",
+          "AHRQ:TEACH-BACK"
+        ]
+      },
+      {
+        "heading": "Why the same words can sound different",
+        "narration": "Now, let us go deeper. Think about the phrase, \"You can put your shoes on now.\" From one adult, that's permission to get ready early. From another, it means it's time to leave. The child has to interpret the tone, the situation, and what usually happens next. If a child guesses wrong, start by checking what the instruction sounded like to them. The problem may be the wording, not the child's willingness to listen.",
+        "on_screen": [
+          "Same words",
+          "Different intent",
+          "Check the interpretation"
+        ],
+        "icon": "context-clues",
+        "source_ids": [
+          "ASHA:PRAGMATICS",
+          "CAMBRIDGE:CAN"
+        ]
+      },
+      {
+        "heading": "Make the difference audible",
+        "narration": "Try three versions of the same school example. \"You may use a ruler, but you can also draw freehand.\" That's permission. \"Use a ruler for this exercise; we're practicing measurement.\" That's a requirement for this task. \"A ruler might make the line easier to draw.\" That's advice. The first sentence spells out both options. The second tells the child what the exercise expects. The third leaves a recommendation without making it a rule.",
+        "on_screen": [
+          "Permission",
+          "Requirement",
+          "Advice"
+        ],
+        "icon": "three-meanings",
+        "source_ids": [
+          "ASHA:PRAGMATICS",
+          "CAMBRIDGE:CAN"
+        ]
+      },
+      {
+        "heading": "Separate the care plan from the choices",
+        "narration": "Now picture a clinic visit after a fall. A clinician explains why they need to examine a sore arm. If the exam is part of the agreed care plan and isn't being presented as optional, the clinician can say that directly. There's still room to ask what worries the child and to offer choices that are safe for that exam. Maybe the child can sit next to a caregiver or ask the clinician to explain before each step.",
+        "on_screen": [
+          "Explain the care plan",
+          "Ask about worries",
+          "Offer feasible choices"
+        ],
+        "icon": "clinic-choices",
+        "source_ids": [
+          "AAP:PEDIATRIC-ASSENT",
+          "PMID:39167729"
+        ]
+      },
+      {
+        "heading": "A child can participate without deciding everything",
+        "narration": "In pediatric care, a parent or guardian often gives informed permission, and the clinician seeks the child's assent when appropriate. Assent is the child's own expression of willingness after an explanation they can understand. It isn't the same as simply following instructions. If a child objects, take that seriously: ask what's bothering them and consider whether you can pause or change the approach. What can be deferred depends on the situation.",
+        "on_screen": [
+          "Permission and assent differ",
+          "Listen to objections",
+          "Consider whether you can pause"
+        ],
+        "icon": "child-participation",
+        "source_ids": [
+          "AAP:PEDIATRIC-ASSENT",
+          "PMID:39167729"
+        ]
+      },
+      {
+        "heading": "Don't hide a requirement inside a question",
+        "narration": "When the action isn't optional, asking, \"Do you want me to do it?\" can make no sound like an available answer. If the answer won't change the plan, explain instead: \"I need to check your arm to see where it hurts. I'll tell you before I touch it.\" Then ask something the child can answer honestly, such as, \"What would make this easier for you?\" Don't offer a choice you can't honor.",
+        "on_screen": [
+          "Explain what needs to happen",
+          "Invite questions",
+          "Only offer real choices"
+        ],
+        "icon": "plain-expectations",
+        "source_ids": [
+          "AAP:PEDIATRIC-ASSENT",
+          "ASHA:PRAGMATICS"
+        ]
+      },
+      {
+        "heading": "Check what the child heard",
+        "narration": "A quick way to check is to say, \"I want to make sure I explained that well. Which part do you get to choose?\" If the child repeats your exact words but still seems unsure, ask what they think would happen if they said no. If they describe a different plan, clarify and ask again. The point is to check your explanation, not to grade their answer or test whether they'll obey.",
+        "on_screen": [
+          "Ask in their own words",
+          "Clarify misunderstandings",
+          "Check your explanation"
+        ],
+        "icon": "teach-back",
+        "source_ids": [
+          "AHRQ:TEACH-BACK",
+          "ASHA:PRAGMATICS"
+        ]
+      },
+      {
+        "heading": "Try it before a stressful moment",
+        "narration": "At home, use something low stakes. \"You can wear either pair of socks. You do need shoes before we go outside.\" Then switch roles and let the child explain a rule and an option to you. If they ask, \"Do I have to?\" answer that question first. Even when the answer is yes, you can leave room for a follow-up question or a choice about how to get started.",
+        "on_screen": [
+          "Practice with small decisions",
+          "Answer directly",
+          "Leave room for questions"
+        ],
+        "icon": "home-practice",
+        "source_ids": [
+          "ASHA:PRAGMATICS",
+          "CAMBRIDGE:CAN",
+          "AAP:PEDIATRIC-ASSENT"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, being allowed gives you an option; being required means that option isn't yours to decline in that situation. Number two, say what's required and why, then name the choices the child really has. Number three, ask the child what they heard and make room for concerns, even when the plan can't change.",
+        "on_screen": [
+          "An option is not a duty",
+          "State what's required",
+          "Listen and check understanding"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "ASHA:PRAGMATICS",
+          "CAMBRIDGE:CAN",
+          "AAP:PEDIATRIC-ASSENT",
+          "AHRQ:TEACH-BACK"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses a Rule With a Request. We'll look at how to tell a standing expectation from something an adult is asking for right now.",
+    "description": "How to distinguish permission, advice, and requirements at home, at school, and in a pediatric visit.",
+    "thumbnail_text": "CAN I OR MUST I?"
+  }
+}
