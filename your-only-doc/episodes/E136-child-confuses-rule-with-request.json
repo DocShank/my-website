@@ -1,0 +1,200 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-26",
+    "episode_number": 136,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-rule-with-request",
+  "topic": {
+    "id": "child-confuses-rule-with-request",
+    "title": "Why a Child Confuses a Rule With a Request",
+    "audience_question": "How can adults help a child tell a standing rule from a request or an immediate direction?",
+    "pubmed_query": "preschool children conventional rules social norms pragmatics requests pediatric assent",
+    "icon_keywords": [
+      "rules",
+      "requests",
+      "real-choices"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CDC:FAMILY-RULES",
+      "title": "Tips for Creating Rules",
+      "abstract": "CDC guidance for parents of toddlers and preschoolers recommends specific family rules, coordinated expectations across caregivers, and explaining what the child should do.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/parenting-toddlers/structure-rules/rules.html",
+      "doi": null
+    },
+    {
+      "id": "ASHA:SOCIAL-COMMUNICATION",
+      "title": "Components of Social Communication",
+      "abstract": "ASHA describes how speech acts, tone, context, and relationships affect the interpretation of language.",
+      "journal": "American Speech-Language-Hearing Association",
+      "year": "n.d.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/components-of-social-communication/",
+      "doi": null
+    },
+    {
+      "id": "PMID:18473651",
+      "title": "The Sources of Normativity: Young Children's Awareness of the Normative Structure of Games",
+      "abstract": "In two experiments, children aged two and three responded more often to a puppet's action as a mistake when it broke the rules of a game than when the same action occurred in another context.",
+      "journal": "Developmental Psychology",
+      "year": "2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18473651/",
+      "doi": "10.1037/0012-1649.44.3.875"
+    },
+    {
+      "id": "AAP:PEDIATRIC-ASSENT",
+      "title": "Informed Consent in Decision-Making in Pediatric Practice",
+      "abstract": "The August 2016 AAP policy, reaffirmed January 2023, recommends developmentally appropriate involvement and honest disclosure about what is and is not optional.",
+      "journal": "Pediatrics",
+      "year": "2016",
+      "url": "https://publications.aap.org/pediatrics/article/138/2/e20161484/52512/Informed-Consent-in-Decision-Making-in-Pediatric",
+      "doi": "10.1542/peds.2016-1484"
+    }
+  ],
+  "episode": {
+    "title": "E136: Why a Child Confuses a Rule With a Request",
+    "hook": "\"Can you take your shoes off?\" a parent asks at the door. The child says, \"Not right now,\" and walks toward the rug. The parent meant, \"Shoes come off before we walk inside.\" The child heard a question with two possible answers. Before either of them gets upset, there's one thing worth clearing up: was that a favor, a direction, or a reminder about a rule?",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. A rule tells you what people are expected to do in a particular setting or whenever a situation comes up. A request asks someone to do something, often right now. But adults sometimes phrase a required instruction as a polite question. If the child needs to act, say what to do and when. If they actually have a choice, say that too.",
+        "on_screen": [
+          "A rule sets an expectation",
+          "A request asks for action",
+          "Say whether it is optional"
+        ],
+        "icon": "rule-request-summary",
+        "source_ids": [
+          "CDC:FAMILY-RULES",
+          "ASHA:SOCIAL-COMMUNICATION"
+        ]
+      },
+      {
+        "heading": "The same words can do different jobs",
+        "narration": "Now, let us go deeper. \"Can you put your bag on the hook?\" might be a favor from a sibling. At school, the teacher might use those exact words to remind everyone about a classroom rule. To work out what it means, the child has to notice who's speaking, what's happening, and what usually follows. If you're the adult, you already know which meaning you intended. The child only has the clues you gave them.",
+        "on_screen": [
+          "Who is speaking?",
+          "What is happening?",
+          "What normally follows?"
+        ],
+        "icon": "meaning-in-context",
+        "source_ids": [
+          "ASHA:SOCIAL-COMMUNICATION",
+          "CDC:FAMILY-RULES"
+        ]
+      },
+      {
+        "heading": "A rule works better when it has a boundary",
+        "narration": "\"Be responsible\" leaves quite a bit for a child to figure out. \"After dinner, put your cup by the sink\" names when the rule applies and what to do. If a rule is different at a grandparent's house or in the classroom, point that out instead of expecting the child to transfer it automatically. It can also help when the adults who share care agree on which rules they'll use in the same setting.",
+        "on_screen": [
+          "Name when it applies",
+          "Describe the action",
+          "Coordinate with caregivers"
+        ],
+        "icon": "clear-boundaries",
+        "source_ids": [
+          "CDC:FAMILY-RULES",
+          "ASHA:SOCIAL-COMMUNICATION"
+        ]
+      },
+      {
+        "heading": "Children notice when the setting changes",
+        "narration": "In one set of experiments, researchers showed two and three year olds how to play a game. Later, a puppet did something that counted as a mistake in the game. Children were more likely to correct the puppet or react to the mistake in the game than when the same action wasn't a mistake. That doesn't tell us how every child will respond at home. It does illustrate that the same act can mean different things in different settings.",
+        "on_screen": [
+          "Same action, different setting",
+          "Games have their own rules",
+          "Explain what changes"
+        ],
+        "icon": "game-rules",
+        "source_ids": [
+          "PMID:18473651"
+        ]
+      },
+      {
+        "heading": "Some requests are favors and some are directions",
+        "narration": "Back at home, \"Could you bring me my book if you're heading upstairs?\" leaves room to decline. \"Please set the glass down before you climb\" is a direction about what needs to happen now. Neither has to be said harshly. The important distinction is whether no is a real answer. If the child asks, \"Do I have to?\" answer that first. Don't make them guess from how politely the question was asked.",
+        "on_screen": [
+          "A favor can be declined",
+          "A direction can be calm",
+          "Answer directly"
+        ],
+        "icon": "favor-or-direction",
+        "source_ids": [
+          "ASHA:SOCIAL-COMMUNICATION",
+          "CDC:FAMILY-RULES"
+        ]
+      },
+      {
+        "heading": "Make clinic choices real",
+        "narration": "A child at a clinic might hear, \"Would you like me to check your breathing?\" If an exam is needed and the agreed care plan doesn't give the child a choice about whether it happens, explain that honestly. Say what the stethoscope does and what it might feel like. If either position works, offer a choice between sitting up on the exam table and sitting beside a caregiver. Give the child time to ask questions or say what worries them.",
+        "on_screen": [
+          "Explain the exam",
+          "Offer a choice you can honor",
+          "Listen to worries"
+        ],
+        "icon": "clinic-choices",
+        "source_ids": [
+          "AAP:PEDIATRIC-ASSENT",
+          "ASHA:SOCIAL-COMMUNICATION"
+        ]
+      },
+      {
+        "heading": "Ask what the child thought you meant",
+        "narration": "If the child didn't act, try, \"Did that sound like I was asking a favor, or telling you what needed to happen?\" Their answer can tell you how your words landed. It doesn't tell you everything about why they didn't act. They might also need help getting started or a reminder of where something goes. Give a clear next step and a moment to respond.",
+        "on_screen": [
+          "Check what they heard",
+          "Look for practical barriers",
+          "Give one clear next step"
+        ],
+        "icon": "clarify-the-message",
+        "source_ids": [
+          "ASHA:SOCIAL-COMMUNICATION",
+          "CDC:FAMILY-RULES"
+        ]
+      },
+      {
+        "heading": "Practice with an ordinary example",
+        "narration": "Try sorting short examples together when nobody is upset. \"We walk inside the library\" is a rule for that setting. \"Could you help me carry these books?\" can be a favor. Then switch places and let the child make up examples for you. If you both hear a phrase differently, see if you can rewrite it so someone new to the situation would know what to do.",
+        "on_screen": [
+          "Use a familiar setting",
+          "Switch roles",
+          "Rewrite unclear examples"
+        ],
+        "icon": "practice-together",
+        "source_ids": [
+          "ASHA:SOCIAL-COMMUNICATION",
+          "CDC:FAMILY-RULES",
+          "PMID:18473651"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, a rule sets an expectation for a situation; a request asks someone to act. Number two, don't rely on tone to tell a child which actions are required. Name the action and when it needs to happen. Number three, make choices genuine and be honest when the child can choose how, but not whether, to do something.",
+        "on_screen": [
+          "Name the expectation",
+          "State the next step",
+          "Offer genuine choices"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "CDC:FAMILY-RULES",
+          "ASHA:SOCIAL-COMMUNICATION",
+          "AAP:PEDIATRIC-ASSENT"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses a Reminder With a Warning. We'll hear how a simple prompt can sound like something bad is about to happen, and how to make the difference clear.",
+    "description": "Why a polite question can sound optional, and how to communicate standing rules, immediate directions, and genuine choices at home and in clinic.",
+    "thumbnail_text": "RULE OR REQUEST?"
+  }
+}
