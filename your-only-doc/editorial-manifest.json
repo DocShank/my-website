@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-25T09:48:08Z",
-  "next_episode_number": 136,
+  "updated_at": "2026-12-26T09:14:29Z",
+  "next_episode_number": 137,
   "next_planned_topic": {
-    "id": "child-confuses-rule-with-request",
-    "title": "Why a Child Confuses a Rule With a Request",
-    "reason": "It follows permission and requirements by distinguishing a standing expectation from a request made in the moment."
+    "id": "child-confuses-reminder-with-warning",
+    "title": "Why a Child Confuses a Reminder With a Warning",
+    "reason": "It follows rules and requests by separating a prompt to remember from a message about a possible consequence or danger."
   },
   "packets": [
     {
@@ -896,6 +896,13 @@
       "topic_id": "child-confuses-being-allowed-and-being-required",
       "title": "E135: Why a Child Confuses Being Allowed and Being Required",
       "file": "episodes/E135-child-confuses-being-allowed-and-being-required.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 136,
+      "topic_id": "child-confuses-rule-with-request",
+      "title": "E136: Why a Child Confuses a Rule With a Request",
+      "file": "episodes/E136-child-confuses-rule-with-request.json",
       "status": "ready"
     }
   ],
