@@ -1,0 +1,202 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-27",
+    "episode_number": 137,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-reminder-with-warning",
+  "topic": {
+    "id": "child-confuses-reminder-with-warning",
+    "title": "Why a Child Confuses a Reminder With a Warning",
+    "audience_question": "How can a caregiver make a reminder sound different from a warning that needs action?",
+    "pubmed_query": "pediatric discharge instructions return precautions communication teach-back child caregivers",
+    "icon_keywords": [
+      "reminder",
+      "warning",
+      "return-precautions"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "CDC:CLEAR-DIRECTIONS",
+      "title": "Tips for Giving Directions",
+      "abstract": "CDC guidance updated April 30, 2026 recommends specific directions that fit the child's age, with clear language about what to do.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/parenting-toddlers/communication/giving-directions.html",
+      "doi": null
+    },
+    {
+      "id": "AAP:EFFECTIVE-DISCIPLINE",
+      "title": "Effective Discipline to Raise Healthy Children",
+      "abstract": "The AAP policy published December 2018 and reaffirmed June 2024 recommends positive discipline and advises against verbal abuse, including threatening or shaming a child.",
+      "journal": "Pediatrics",
+      "year": "2018",
+      "url": "https://publications.aap.org/pediatrics/article/142/6/e20183112/37382/Effective-Discipline-to-Raise-Healthy-Children",
+      "doi": "10.1542/peds.2018-3112"
+    },
+    {
+      "id": "AHRQ:TEACH-BACK",
+      "title": "Tool: Teach-Back",
+      "abstract": "AHRQ guidance reviewed May 2023 recommends asking patients or caregivers to explain key information in their own words to check the clarity of the explanation.",
+      "journal": "Agency for Healthcare Research and Quality",
+      "year": "2023",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html",
+      "doi": null
+    },
+    {
+      "id": "PMID:27902672",
+      "title": "Essential Content for Discharge Instructions in Pediatric Emergency Care: A Delphi Study",
+      "abstract": "In this expert consensus study published in May 2018, many of the agreed essentials across six pediatric emergency presentations concerned when caregivers should return.",
+      "journal": "Pediatric Emergency Care",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27902672/",
+      "doi": "10.1097/PEC.0000000000000986"
+    }
+  ],
+  "episode": {
+    "title": "E137: Why a Child Confuses a Reminder With a Warning",
+    "hook": "A child reaches for a tray, and a parent says, \"Remember, that's hot.\" The child hears \"remember\" the way they heard it five minutes ago, when someone told them not to forget their lunch. But this time the adult needs them to pull their hand back. The same word can carry two different jobs. If the difference matters, the child shouldn't have to work it out halfway to the tray.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. A reminder brings a task or plan back to mind. A warning tells you about a risk and, when possible, what to do about it. One sentence can do both. If the message is a reminder, name the next step. If it's a warning, name the danger and give an action. Don't make the child guess how serious it is from the volume of your voice.",
+        "on_screen": [
+          "Reminder: bring a plan to mind",
+          "Warning: name the risk",
+          "Say what to do"
+        ],
+        "icon": "reminder-warning-summary",
+        "source_ids": [
+          "CDC:CLEAR-DIRECTIONS",
+          "AAP:EFFECTIVE-DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "Listen to what the message is doing",
+        "narration": "Now, let us go deeper. Imagine a child packing for school. \"Your water bottle is by the door\" brings an unfinished task back to mind. At the curb, \"Stop at the edge. A car is coming\" points to a risk and gives an immediate instruction. Both adults might sound hurried. The difference isn't the tone alone. It's whether the listener is being helped to remember, being told about danger, or both.",
+        "on_screen": [
+          "Routine prompt",
+          "Immediate risk",
+          "Tone is not enough"
+        ],
+        "icon": "message-purpose",
+        "source_ids": [
+          "CDC:CLEAR-DIRECTIONS",
+          "AAP:EFFECTIVE-DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "When one sentence does both",
+        "narration": "Take the kitchen example. \"Remember, the tray just came out of the oven. Leave it on the counter.\" The word remember makes it sound like a prompt, but the heat is still a real hazard. Say what's hot and what to do. When there's immediate danger, move the child away or secure the hazard first. Save the longer explanation for when everyone is safe enough to listen.",
+        "on_screen": [
+          "Name what is hot",
+          "Give a specific action",
+          "Explain after the danger passes"
+        ],
+        "icon": "two-jobs",
+        "source_ids": [
+          "CDC:CLEAR-DIRECTIONS"
+        ]
+      },
+      {
+        "heading": "Keep the warning about the hazard",
+        "narration": "It's easy to say, \"You'll be sorry,\" especially when you're tired and have already asked twice. But that doesn't tell the child what might happen or what to do. Try, \"The floor is wet. Walk around the puddle.\" A warning can be firm without making the child feel small. If you're only reminding them to bring their library book, there's no need to make the message sound like an emergency.",
+        "on_screen": [
+          "Avoid vague threats",
+          "Describe the hazard",
+          "Match tone to the situation"
+        ],
+        "icon": "plain-safety-language",
+        "source_ids": [
+          "AAP:EFFECTIVE-DISCIPLINE",
+          "CDC:CLEAR-DIRECTIONS"
+        ]
+      },
+      {
+        "heading": "Separate home care from reasons to get help",
+        "narration": "Picture a family leaving the emergency department. The written plan has routine steps for home and a separate list of changes that need medical attention. Those lists have different jobs. A study that gathered agreement among pediatric emergency care experts found that many of the instructions they considered essential were about when to return. Ask the care team to point out what to do as planned, when to call, and when to seek urgent help.",
+        "on_screen": [
+          "Routine home care",
+          "Reasons to call",
+          "Reasons to seek urgent help"
+        ],
+        "icon": "discharge-instructions",
+        "source_ids": [
+          "PMID:27902672",
+          "AHRQ:TEACH-BACK"
+        ]
+      },
+      {
+        "heading": "Ask for the plan in their own words",
+        "narration": "Before leaving, a clinician can say, \"I want to make sure I explained this clearly. What will you do when you get home? What change would make you call us?\" That's teach-back. It checks the explanation, not the family's intelligence. If the answer is unclear, explain again in simpler words. Include the child in a way that fits their age, while making sure the adult responsible for care understands the plan.",
+        "on_screen": [
+          "Explain, then check",
+          "Use the family's own words",
+          "Clarify any missing steps"
+        ],
+        "icon": "teach-back",
+        "source_ids": [
+          "AHRQ:TEACH-BACK",
+          "CDC:CLEAR-DIRECTIONS",
+          "PMID:27902672"
+        ]
+      },
+      {
+        "heading": "Give the child a job they can do",
+        "narration": "A child doesn't need to memorize the whole discharge sheet. They can practice one useful line, like, \"Something feels different. Can you come look?\" For the grown-up, the job is different: notice what changed and use the instructions the care team gave you. At home, you can use the same idea with smaller tasks. Point to the backpack for a reminder. Name the hazard if you're giving a warning.",
+        "on_screen": [
+          "Give the child one clear action",
+          "Adults manage the care plan",
+          "Use specific words"
+        ],
+        "icon": "age-appropriate-action",
+        "source_ids": [
+          "AHRQ:TEACH-BACK",
+          "PMID:27902672",
+          "CDC:CLEAR-DIRECTIONS"
+        ]
+      },
+      {
+        "heading": "Repair a message that landed badly",
+        "narration": "If a child stops and looks worried after a routine prompt, try, \"That sounded sharper than I meant. Nothing is wrong. I was just reminding you where your shoes are.\" If there is a risk, be just as clear about that. \"The pan is hot. Stay by me.\" Making the distinction out loud gives the child information they couldn't get by reading your face or trying to guess your mood.",
+        "on_screen": [
+          "Say what you meant",
+          "Keep real warnings clear",
+          "Do not rely on facial cues"
+        ],
+        "icon": "repair-the-message",
+        "source_ids": [
+          "CDC:CLEAR-DIRECTIONS",
+          "AAP:EFFECTIVE-DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, reminders help a child remember a plan; warnings point to a risk. Number two, when there's a hazard, name it and give a specific action without threatening or shaming the child. Number three, in health care, separate routine steps from reasons to get help and check that the caregiver can explain both.",
+        "on_screen": [
+          "Say whether it is a reminder",
+          "Pair risk with action",
+          "Check the caregiver's understanding"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "CDC:CLEAR-DIRECTIONS",
+          "AAP:EFFECTIVE-DISCIPLINE",
+          "AHRQ:TEACH-BACK",
+          "PMID:27902672"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses a Warning With a Threat. We'll look at what makes a safety warning useful and how to keep it from sounding like a threat.",
+    "description": "How to distinguish reminders from warnings at home and separate routine care from return precautions after a pediatric visit.",
+    "thumbnail_text": "REMINDER OR WARNING?"
+  }
+}
