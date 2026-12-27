@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-26T09:14:29Z",
-  "next_episode_number": 137,
+  "updated_at": "2026-12-27T09:10:12Z",
+  "next_episode_number": 138,
   "next_planned_topic": {
-    "id": "child-confuses-reminder-with-warning",
-    "title": "Why a Child Confuses a Reminder With a Warning",
-    "reason": "It follows rules and requests by separating a prompt to remember from a message about a possible consequence or danger."
+    "id": "child-confuses-warning-with-threat",
+    "title": "Why a Child Confuses a Warning With a Threat",
+    "reason": "It follows reminders and warnings by distinguishing information about a hazard from language used to intimidate or coerce."
   },
   "packets": [
     {
@@ -903,6 +903,13 @@
       "topic_id": "child-confuses-rule-with-request",
       "title": "E136: Why a Child Confuses a Rule With a Request",
       "file": "episodes/E136-child-confuses-rule-with-request.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 137,
+      "topic_id": "child-confuses-reminder-with-warning",
+      "title": "E137: Why a Child Confuses a Reminder With a Warning",
+      "file": "episodes/E137-child-confuses-reminder-with-warning.json",
       "status": "ready"
     }
   ],
