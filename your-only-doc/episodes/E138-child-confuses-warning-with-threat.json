@@ -1,0 +1,200 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-28",
+    "episode_number": 138,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-warning-with-threat",
+  "topic": {
+    "id": "child-confuses-warning-with-threat",
+    "title": "Why a Child Confuses a Warning With a Threat",
+    "audience_question": "How can adults warn a child about real danger without making the adult sound like the danger?",
+    "pubmed_query": "child harsh verbal discipline positive parenting injury prevention pediatric vaccination communication",
+    "icon_keywords": [
+      "safety-warning",
+      "clear-directions",
+      "clinic-comfort"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "AAP:DISCIPLINE",
+      "title": "Effective Discipline to Raise Healthy Children",
+      "abstract": "AAP policy published in December 2018 and reaffirmed June 2024 recommends positive discipline and avoiding threatening, insulting, humiliating, and shaming children.",
+      "journal": "Pediatrics",
+      "year": "2018",
+      "url": "https://publications.aap.org/pediatrics/article/142/6/e20183112/37382/Effective-Discipline-to-Raise-Healthy-Children",
+      "doi": "10.1542/peds.2018-3112"
+    },
+    {
+      "id": "CDC:DIRECTIONS",
+      "title": "Tips for Giving Directions",
+      "abstract": "CDC guidance dated April 30, 2026 recommends clear, specific, age-appropriate directions for toddlers and preschoolers.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/parenting-toddlers/communication/giving-directions.html",
+      "doi": null
+    },
+    {
+      "id": "CDC:SHOT-SUPPORT",
+      "title": "Make Shots Less Stressful for Your Child",
+      "abstract": "CDC guidance dated August 9, 2024 recommends a calm and honest explanation of what a child may feel during a shot and practical comfort strategies.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2024",
+      "url": "https://www.cdc.gov/vaccines-children/before-during-after-shots/less-stress.html",
+      "doi": null
+    },
+    {
+      "id": "PMID:24001259",
+      "title": "Longitudinal Links Between Fathers' and Mothers' Harsh Verbal Discipline and Adolescents' Conduct Problems and Depressive Symptoms",
+      "abstract": "A longitudinal observational study found links between harsh verbal discipline at age thirteen and increases in conduct problems and depressive symptoms by age fourteen. The study did not establish causation.",
+      "journal": "Child Development",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24001259/",
+      "doi": "10.1111/cdev.12143"
+    }
+  ],
+  "episode": {
+    "title": "E138: Why a Child Confuses a Warning With a Threat",
+    "hook": "A child runs ahead at the playground. One adult shouts, \"Stop. The swing is coming.\" Another says, \"If you do that again, you'll be sorry.\" Both voices might bring the child to a halt. But only the first tells them what they need to notice. That difference matters the next time the child meets the same danger and you're not standing right beside them.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. A safety warning tells a child what might hurt them and what to do next. An intimidating threat uses the prospect of harm, shame, or fear to make them comply. Both messages can sound serious. An urgent voice isn't automatically a threat, and a quiet voice doesn't make one harmless. When you need to set a limit, describe what you'll do to keep everyone safe.",
+        "on_screen": [
+          "Name the hazard",
+          "Give the next action",
+          "Set a limit without intimidation"
+        ],
+        "icon": "warning-summary",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "CDC:DIRECTIONS"
+        ]
+      },
+      {
+        "heading": "Listen for where the danger comes from",
+        "narration": "Now, let us go deeper. A child hears, \"Back up. The swing could hit you.\" The danger is the moving swing, and stepping back helps. Now compare that with, \"Back up or I'll make you sorry.\" The danger in that sentence is what the adult might do. A child doesn't need a vocabulary lesson in that moment. They need the adult to make the space safe and give a direction they can follow.",
+        "on_screen": [
+          "Identify the danger",
+          "State an action",
+          "Make the space safe"
+        ],
+        "icon": "source-of-danger",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "CDC:DIRECTIONS"
+        ]
+      },
+      {
+        "heading": "A protective limit is not the same as a threat",
+        "narration": "Suppose a child throws a wooden block. You can say, \"Blocks can hurt people. I'm putting them away for now.\" Then put them away calmly. The limit is related to the risk and tells the child what to expect. Compare that with promising to embarrass them in front of friends. One response stops the unsafe activity. The other adds fear without teaching what the child can do differently next time.",
+        "on_screen": [
+          "Tie the limit to the risk",
+          "Explain what will happen",
+          "Avoid humiliation"
+        ],
+        "icon": "protective-limit",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "CDC:DIRECTIONS"
+        ]
+      },
+      {
+        "heading": "Why a child may hear danger in either message",
+        "narration": "Sometimes adults use the same serious voice for a hazard, a direction, and a reprimand. \"Watch out\" may mean there's a step, a dog, or simply that you're frustrated. Make the message easier to interpret by saying what you see and naming one action. \"There's a step down. Hold my hand.\" Once the child is safe, ask what they heard. Their answer may show you which part of the message was missing.",
+        "on_screen": [
+          "Avoid vague cues",
+          "Give one clear action",
+          "Check what they heard"
+        ],
+        "icon": "make-it-specific",
+        "source_ids": [
+          "CDC:DIRECTIONS",
+          "AAP:DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "Prepare a child honestly for a shot",
+        "narration": "In clinic, don't turn a shot into a punishment for crying, and don't promise it won't hurt. If a shot is planned, you can say, \"You might feel a quick pinch. I'll stay with you.\" Ask the nurse what choices are available. A child may be able to look away or focus on a song. The information about the pinch helps the child prepare. It isn't a threat for feeling scared.",
+        "on_screen": [
+          "Describe the likely sensation",
+          "Offer a comfort choice",
+          "Fear is not misbehavior"
+        ],
+        "icon": "clinic-preparation",
+        "source_ids": [
+          "CDC:SHOT-SUPPORT",
+          "AAP:DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "Take patterns seriously without blaming one moment",
+        "narration": "Researchers followed teenagers and their families and found that harsher verbal discipline was linked to later increases in conduct problems and depressive symptoms. That doesn't prove what caused any one teenager's symptoms, and it doesn't mean a parent who shouted to stop a child at the curb has done the same thing. The distinction is worth keeping: a quick shout about traffic and a pattern of insults or intimidation are different experiences.",
+        "on_screen": [
+          "Study found an association",
+          "One urgent shout is different",
+          "Avoid repeated intimidation"
+        ],
+        "icon": "evidence-in-context",
+        "source_ids": [
+          "PMID:24001259",
+          "AAP:DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "Repair it when you get it wrong",
+        "narration": "If you said something frightening out of frustration, own it without asking the child to make you feel better. Try, \"I scared you when I said you'd be sorry. I shouldn't have said that. I needed you to put the block down.\" Then explain the safety rule and show them what they can do instead. If threatening language keeps becoming part of daily life, ask a pediatrician for help with calmer, practical responses.",
+        "on_screen": [
+          "Name what happened",
+          "Restate the safety rule",
+          "Get help with recurring patterns"
+        ],
+        "icon": "repair-and-support",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "CDC:DIRECTIONS"
+        ]
+      },
+      {
+        "heading": "Practice before the next close call",
+        "narration": "Think of a phrase you say a lot, like, \"Be careful.\" Fill in what you actually mean. At the stairs, it might be, \"The steps are wet. Hold the rail.\" Say the action first if there's no time for the explanation. Later, ask your child to make up a warning for you. If they can name the hazard and what to do, you've given them more than a reason to be afraid.",
+        "on_screen": [
+          "Replace vague words",
+          "Lead with action when urgent",
+          "Practice away from danger"
+        ],
+        "icon": "practice-clear-warnings",
+        "source_ids": [
+          "CDC:DIRECTIONS",
+          "AAP:DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, a helpful warning explains a real risk and gives the child a next step. Number two, a firm safety limit can protect a child without humiliating or frightening them into compliance. Number three, be honest about what to expect, especially at the clinic, and take a moment afterward to check what the child understood.",
+        "on_screen": [
+          "Risk plus action",
+          "Firm without humiliation",
+          "Explain and check"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "CDC:DIRECTIONS",
+          "CDC:SHOT-SUPPORT"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses a Consequence With a Punishment. We'll look at how a limit can teach what to do next without turning into payback.",
+    "description": "How to give clear safety warnings, set limits without intimidation, and prepare a child honestly for a shot.",
+    "thumbnail_text": "WARNING OR THREAT?"
+  }
+}
