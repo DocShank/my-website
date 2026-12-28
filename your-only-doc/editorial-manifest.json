@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-27T09:10:12Z",
-  "next_episode_number": 138,
+  "updated_at": "2026-12-28T09:44:15Z",
+  "next_episode_number": 139,
   "next_planned_topic": {
-    "id": "child-confuses-warning-with-threat",
-    "title": "Why a Child Confuses a Warning With a Threat",
-    "reason": "It follows reminders and warnings by distinguishing information about a hazard from language used to intimidate or coerce."
+    "id": "child-confuses-consequence-with-punishment",
+    "title": "Why a Child Confuses a Consequence With a Punishment",
+    "reason": "It follows safety warnings by examining how adults can explain related limits without shame or intimidation."
   },
   "packets": [
     {
@@ -910,6 +910,13 @@
       "topic_id": "child-confuses-reminder-with-warning",
       "title": "E137: Why a Child Confuses a Reminder With a Warning",
       "file": "episodes/E137-child-confuses-reminder-with-warning.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 138,
+      "topic_id": "child-confuses-warning-with-threat",
+      "title": "E138: Why a Child Confuses a Warning With a Threat",
+      "file": "episodes/E138-child-confuses-warning-with-threat.json",
       "status": "ready"
     }
   ],
