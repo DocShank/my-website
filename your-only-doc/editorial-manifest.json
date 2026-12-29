@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-28T09:44:15Z",
-  "next_episode_number": 139,
+  "updated_at": "2026-12-29T09:26:28Z",
+  "next_episode_number": 140,
   "next_planned_topic": {
-    "id": "child-confuses-consequence-with-punishment",
-    "title": "Why a Child Confuses a Consequence With a Punishment",
-    "reason": "It follows safety warnings by examining how adults can explain related limits without shame or intimidation."
+    "id": "child-confuses-apology-with-repair",
+    "title": "Why a Child Confuses an Apology With Making Things Right",
+    "reason": "It follows consequences by distinguishing saying sorry from taking a practical step to repair harm."
   },
   "packets": [
     {
@@ -917,6 +917,13 @@
       "topic_id": "child-confuses-warning-with-threat",
       "title": "E138: Why a Child Confuses a Warning With a Threat",
       "file": "episodes/E138-child-confuses-warning-with-threat.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 139,
+      "topic_id": "child-confuses-consequence-with-punishment",
+      "title": "E139: Why a Child Confuses a Consequence With a Punishment",
+      "file": "episodes/E139-child-confuses-consequence-with-punishment.json",
       "status": "ready"
     }
   ],
