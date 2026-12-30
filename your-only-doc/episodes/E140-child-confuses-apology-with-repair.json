@@ -1,0 +1,215 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2026-12-30",
+    "episode_number": 140,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-apology-with-repair",
+  "topic": {
+    "id": "child-confuses-apology-with-repair",
+    "title": "Why a Child Confuses an Apology With Making Things Right",
+    "audience_question": "How can adults help a child distinguish an apology from taking action to repair harm?",
+    "pubmed_query": "children apology hurt trust repair pediatric positive discipline aggression",
+    "icon_keywords": [
+      "apology",
+      "repair",
+      "child-behavior"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "AAP:DISCIPLINE",
+      "title": "Effective Discipline to Raise Healthy Children",
+      "abstract": "AAP policy published in December 2018 and reaffirmed June 2024 recommends positive discipline and advises against physical punishment and verbal abuse.",
+      "journal": "Pediatrics",
+      "year": "2018",
+      "url": "https://publications.aap.org/pediatrics/article/142/6/e20183112/37382/Effective-Discipline-to-Raise-Healthy-Children",
+      "doi": "10.1542/peds.2018-3112"
+    },
+    {
+      "id": "CDC:SPECIFIC-PRAISE",
+      "title": "Tips for Using Praise and Rewards",
+      "abstract": "CDC guidance dated April 30, 2026 recommends simple, specific praise that tells a child which behavior the adult noticed.",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "url": "https://www.cdc.gov/parenting-toddlers/responding-to-behavior/using-rewards.html",
+      "doi": null
+    },
+    {
+      "id": "PMID:30071381",
+      "title": "Apologies Repair Children's Trust: The Mediating Role of Emotions",
+      "abstract": "In an experimental trust game with nine and eleven year olds, children who received an apology after a transgression showed more trusting behavior than children who received no apology.",
+      "journal": "Journal of Experimental Child Psychology",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30071381/",
+      "doi": "10.1016/j.jecp.2018.05.008"
+    },
+    {
+      "id": "DOI:10.1111/j.1467-9507.2011.00606.x",
+      "title": "He Didn't Want Me to Feel Sad: Children's Reactions to Disappointment and Apology",
+      "abstract": "In a sticker-sharing experiment, children ages four to seven who received an apology reported feeling better than those who did not receive one.",
+      "journal": "Social Development",
+      "year": "2012",
+      "url": "https://eric.ed.gov/?id=EJ961575",
+      "doi": "10.1111/j.1467-9507.2011.00606.x"
+    },
+    {
+      "id": "AAP:AGGRESSIVE-BEHAVIOR",
+      "title": "10 Tips to Prevent Aggressive Behavior in Young Children",
+      "abstract": "AAP family guidance updated October 25, 2023 advises adults to interrupt unsafe fights, teach alternatives to hitting, and consult a pediatrician for concerning or persistent aggression.",
+      "journal": "HealthyChildren.org, American Academy of Pediatrics",
+      "year": "2023",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Aggressive-Behavior.aspx",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E140: Why a Child Confuses an Apology With Making Things Right",
+    "hook": "The block tower hits the floor. One child says, \"Sorry,\" then reaches straight for the blocks again. The other pulls the pieces away. \"I said sorry,\" the first child protests. You can hear the expectation in that sentence: the words were supposed to put everything back the way it was. But an apology can acknowledge that something happened without giving the other child back their tower or their chance to finish it.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. An apology can show that you noticed someone was hurt and wish you'd acted differently. Repair is what you do about it. Sometimes that means returning an item or helping rebuild something. Sometimes it means changing the behavior or giving the other person space. A child can learn both skills, and the person who was hurt doesn't owe them an immediate hug or a fresh start.",
+        "on_screen": [
+          "Name what happened",
+          "Take a helpful action",
+          "Give the other person space"
+        ],
+        "icon": "apology-and-repair",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "PMID:30071381",
+          "DOI:10.1111/j.1467-9507.2011.00606.x"
+        ]
+      },
+      {
+        "heading": "Start with what happened",
+        "narration": "Now, let us go deeper. Before asking for an apology, make sure nobody is still getting hurt. Stop a shove or separate children who are still fighting. Then describe what you saw without giving the child a label: \"You pulled the tower over while your sister was building it.\" That's easier to work with than, \"You're mean.\" It gives everyone a specific event to talk about once the children are ready.",
+        "on_screen": [
+          "Interrupt unsafe behavior",
+          "Describe the action",
+          "Avoid character labels"
+        ],
+        "icon": "safety-first",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "AAP:AGGRESSIVE-BEHAVIOR"
+        ]
+      },
+      {
+        "heading": "Words can help",
+        "narration": "In one study, children ages four to seven expected another child to share stickers. The other child kept them instead. Children who received an apology said they felt better than those who didn't. A different study used a game with tokens and found more trusting behavior after an apology among nine and eleven year olds. Those were specific experiments. They show why saying sorry can matter, not that it fixes every hurt.",
+        "on_screen": [
+          "An apology can matter",
+          "Studies tested specific situations",
+          "No guaranteed reset"
+        ],
+        "icon": "apology-research",
+        "source_ids": [
+          "PMID:30071381",
+          "DOI:10.1111/j.1467-9507.2011.00606.x"
+        ]
+      },
+      {
+        "heading": "Choose a repair that fits",
+        "narration": "In the tower example, ask the child who was affected whether they'd like help rebuilding or would rather keep building alone. If they want space, that can be the repair for now. The child who knocked the tower down can still put the pieces within reach, if that's welcome, or change where they play. The idea isn't to make them perform a good deed. It's to respond to what the other child actually needs.",
+        "on_screen": [
+          "Ask what would help",
+          "Respect a request for space",
+          "Change what happens next"
+        ],
+        "icon": "related-repair",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "PMID:30071381",
+          "DOI:10.1111/j.1467-9507.2011.00606.x"
+        ]
+      },
+      {
+        "heading": "Give children language they can use",
+        "narration": "A child may need a model: \"I knocked it down. I'm sorry. Would you like help putting it back?\" Keep it short. If the child can't find the words yet, let them point to a piece they could bring back or show you what they'd do differently. Notice the specific effort later. \"You asked before touching the tower this time\" tells them more than simply saying, \"Good job.\"",
+        "on_screen": [
+          "Model a short apology",
+          "Show a practical step",
+          "Name the helpful behavior"
+        ],
+        "icon": "model-and-notice",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "CDC:SPECIFIC-PRAISE",
+          "AAP:AGGRESSIVE-BEHAVIOR"
+        ]
+      },
+      {
+        "heading": "Don't ask for instant forgiveness",
+        "narration": "Imagine being the child whose tower fell. You might appreciate the apology and still not want to play together. Adults can say, \"You don't have to answer right now.\" That leaves the apology where it belongs, with the person who offered it, and the choice about what happens next with the person affected. The goal isn't to hear all the right words as quickly as possible. It's to help children notice what their actions do.",
+        "on_screen": [
+          "No forced reply",
+          "No required reunion",
+          "Notice the impact"
+        ],
+        "icon": "room-for-a-response",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "PMID:30071381",
+          "DOI:10.1111/j.1467-9507.2011.00606.x"
+        ]
+      },
+      {
+        "heading": "When the same harm keeps happening",
+        "narration": "An apology isn't a safety plan. If hitting or biting keeps happening, protect the child who's being hurt and look at what happens before the behavior. Is there a struggle over turns, or a situation where the child needs an adult nearby? Contact a pediatrician if aggression persists, causes injuries, or is difficult to manage safely. Describe what happened, where it happened, and what you've already tried.",
+        "on_screen": [
+          "Protect the child being hurt",
+          "Look for patterns",
+          "Ask for help when needed"
+        ],
+        "icon": "persistent-aggression",
+        "source_ids": [
+          "AAP:AGGRESSIVE-BEHAVIOR",
+          "AAP:DISCIPLINE"
+        ]
+      },
+      {
+        "heading": "Adults can show what repair sounds like",
+        "narration": "If you snapped at the wrong child, try, \"I blamed you without asking what happened. I'm sorry. I'll listen first next time.\" Then do it. That final part is the one a child can watch over time. At home, you can keep the difference simple: an apology tells someone you recognize the hurt; repair changes something they can see or feel. Sometimes the change is as small as leaving room for them to finish.",
+        "on_screen": [
+          "Name the mistake",
+          "Say what will change",
+          "Follow through"
+        ],
+        "icon": "adult-example",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "CDC:SPECIFIC-PRAISE",
+          "PMID:30071381"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, an apology can acknowledge hurt, but it doesn't undo what happened. Number two, help the child choose a repair that addresses the actual harm and respects the other person's wishes. Number three, watch what changes afterward. If the behavior is repeated or unsafe, step in and get support instead of relying on another apology.",
+        "on_screen": [
+          "Acknowledge hurt",
+          "Choose a fitting repair",
+          "Act on recurring harm"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "AAP:DISCIPLINE",
+          "AAP:AGGRESSIVE-BEHAVIOR",
+          "PMID:30071381",
+          "DOI:10.1111/j.1467-9507.2011.00606.x"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses Forgiving With Being Friends Again. We'll talk about why a child can accept an apology and still need time or distance.",
+    "description": "How to help children acknowledge harm, offer a fitting repair, and respect the other person's response.",
+    "thumbnail_text": "SORRY OR MAKING IT RIGHT?"
+  }
+}
