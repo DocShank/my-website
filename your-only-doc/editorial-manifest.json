@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-29T09:26:28Z",
-  "next_episode_number": 140,
+  "updated_at": "2026-12-30T09:07:30Z",
+  "next_episode_number": 141,
   "next_planned_topic": {
-    "id": "child-confuses-apology-with-repair",
-    "title": "Why a Child Confuses an Apology With Making Things Right",
-    "reason": "It follows consequences by distinguishing saying sorry from taking a practical step to repair harm."
+    "id": "child-confuses-forgiving-with-being-friends-again",
+    "title": "Why a Child Confuses Forgiving With Being Friends Again",
+    "reason": "It follows apology and repair by distinguishing accepting an apology, restoring trust, and choosing whether to spend time together."
   },
   "packets": [
     {
@@ -924,6 +924,13 @@
       "topic_id": "child-confuses-consequence-with-punishment",
       "title": "E139: Why a Child Confuses a Consequence With a Punishment",
       "file": "episodes/E139-child-confuses-consequence-with-punishment.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 140,
+      "topic_id": "child-confuses-apology-with-repair",
+      "title": "E140: Why a Child Confuses an Apology With Making Things Right",
+      "file": "episodes/E140-child-confuses-apology-with-repair.json",
       "status": "ready"
     }
   ],
