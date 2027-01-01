@@ -1,0 +1,204 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2027-01-01",
+    "episode_number": 141,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-forgiving-with-being-friends-again",
+  "topic": {
+    "id": "child-confuses-forgiving-with-being-friends-again",
+    "title": "Why a Child Confuses Forgiving With Being Friends Again",
+    "audience_question": "How can adults help a child understand that forgiving someone does not require rebuilding a friendship?",
+    "pubmed_query": "child forgiveness apology trust peer bullying pediatric school avoidance",
+    "icon_keywords": [
+      "forgiveness",
+      "trust",
+      "peer-boundaries"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "PMID:31021151",
+      "title": "The Benefits of Forgiving: Young Children Respond Positively to Those Who Forgive",
+      "abstract": "In a preregistered video experiment, five year olds generally evaluated forgiving characters more favorably. Four year olds showed less consistent preferences. The study tested social judgments, not whether children should resume a friendship.",
+      "journal": "Journal of Experimental Psychology: General",
+      "year": "2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31021151/",
+      "doi": "10.1037/xge0000576"
+    },
+    {
+      "id": "PMID:30071381",
+      "title": "Apologies Repair Children's Trust: The Mediating Role of Emotions",
+      "abstract": "Children ages nine and eleven showed more trusting behavior after an apology than without one in an experimental token game. The outcome was not everyday friendship or safety.",
+      "journal": "Journal of Experimental Child Psychology",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30071381/",
+      "doi": "10.1016/j.jecp.2018.05.008"
+    },
+    {
+      "id": "HHS:RESPOND-TO-BULLYING",
+      "title": "Respond to Bullying",
+      "abstract": "Federal guidance reviewed November 17, 2021 prioritizes safety and adult intervention, advises separating children involved, and advises against forcing immediate apologies or reconciliation.",
+      "journal": "StopBullying.gov, U.S. Department of Health and Human Services",
+      "year": "2021",
+      "url": "https://www.stopbullying.gov/prevention/on-the-spot",
+      "doi": null
+    },
+    {
+      "id": "AAP:SCHOOL-AVOIDANCE",
+      "title": "School Avoidance: Tips for Concerned Parents",
+      "abstract": "AAP family guidance updated September 26, 2024 describes possible causes of school avoidance and recommends evaluation for physical illness and collaboration with the child's school when needed.",
+      "journal": "HealthyChildren.org, American Academy of Pediatrics",
+      "year": "2024",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/School-Avoidance.aspx",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E141: Why a Child Confuses Forgiving With Being Friends Again",
+    "hook": "At recess, a child who grabbed the ball says sorry. The teacher turns to the other child and says, \"Good, you two can play together again.\" But the other child holds on to the ball and says, \"I don't want to.\" That's not proof the apology failed. The child may have heard it and still be deciding whether another game would feel okay. Those aren't the same question.",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Hearing an apology, forgiving someone, trusting them again, and choosing to be friends are different decisions. A child can appreciate an apology and still want space. You can help both children understand what needs to change without asking them to shake hands or play together on the spot. When harm keeps happening, adults need to make a safety plan rather than asking for another apology.",
+        "on_screen": [
+          "An apology is one step",
+          "Trust takes evidence",
+          "Adults handle safety"
+        ],
+        "icon": "forgiveness-summary",
+        "source_ids": [
+          "PMID:31021151",
+          "PMID:30071381",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "Separate feelings, trust, and contact",
+        "narration": "Now, let us go deeper. Think about the child at recess. They might feel less angry after hearing an apology. That doesn't mean they trust the other child to stop taking the ball. And even if they eventually trust that the behavior will change, they get to decide whether they want to play together. An adult can say, \"You heard the apology. You don't have to decide anything else right now.\"",
+        "on_screen": [
+          "How do I feel?",
+          "What can I count on?",
+          "Do I want to play together?"
+        ],
+        "icon": "three-decisions",
+        "source_ids": [
+          "PMID:31021151",
+          "PMID:30071381",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "What the studies actually tested",
+        "narration": "In one study, five year olds tended to respond positively to a character who forgave someone in a video. Younger children did not respond as consistently. In another study, children were more willing to trust a partner after an apology in a token game. That tells us something about how children read social cues. Neither study shows that the child at recess should go back to playing with someone who keeps hurting them.",
+        "on_screen": [
+          "Lab findings have limits",
+          "Apologies can matter",
+          "Safety is a separate question"
+        ],
+        "icon": "development-research",
+        "source_ids": [
+          "PMID:31021151",
+          "PMID:30071381",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "Give the child words for right now",
+        "narration": "Some children want to accept an apology but can't find the words for what they want next. Offer a few possibilities: \"Thanks for saying that. I'm not ready to play.\" Or, \"I need a little time.\" They can also ask for an adult to stay nearby. They don't have to say they forgive someone when they're still working out how they feel. Let them answer in their own words, or give them room not to answer.",
+        "on_screen": [
+          "Offer simple language",
+          "Ask for support if needed",
+          "Allow time to respond"
+        ],
+        "icon": "words-for-a-boundary",
+        "source_ids": [
+          "PMID:31021151",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "Look for what changes afterward",
+        "narration": "If both children want to play again and it's safe, start with something manageable. One option is a short game near an adult, with clear rules about taking turns. What matters isn't whether the apology sounded perfect. Does the other child give the ball back when asked? Do they stop when someone says stop? If the same thing happens again, don't blame the child for having trusted them or for wanting to leave.",
+        "on_screen": [
+          "Start small if both children want to",
+          "Notice follow-through",
+          "Respect the choice to leave"
+        ],
+        "icon": "watch-what-changes",
+        "source_ids": [
+          "PMID:30071381",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "When it may be bullying",
+        "narration": "An isolated argument between children who can both speak up is different from a pattern involving a power imbalance. If a child is repeatedly targeted, or fears it will happen again, involve the adults responsible for that setting. Ask what they'll do to prevent more harm and who the child can go to for help. Don't send children off together to sort out a situation that one of them can't safely leave or stop.",
+        "on_screen": [
+          "Look for a pattern",
+          "Tell a responsible adult",
+          "Make a practical safety plan"
+        ],
+        "icon": "respond-to-bullying",
+        "source_ids": [
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "When to bring it up in clinic",
+        "narration": "A child may start asking to stay home or complain of stomachaches on school mornings. Those changes don't prove bullying, and symptoms deserve to be taken seriously rather than assumed to be stress. Tell the pediatric clinician when the symptoms started, when they happen, and what the child has said about school. The clinician can assess for illness and help the family and school work out next steps.",
+        "on_screen": [
+          "Take symptoms seriously",
+          "Describe when they occur",
+          "Coordinate with the school"
+        ],
+        "icon": "pediatric-support",
+        "source_ids": [
+          "AAP:SCHOOL-AVOIDANCE",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "Help both children move forward",
+        "narration": "The child who caused the hurt also needs a next step that doesn't depend on being forgiven today. An adult can say, \"You can return the ball and give them room. Tomorrow you can show that you know how to ask before taking it.\" That gives the child something they can do. It leaves the other child free to decide whether they want another game, a different partner, or a quiet recess.",
+        "on_screen": [
+          "Offer repair without pressure",
+          "Practice a better action",
+          "Leave contact up to the child"
+        ],
+        "icon": "next-step-without-pressure",
+        "source_ids": [
+          "PMID:30071381",
+          "PMID:31021151",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, an apology can help without restoring trust or restarting a friendship. Number two, give children words and time to decide whether they want more contact. Number three, if the harm is repeated or a child feels unsafe, involve a responsible adult and make a safety plan. Another forced apology isn't a substitute for protection.",
+        "on_screen": [
+          "An apology is not a reset",
+          "Respect distance",
+          "Act on repeated harm"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "PMID:30071381",
+          "PMID:31021151",
+          "HHS:RESPOND-TO-BULLYING",
+          "AAP:SCHOOL-AVOIDANCE"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses Being Kind With Saying Yes. We'll look at how children can say no and still treat the other person with respect.",
+    "description": "How to explain the difference between forgiveness, trusting someone again, and choosing renewed contact, with practical guidance for recurring harm.",
+    "thumbnail_text": "FORGIVE OR PLAY AGAIN?"
+  }
+}
