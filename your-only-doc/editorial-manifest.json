@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2026-12-30T09:07:30Z",
-  "next_episode_number": 141,
+  "updated_at": "2027-01-01T09:44:28Z",
+  "next_episode_number": 142,
   "next_planned_topic": {
-    "id": "child-confuses-forgiving-with-being-friends-again",
-    "title": "Why a Child Confuses Forgiving With Being Friends Again",
-    "reason": "It follows apology and repair by distinguishing accepting an apology, restoring trust, and choosing whether to spend time together."
+    "id": "child-confuses-being-kind-with-saying-yes",
+    "title": "Why a Child Confuses Being Kind With Saying Yes",
+    "reason": "It follows reconciliation by showing how children can be considerate while keeping a boundary."
   },
   "packets": [
     {
@@ -931,6 +931,13 @@
       "topic_id": "child-confuses-apology-with-repair",
       "title": "E140: Why a Child Confuses an Apology With Making Things Right",
       "file": "episodes/E140-child-confuses-apology-with-repair.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 141,
+      "topic_id": "child-confuses-forgiving-with-being-friends-again",
+      "title": "E141: Why a Child Confuses Forgiving With Being Friends Again",
+      "file": "episodes/E141-child-confuses-forgiving-with-being-friends-again.json",
       "status": "ready"
     }
   ],
