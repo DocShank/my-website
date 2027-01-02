@@ -1,0 +1,200 @@
+{
+  "schema": 2,
+  "editorial": {
+    "workflow": "chatgpt-reviewed-v20",
+    "reviewed_by": "ChatGPT medical editorial workflow",
+    "reviewed_on": "2027-01-02",
+    "episode_number": 142,
+    "language": "English",
+    "spoken_host_name_allowed": false,
+    "long_dashes_allowed": false,
+    "target_minutes": 10
+  },
+  "topic_id": "child-confuses-being-kind-with-saying-yes",
+  "topic": {
+    "id": "child-confuses-being-kind-with-saying-yes",
+    "title": "Why a Child Confuses Being Kind With Saying Yes",
+    "audience_question": "How can caregivers teach children to decline a request without equating refusal with meanness?",
+    "pubmed_query": "child boundary setting peer influence pediatric body autonomy bullying prevention",
+    "icon_keywords": [
+      "kindness",
+      "boundaries",
+      "peer-pressure"
+    ],
+    "category": "child-development"
+  },
+  "sources": [
+    {
+      "id": "AAP:BODY-BOUNDARIES",
+      "title": "Sexual Behaviors in Young Children: What's Normal, What's Not?",
+      "abstract": "AAP family guidance updated April 17, 2023 recommends not pressuring children to hug or kiss and teaching alternatives that respect their bodily boundaries.",
+      "journal": "HealthyChildren.org, American Academy of Pediatrics",
+      "year": "2023",
+      "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Sexual-Behaviors-Young-Children.aspx",
+      "doi": null
+    },
+    {
+      "id": "PMID:18020830",
+      "title": "Age Differences in Resistance to Peer Influence",
+      "abstract": "A pooled study using self-report measures found that resistance to peer influence increased across ages fourteen to eighteen. The measure did not test whether children could refuse a particular request in real life.",
+      "journal": "Developmental Psychology",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18020830/",
+      "doi": "10.1037/0012-1649.43.6.1531"
+    },
+    {
+      "id": "HHS:RESPOND-TO-BULLYING",
+      "title": "Respond to Bullying",
+      "abstract": "Federal guidance reviewed November 17, 2021 recommends prompt adult intervention, safety checks, and avoiding forced reconciliation on the spot.",
+      "journal": "StopBullying.gov, U.S. Department of Health and Human Services",
+      "year": "2021",
+      "url": "https://www.stopbullying.gov/prevention/on-the-spot",
+      "doi": null
+    },
+    {
+      "id": "HHS:BULLYING-ROLES",
+      "title": "The Roles Kids Play in Bullying",
+      "abstract": "Federal guidance reviewed December 10, 2025 describes the different roles children can take and ways peers and trusted adults can support children affected by bullying.",
+      "journal": "StopBullying.gov, U.S. Department of Health and Human Services",
+      "year": "2025",
+      "url": "https://www.stopbullying.gov/bullying/roles-kids-play",
+      "doi": null
+    }
+  ],
+  "episode": {
+    "title": "E142: Why a Child Confuses Being Kind With Saying Yes",
+    "hook": "At the door, an adult says, \"Give your uncle a hug. Be nice.\" The child smiles, takes half a step back, and looks at their parent. They may be trying to solve a problem the adults just handed them: how do I make you happy without doing something I don't want to do? A parent can take that problem off their shoulders with a simple answer. \"You can say hello without a hug.\"",
+    "sections": [
+      {
+        "heading": "The high yield summary",
+        "narration": "Too busy? Here is your high yield summary. Kindness is how you treat someone. Saying yes is a choice about what you're willing to do. A child can be warm, helpful, and polite without agreeing to every request. Practice a short no when nothing is at stake. Then make sure the child knows who can help if somebody ignores it. Adults have to show that a boundary still counts when it inconveniences them.",
+        "on_screen": [
+          "Kindness is not automatic agreement",
+          "Practice a short no",
+          "Adults must follow through"
+        ],
+        "icon": "kindness-summary",
+        "source_ids": [
+          "AAP:BODY-BOUNDARIES",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "Why no can feel like letting someone down",
+        "narration": "Now, let us go deeper. Imagine a friend says, \"If you're really my friend, you'll give me your turn.\" The child has two things to think about at once: whether they want to give up the turn and whether saying no might cost them the friendship. A useful response is, \"I like playing with you. I'm keeping my turn.\" It separates the relationship from the request. They don't have to solve the friend's disappointment.",
+        "on_screen": [
+          "Separate the friendship from the request",
+          "Keep the answer clear",
+          "Disappointment is allowed"
+        ],
+        "icon": "friendship-and-pressure",
+        "source_ids": [
+          "PMID:18020830",
+          "AAP:BODY-BOUNDARIES"
+        ]
+      },
+      {
+        "heading": "Give the child a sentence they can actually say",
+        "narration": "Start with a familiar situation, like someone wanting to borrow a favorite pencil. Try, \"No thanks, I want to keep this one.\" If they want to offer a different pencil, they can, but they don't owe a replacement for saying no. Switch roles and let them hear you accept a refusal without arguing. A child learns something from the words you teach and something from what you do after you hear them.",
+        "on_screen": [
+          "Use a familiar example",
+          "An alternative is optional",
+          "Model accepting no"
+        ],
+        "icon": "practice-a-refusal",
+        "source_ids": [
+          "AAP:BODY-BOUNDARIES",
+          "PMID:18020830"
+        ]
+      },
+      {
+        "heading": "What the research can tell us",
+        "narration": "Researchers asked people from age ten into adulthood how they responded to peer influence. In those reports, resistance increased from around fourteen to eighteen. That doesn't tell you whether a particular child will speak up in a particular moment. It also doesn't mean that a younger child can't have a strong boundary. Practice helps give them words to reach for, but adults shouldn't base a child's safety on their ability to say no under pressure.",
+        "on_screen": [
+          "Self-report is not a safety test",
+          "Age does not decide an individual case",
+          "Adults remain responsible"
+        ],
+        "icon": "peer-influence-research",
+        "source_ids": [
+          "PMID:18020830",
+          "HHS:RESPOND-TO-BULLYING"
+        ]
+      },
+      {
+        "heading": "A hug is a useful place to start",
+        "narration": "In pediatric guidance on body boundaries, adults are advised not to pressure children into hugs or kisses. At a family visit, offer a wave or a spoken hello. If a relative looks disappointed, the adult can handle that conversation: \"We're glad to see you. A wave is fine.\" Don't keep asking whether the child is sure. If they don't want a high five either, the greeting can simply end there.",
+        "on_screen": [
+          "Do not require affection",
+          "A wave is enough",
+          "Adults handle disappointment"
+        ],
+        "icon": "body-boundaries",
+        "source_ids": [
+          "AAP:BODY-BOUNDARIES"
+        ]
+      },
+      {
+        "heading": "Distinguish affection from necessary care",
+        "narration": "In a clinic or during daily care, a child may need help with something that isn't the same as choosing whether to hug. Explain what you're doing and why, using words they understand. Invite them to tell you if they're uncomfortable or don't know what's happening. An adult shouldn't use \"be nice\" to silence a question about touch. A child can be respectful and still ask for an explanation or for a trusted adult to be with them.",
+        "on_screen": [
+          "Explain the purpose of care",
+          "Invite questions",
+          "Support the child in speaking up"
+        ],
+        "icon": "care-and-questions",
+        "source_ids": [
+          "AAP:BODY-BOUNDARIES"
+        ]
+      },
+      {
+        "heading": "When no doesn't end the pressure",
+        "narration": "If someone repeatedly pushes past a boundary or a child feels unsafe, a better comeback isn't the whole answer. Help them move toward a safe adult. In a school or activity, tell the person responsible what happened and ask how they'll keep it from happening again. If bullying is involved, adults should step in and check safety, not send children off to negotiate on their own.",
+        "on_screen": [
+          "Move toward help",
+          "Report the specific behavior",
+          "Ask adults to protect the child"
+        ],
+        "icon": "respond-to-pressure",
+        "source_ids": [
+          "HHS:RESPOND-TO-BULLYING",
+          "HHS:BULLYING-ROLES"
+        ]
+      },
+      {
+        "heading": "Go back to the first no",
+        "narration": "Maybe the child already said yes and wishes they'd said something else. Instead of asking why they didn't stand up for themselves, try, \"What made it hard to say no?\" Listen before planning the next step. Then tell them what you can do to help. If it's an ordinary invitation, you can practice changing their answer. If someone made them feel unsafe, focus on protection rather than rehearsing a more polite refusal.",
+        "on_screen": [
+          "Listen before coaching",
+          "Practice for ordinary situations",
+          "Act on safety concerns"
+        ],
+        "icon": "help-after-pressure",
+        "source_ids": [
+          "PMID:18020830",
+          "HHS:RESPOND-TO-BULLYING",
+          "AAP:BODY-BOUNDARIES"
+        ]
+      },
+      {
+        "heading": "Three essential takeaways",
+        "narration": "Number one, a child can say no and still be kind. Number two, practice a simple refusal, then show that you'll respect it when the child uses it. Number three, when pressure continues or a child feels unsafe, bring in a trusted adult. Keeping the child safe isn't something they have to earn by saying the right words.",
+        "on_screen": [
+          "Kindness leaves room for no",
+          "Respect the boundary in practice",
+          "Adults step in when needed"
+        ],
+        "icon": "three-takeaways",
+        "source_ids": [
+          "AAP:BODY-BOUNDARIES",
+          "PMID:18020830",
+          "HHS:RESPOND-TO-BULLYING",
+          "HHS:BULLYING-ROLES"
+        ]
+      }
+    ],
+    "closing": "Next time on Your Only Doc: Why a Child Confuses Asking for Help With Tattling. We'll talk about how adults can help children tell the difference without making them handle unsafe situations alone.",
+    "description": "Practical ways to teach respectful refusals, bodily boundaries, and seeking help when pressure continues.",
+    "thumbnail_text": "KINDNESS CAN SAY NO"
+  }
+}
