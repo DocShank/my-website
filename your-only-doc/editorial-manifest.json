@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "workflow": "chatgpt-reviewed-v20",
-  "updated_at": "2027-01-01T09:44:28Z",
-  "next_episode_number": 142,
+  "updated_at": "2027-01-02T09:12:11Z",
+  "next_episode_number": 143,
   "next_planned_topic": {
-    "id": "child-confuses-being-kind-with-saying-yes",
-    "title": "Why a Child Confuses Being Kind With Saying Yes",
-    "reason": "It follows reconciliation by showing how children can be considerate while keeping a boundary."
+    "id": "child-confuses-asking-for-help-with-tattling",
+    "title": "Why a Child Confuses Asking for Help With Tattling",
+    "reason": "It follows boundary-setting by distinguishing ordinary disagreements from situations that need adult help."
   },
   "packets": [
     {
@@ -938,6 +938,13 @@
       "topic_id": "child-confuses-forgiving-with-being-friends-again",
       "title": "E141: Why a Child Confuses Forgiving With Being Friends Again",
       "file": "episodes/E141-child-confuses-forgiving-with-being-friends-again.json",
+      "status": "ready"
+    },
+    {
+      "episode_number": 142,
+      "topic_id": "child-confuses-being-kind-with-saying-yes",
+      "title": "E142: Why a Child Confuses Being Kind With Saying Yes",
+      "file": "episodes/E142-child-confuses-being-kind-with-saying-yes.json",
       "status": "ready"
     }
   ],
